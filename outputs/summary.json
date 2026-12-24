@@ -1,0 +1,115 @@
+{
+  "disclaimer": "Pre-screening aid only - not medical advice. Results are based on synthetic data and automated rule parsing; final eligibility is decided by qualified clinicians and the study team.",
+  "n_trials": 12,
+  "n_patients": 400,
+  "n_criteria": 79,
+  "n_criteria_parsed": 74,
+  "n_pairs": 4800,
+  "categories": {
+    "excluded": 4400,
+    "potential_match": 244,
+    "needs_data": 156
+  },
+  "patients_with_potential_match": 189,
+  "funnel": {
+    "Patient-trial pairs screened": 4800,
+    "Pass demographics (age/sex)": 3416,
+    "Pass clinical inclusion": 467,
+    "No exclusion triggered": 400,
+    "Complete data (potential match)": 244
+  },
+  "review_queue_rows": 400,
+  "review_queue_priority": {
+    "high": 244,
+    "medium": 91,
+    "low": 65
+  },
+  "per_trial": {
+    "MVR-T2D-101": {
+      "excluded": 341,
+      "needs_data": 22,
+      "potential_match": 37
+    },
+    "MVR-CKD-202": {
+      "excluded": 377,
+      "potential_match": 17,
+      "needs_data": 6
+    },
+    "MVR-HF-303": {
+      "excluded": 387,
+      "needs_data": 6,
+      "potential_match": 7
+    },
+    "MVR-NSCLC-404": {
+      "excluded": 370,
+      "needs_data": 24,
+      "potential_match": 6
+    },
+    "MVR-RA-505": {
+      "excluded": 395,
+      "potential_match": 3,
+      "needs_data": 2
+    },
+    "MVR-OST-606": {
+      "excluded": 381,
+      "needs_data": 5,
+      "potential_match": 14
+    },
+    "MVR-HTN-707": {
+      "excluded": 313,
+      "potential_match": 67,
+      "needs_data": 20
+    },
+    "MVR-AF-808": {
+      "excluded": 391,
+      "potential_match": 6,
+      "needs_data": 3
+    },
+    "MVR-COPD-909": {
+      "excluded": 364,
+      "potential_match": 21,
+      "needs_data": 15
+    },
+    "MVR-PCA-110": {
+      "excluded": 392,
+      "potential_match": 3,
+      "needs_data": 5
+    },
+    "MVR-LIP-111": {
+      "excluded": 374,
+      "needs_data": 20,
+      "potential_match": 6
+    },
+    "MVR-OB-112": {
+      "excluded": 315,
+      "needs_data": 28,
+      "potential_match": 57
+    }
+  },
+  "parser_eval": {
+    "dev": {
+      "micro": {
+        "tp": 71,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "exact_criterion_accuracy": 1.0,
+      "abstention_accuracy": 1.0
+    },
+    "test": {
+      "micro": {
+        "tp": 50,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.9803921568627451,
+        "f1": 0.99009900990099
+      },
+      "exact_criterion_accuracy": 0.9807692307692307,
+      "abstention_accuracy": 1.0
+    }
+  }
+}

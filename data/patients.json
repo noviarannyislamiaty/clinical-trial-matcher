@@ -1,0 +1,10522 @@
+[
+  {
+    "patient_id": "SYN-0001",
+    "age": 42,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 87.0,
+      "alt": 23.0,
+      "hemoglobin": 13.0,
+      "platelets": 329.0,
+      "ldl": 105.0,
+      "sbp": 118.0,
+      "bmi": 25.4,
+      "potassium": 4.5,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0002",
+    "age": 40,
+    "sex": "M",
+    "diagnoses": [
+      "J44.9"
+    ],
+    "medications": [
+      "budesonide"
+    ],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 64.0,
+      "alt": 21.0,
+      "hemoglobin": null,
+      "platelets": 288.0,
+      "ldl": 131.0,
+      "sbp": 134.0,
+      "bmi": 25.4,
+      "potassium": 4.1,
+      "ntprobnp": 179.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0003",
+    "age": 52,
+    "sex": "F",
+    "diagnoses": [
+      "E66"
+    ],
+    "medications": null,
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 106.0,
+      "alt": 21.0,
+      "hemoglobin": 13.6,
+      "platelets": 189.0,
+      "ldl": 104.0,
+      "sbp": 112.0,
+      "bmi": 32.5,
+      "potassium": 4.7,
+      "ntprobnp": 23.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0004",
+    "age": 70,
+    "sex": "F",
+    "diagnoses": [
+      "E11.9",
+      "I10",
+      "J44.9"
+    ],
+    "medications": null,
+    "labs": {
+      "hba1c": null,
+      "egfr": 68.0,
+      "alt": 12.0,
+      "hemoglobin": 11.9,
+      "platelets": 247.0,
+      "ldl": 163.0,
+      "sbp": 152.0,
+      "bmi": 31.4,
+      "potassium": 4.1,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0005",
+    "age": 38,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": null,
+      "egfr": 85.0,
+      "alt": 21.0,
+      "hemoglobin": 14.6,
+      "platelets": 178.0,
+      "ldl": 83.0,
+      "sbp": 132.0,
+      "bmi": 25.2,
+      "potassium": 4.3,
+      "ntprobnp": 79.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0006",
+    "age": 53,
+    "sex": "F",
+    "diagnoses": [
+      "M05.7"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 4.9,
+      "egfr": 79.0,
+      "alt": 28.0,
+      "hemoglobin": 14.3,
+      "platelets": 203.0,
+      "ldl": 90.0,
+      "sbp": 96.0,
+      "bmi": 26.3,
+      "potassium": 3.8,
+      "ntprobnp": null
+    },
+    "ecog": 1,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0007",
+    "age": 54,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "M05.7",
+      "J44.9"
+    ],
+    "medications": [
+      "lisinopril",
+      "losartan",
+      "budesonide"
+    ],
+    "labs": {
+      "hba1c": 6.1,
+      "egfr": 92.0,
+      "alt": 17.0,
+      "hemoglobin": 11.0,
+      "platelets": 327.0,
+      "ldl": null,
+      "sbp": 156.0,
+      "bmi": 19.1,
+      "potassium": 4.7,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0008",
+    "age": 31,
+    "sex": "F",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 78.0,
+      "alt": 38.0,
+      "hemoglobin": 11.0,
+      "platelets": 301.0,
+      "ldl": 104.0,
+      "sbp": 165.0,
+      "bmi": 30.4,
+      "potassium": 5.1,
+      "ntprobnp": 162.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0009",
+    "age": 62,
+    "sex": "F",
+    "diagnoses": [
+      "M81"
+    ],
+    "medications": null,
+    "labs": {
+      "hba1c": 5.2,
+      "egfr": 82.0,
+      "alt": 23.0,
+      "hemoglobin": 13.1,
+      "platelets": 315.0,
+      "ldl": 78.0,
+      "sbp": 122.0,
+      "bmi": 33.7,
+      "potassium": 4.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0010",
+    "age": 33,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "E66"
+    ],
+    "medications": [
+      "metformin",
+      "empagliflozin",
+      "glimepiride"
+    ],
+    "labs": {
+      "hba1c": null,
+      "egfr": 82.0,
+      "alt": 31.0,
+      "hemoglobin": 12.2,
+      "platelets": 242.0,
+      "ldl": 135.0,
+      "sbp": null,
+      "bmi": 28.2,
+      "potassium": 3.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0011",
+    "age": 52,
+    "sex": "F",
+    "diagnoses": [
+      "I50.9",
+      "M05.7",
+      "E78"
+    ],
+    "medications": [
+      "sacubitril"
+    ],
+    "labs": {
+      "hba1c": 5.4,
+      "egfr": 80.0,
+      "alt": 29.0,
+      "hemoglobin": 12.4,
+      "platelets": 273.0,
+      "ldl": 209.0,
+      "sbp": 139.0,
+      "bmi": 27.3,
+      "potassium": null,
+      "ntprobnp": 2845.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0012",
+    "age": 51,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.2,
+      "egfr": 97.0,
+      "alt": 40.0,
+      "hemoglobin": 14.5,
+      "platelets": 231.0,
+      "ldl": null,
+      "sbp": 120.0,
+      "bmi": 31.2,
+      "potassium": 3.5,
+      "ntprobnp": 69.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0013",
+    "age": 59,
+    "sex": "F",
+    "diagnoses": [
+      "E11",
+      "I10",
+      "E78"
+    ],
+    "medications": [
+      "metformin",
+      "insulin",
+      "empagliflozin",
+      "glimepiride",
+      "lisinopril",
+      "losartan",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.2,
+      "egfr": 74.0,
+      "alt": 11.0,
+      "hemoglobin": 11.4,
+      "platelets": 266.0,
+      "ldl": 110.0,
+      "sbp": 147.0,
+      "bmi": 26.3,
+      "potassium": 4.4,
+      "ntprobnp": 40.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0014",
+    "age": 56,
+    "sex": "F",
+    "diagnoses": [
+      "M06.9",
+      "E78"
+    ],
+    "medications": [
+      "methotrexate"
+    ],
+    "labs": {
+      "hba1c": 5.0,
+      "egfr": 82.0,
+      "alt": 15.0,
+      "hemoglobin": 13.6,
+      "platelets": 380.0,
+      "ldl": null,
+      "sbp": 113.0,
+      "bmi": 28.1,
+      "potassium": 5.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0015",
+    "age": 48,
+    "sex": "F",
+    "diagnoses": [
+      "I50.2",
+      "M05.7"
+    ],
+    "medications": [
+      "valsartan"
+    ],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 72.0,
+      "alt": 19.0,
+      "hemoglobin": 12.0,
+      "platelets": 339.0,
+      "ldl": null,
+      "sbp": 85.0,
+      "bmi": 34.2,
+      "potassium": 5.4,
+      "ntprobnp": 1009.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0016",
+    "age": 32,
+    "sex": "M",
+    "diagnoses": [
+      "M06.9"
+    ],
+    "medications": [
+      "methotrexate"
+    ],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 52.0,
+      "alt": 35.0,
+      "hemoglobin": 14.4,
+      "platelets": 204.0,
+      "ldl": 70.0,
+      "sbp": 135.0,
+      "bmi": 28.6,
+      "potassium": 5.4,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0017",
+    "age": 62,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "C34.9",
+      "E78"
+    ],
+    "medications": null,
+    "labs": {
+      "hba1c": 5.1,
+      "egfr": 84.0,
+      "alt": 22.0,
+      "hemoglobin": 10.9,
+      "platelets": 148.0,
+      "ldl": 136.0,
+      "sbp": null,
+      "bmi": 22.4,
+      "potassium": 4.3,
+      "ntprobnp": null
+    },
+    "ecog": 0,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0018",
+    "age": 70,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "M81"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 9.9,
+      "egfr": 91.0,
+      "alt": 34.0,
+      "hemoglobin": 13.5,
+      "platelets": 272.0,
+      "ldl": null,
+      "sbp": 125.0,
+      "bmi": 24.5,
+      "potassium": 3.7,
+      "ntprobnp": 346.0
+    },
+    "ecog": 0,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0019",
+    "age": 61,
+    "sex": "F",
+    "diagnoses": [
+      "C34.9",
+      "J45"
+    ],
+    "medications": [
+      "fluticasone"
+    ],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": 103.0,
+      "alt": 40.0,
+      "hemoglobin": 11.0,
+      "platelets": 169.0,
+      "ldl": null,
+      "sbp": 127.0,
+      "bmi": 26.1,
+      "potassium": 4.0,
+      "ntprobnp": 110.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0020",
+    "age": 58,
+    "sex": "M",
+    "diagnoses": [
+      "E66"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": 91.0,
+      "alt": 103.0,
+      "hemoglobin": 15.2,
+      "platelets": 204.0,
+      "ldl": 139.0,
+      "sbp": 119.0,
+      "bmi": 31.8,
+      "potassium": 4.7,
+      "ntprobnp": 92.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0021",
+    "age": 49,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9",
+      "I10"
+    ],
+    "medications": [
+      "metformin",
+      "empagliflozin",
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 8.4,
+      "egfr": 84.0,
+      "alt": 39.0,
+      "hemoglobin": 13.1,
+      "platelets": 194.0,
+      "ldl": 124.0,
+      "sbp": 130.0,
+      "bmi": 28.8,
+      "potassium": 4.3,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0022",
+    "age": 43,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "E66"
+    ],
+    "medications": [
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 5.0,
+      "egfr": 87.0,
+      "alt": 37.0,
+      "hemoglobin": 15.2,
+      "platelets": 264.0,
+      "ldl": 137.0,
+      "sbp": 156.0,
+      "bmi": 39.4,
+      "potassium": null,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0023",
+    "age": 82,
+    "sex": "M",
+    "diagnoses": [
+      "I50.2"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": 34.0,
+      "alt": 27.0,
+      "hemoglobin": 15.0,
+      "platelets": 274.0,
+      "ldl": 129.0,
+      "sbp": 94.0,
+      "bmi": 28.5,
+      "potassium": 4.2,
+      "ntprobnp": 955.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0024",
+    "age": 58,
+    "sex": "F",
+    "diagnoses": [
+      "E11",
+      "C34.9",
+      "M81",
+      "E66"
+    ],
+    "medications": [
+      "alendronate"
+    ],
+    "labs": {
+      "hba1c": 9.7,
+      "egfr": 102.0,
+      "alt": 27.0,
+      "hemoglobin": 10.5,
+      "platelets": 282.0,
+      "ldl": 94.0,
+      "sbp": 124.0,
+      "bmi": 38.4,
+      "potassium": 4.0,
+      "ntprobnp": 171.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0025",
+    "age": 37,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "E78"
+    ],
+    "medications": [
+      "metformin",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 7.5,
+      "egfr": 108.0,
+      "alt": 27.0,
+      "hemoglobin": 12.4,
+      "platelets": 278.0,
+      "ldl": 117.0,
+      "sbp": 125.0,
+      "bmi": 25.2,
+      "potassium": 3.7,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0026",
+    "age": 65,
+    "sex": "F",
+    "diagnoses": [
+      "E78"
+    ],
+    "medications": [
+      "atorvastatin",
+      "rosuvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 73.0,
+      "alt": null,
+      "hemoglobin": 12.3,
+      "platelets": 232.0,
+      "ldl": 168.0,
+      "sbp": 123.0,
+      "bmi": 25.9,
+      "potassium": 3.4,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0027",
+    "age": 68,
+    "sex": "M",
+    "diagnoses": [
+      "E11.65",
+      "I10"
+    ],
+    "medications": [
+      "metformin",
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 7.8,
+      "egfr": 67.0,
+      "alt": 10.0,
+      "hemoglobin": 13.8,
+      "platelets": null,
+      "ldl": null,
+      "sbp": 129.0,
+      "bmi": 23.6,
+      "potassium": 4.4,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0028",
+    "age": 69,
+    "sex": "M",
+    "diagnoses": [
+      "E11.65"
+    ],
+    "medications": [
+      "metformin",
+      "semaglutide",
+      "glimepiride"
+    ],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 51.0,
+      "alt": 14.0,
+      "hemoglobin": 15.9,
+      "platelets": 247.0,
+      "ldl": 149.0,
+      "sbp": 129.0,
+      "bmi": 30.5,
+      "potassium": 3.9,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0029",
+    "age": 67,
+    "sex": "F",
+    "diagnoses": [
+      "E11.9"
+    ],
+    "medications": [
+      "metformin",
+      "glimepiride"
+    ],
+    "labs": {
+      "hba1c": 7.7,
+      "egfr": null,
+      "alt": 26.0,
+      "hemoglobin": 13.7,
+      "platelets": 221.0,
+      "ldl": 109.0,
+      "sbp": null,
+      "bmi": null,
+      "potassium": 4.6,
+      "ntprobnp": 151.0
+    },
+    "ecog": 1,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0030",
+    "age": 58,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "M81"
+    ],
+    "medications": null,
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": 96.0,
+      "alt": 22.0,
+      "hemoglobin": 9.1,
+      "platelets": null,
+      "ldl": 147.0,
+      "sbp": 114.0,
+      "bmi": 25.4,
+      "potassium": 3.8,
+      "ntprobnp": 171.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0031",
+    "age": 62,
+    "sex": "F",
+    "diagnoses": [
+      "E11.9",
+      "I10"
+    ],
+    "medications": [
+      "metformin",
+      "semaglutide",
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 8.0,
+      "egfr": null,
+      "alt": 14.0,
+      "hemoglobin": 13.1,
+      "platelets": 374.0,
+      "ldl": 124.0,
+      "sbp": 145.0,
+      "bmi": 24.7,
+      "potassium": 4.1,
+      "ntprobnp": 73.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0032",
+    "age": 57,
+    "sex": "M",
+    "diagnoses": [
+      "E78",
+      "E66"
+    ],
+    "medications": [
+      "rosuvastatin"
+    ],
+    "labs": {
+      "hba1c": 4.8,
+      "egfr": 112.0,
+      "alt": 32.0,
+      "hemoglobin": 13.7,
+      "platelets": 287.0,
+      "ldl": 73.0,
+      "sbp": 139.0,
+      "bmi": 32.5,
+      "potassium": 4.2,
+      "ntprobnp": 61.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0033",
+    "age": 72,
+    "sex": "F",
+    "diagnoses": [
+      "E78"
+    ],
+    "medications": [
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 40.0,
+      "alt": 14.0,
+      "hemoglobin": 14.2,
+      "platelets": null,
+      "ldl": 126.0,
+      "sbp": 106.0,
+      "bmi": 33.5,
+      "potassium": 4.2,
+      "ntprobnp": 114.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0034",
+    "age": 72,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 4.9,
+      "egfr": 76.0,
+      "alt": 53.0,
+      "hemoglobin": 14.6,
+      "platelets": 287.0,
+      "ldl": 113.0,
+      "sbp": 128.0,
+      "bmi": 30.5,
+      "potassium": 3.9,
+      "ntprobnp": 182.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0035",
+    "age": 48,
+    "sex": "M",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.0,
+      "egfr": 50.0,
+      "alt": 22.0,
+      "hemoglobin": 13.7,
+      "platelets": 222.0,
+      "ldl": 142.0,
+      "sbp": 166.0,
+      "bmi": 26.2,
+      "potassium": 3.3,
+      "ntprobnp": 147.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0036",
+    "age": 78,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "M81"
+    ],
+    "medications": [
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 5.0,
+      "egfr": 66.0,
+      "alt": 18.0,
+      "hemoglobin": null,
+      "platelets": 261.0,
+      "ldl": 132.0,
+      "sbp": null,
+      "bmi": 27.1,
+      "potassium": 4.2,
+      "ntprobnp": 118.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0037",
+    "age": 72,
+    "sex": "F",
+    "diagnoses": [
+      "E11"
+    ],
+    "medications": [
+      "metformin",
+      "insulin"
+    ],
+    "labs": {
+      "hba1c": 8.0,
+      "egfr": null,
+      "alt": 28.0,
+      "hemoglobin": 12.2,
+      "platelets": 247.0,
+      "ldl": 112.0,
+      "sbp": 115.0,
+      "bmi": 29.4,
+      "potassium": 5.6,
+      "ntprobnp": null
+    },
+    "ecog": 2,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0038",
+    "age": 57,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.2,
+      "egfr": 79.0,
+      "alt": 44.0,
+      "hemoglobin": 14.8,
+      "platelets": 225.0,
+      "ldl": 103.0,
+      "sbp": 104.0,
+      "bmi": 28.7,
+      "potassium": 3.5,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0039",
+    "age": 64,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "M05.7"
+    ],
+    "medications": [
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 4.9,
+      "egfr": 76.0,
+      "alt": 14.0,
+      "hemoglobin": 14.6,
+      "platelets": 220.0,
+      "ldl": 181.0,
+      "sbp": 127.0,
+      "bmi": 27.9,
+      "potassium": 3.8,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0040",
+    "age": 49,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "I50.2",
+      "I48.0"
+    ],
+    "medications": [
+      "losartan",
+      "valsartan",
+      "apixaban"
+    ],
+    "labs": {
+      "hba1c": 6.1,
+      "egfr": 72.0,
+      "alt": 14.0,
+      "hemoglobin": 14.9,
+      "platelets": 200.0,
+      "ldl": 93.0,
+      "sbp": 142.0,
+      "bmi": 24.8,
+      "potassium": 4.7,
+      "ntprobnp": 779.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0041",
+    "age": 55,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "I10"
+    ],
+    "medications": [
+      "metformin",
+      "insulin"
+    ],
+    "labs": {
+      "hba1c": 9.7,
+      "egfr": 64.0,
+      "alt": 28.0,
+      "hemoglobin": 14.0,
+      "platelets": 142.0,
+      "ldl": 110.0,
+      "sbp": 154.0,
+      "bmi": 25.6,
+      "potassium": 3.5,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0042",
+    "age": 28,
+    "sex": "M",
+    "diagnoses": null,
+    "medications": [],
+    "labs": {
+      "hba1c": 8.4,
+      "egfr": 91.0,
+      "alt": 22.0,
+      "hemoglobin": null,
+      "platelets": 191.0,
+      "ldl": 92.0,
+      "sbp": 150.0,
+      "bmi": 31.0,
+      "potassium": null,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0043",
+    "age": 37,
+    "sex": "F",
+    "diagnoses": [
+      "M05.7"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 4.8,
+      "egfr": 98.0,
+      "alt": 55.0,
+      "hemoglobin": 14.6,
+      "platelets": 144.0,
+      "ldl": null,
+      "sbp": 142.0,
+      "bmi": 24.9,
+      "potassium": 4.3,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0044",
+    "age": 74,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "C34.9"
+    ],
+    "medications": [
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 4.7,
+      "egfr": 97.0,
+      "alt": 24.0,
+      "hemoglobin": 10.9,
+      "platelets": 212.0,
+      "ldl": 79.0,
+      "sbp": 161.0,
+      "bmi": 30.3,
+      "potassium": 3.5,
+      "ntprobnp": null
+    },
+    "ecog": 3,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0045",
+    "age": 44,
+    "sex": "M",
+    "diagnoses": null,
+    "medications": [
+      "metformin",
+      "insulin",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 7.9,
+      "egfr": 89.0,
+      "alt": 53.0,
+      "hemoglobin": 12.1,
+      "platelets": null,
+      "ldl": 58.0,
+      "sbp": 127.0,
+      "bmi": 34.1,
+      "potassium": 4.5,
+      "ntprobnp": 103.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0046",
+    "age": 63,
+    "sex": "M",
+    "diagnoses": [
+      "C34.1",
+      "C61"
+    ],
+    "medications": [
+      "dexamethasone"
+    ],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": 84.0,
+      "alt": 18.0,
+      "hemoglobin": 13.4,
+      "platelets": 281.0,
+      "ldl": 110.0,
+      "sbp": 114.0,
+      "bmi": 27.6,
+      "potassium": null,
+      "ntprobnp": null
+    },
+    "ecog": 1,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0047",
+    "age": 71,
+    "sex": "F",
+    "diagnoses": [
+      "J45",
+      "E66"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": null,
+      "egfr": 73.0,
+      "alt": 15.0,
+      "hemoglobin": null,
+      "platelets": 362.0,
+      "ldl": 118.0,
+      "sbp": 129.0,
+      "bmi": null,
+      "potassium": 4.2,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0048",
+    "age": 64,
+    "sex": "F",
+    "diagnoses": [
+      "E11.9",
+      "I10"
+    ],
+    "medications": [
+      "metformin",
+      "empagliflozin",
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 9.3,
+      "egfr": 80.0,
+      "alt": 19.0,
+      "hemoglobin": 14.6,
+      "platelets": 182.0,
+      "ldl": 86.0,
+      "sbp": 153.0,
+      "bmi": 28.8,
+      "potassium": 4.5,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0049",
+    "age": 50,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": 78.0,
+      "alt": 18.0,
+      "hemoglobin": 11.3,
+      "platelets": 311.0,
+      "ldl": 99.0,
+      "sbp": 126.0,
+      "bmi": 26.7,
+      "potassium": 4.6,
+      "ntprobnp": 46.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0050",
+    "age": 32,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "E78"
+    ],
+    "medications": [
+      "rosuvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 116.0,
+      "alt": 31.0,
+      "hemoglobin": 13.6,
+      "platelets": 189.0,
+      "ldl": 85.0,
+      "sbp": 150.0,
+      "bmi": 27.8,
+      "potassium": 3.5,
+      "ntprobnp": 78.0
+    },
+    "ecog": null,
+    "pregnant": null,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0051",
+    "age": 77,
+    "sex": "M",
+    "diagnoses": [
+      "E11.65",
+      "E66"
+    ],
+    "medications": [
+      "metformin",
+      "insulin",
+      "semaglutide"
+    ],
+    "labs": {
+      "hba1c": 8.2,
+      "egfr": null,
+      "alt": null,
+      "hemoglobin": 13.6,
+      "platelets": 330.0,
+      "ldl": 86.0,
+      "sbp": 106.0,
+      "bmi": 38.2,
+      "potassium": 4.5,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0052",
+    "age": 22,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9",
+      "J45",
+      "E66"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "labs": {
+      "hba1c": 8.9,
+      "egfr": null,
+      "alt": 34.0,
+      "hemoglobin": 17.2,
+      "platelets": 313.0,
+      "ldl": null,
+      "sbp": 130.0,
+      "bmi": 39.1,
+      "potassium": 4.8,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0053",
+    "age": 77,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "N18.4"
+    ],
+    "medications": [
+      "metformin",
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": null,
+      "egfr": 27.0,
+      "alt": 25.0,
+      "hemoglobin": 15.1,
+      "platelets": 304.0,
+      "ldl": null,
+      "sbp": 135.0,
+      "bmi": 33.7,
+      "potassium": 4.5,
+      "ntprobnp": 17.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0054",
+    "age": 62,
+    "sex": "M",
+    "diagnoses": [
+      "E66"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 4.5,
+      "egfr": 91.0,
+      "alt": 18.0,
+      "hemoglobin": 14.1,
+      "platelets": 244.0,
+      "ldl": 102.0,
+      "sbp": 134.0,
+      "bmi": 27.1,
+      "potassium": 4.1,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0055",
+    "age": 66,
+    "sex": "M",
+    "diagnoses": [
+      "E66"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.0,
+      "egfr": 73.0,
+      "alt": 18.0,
+      "hemoglobin": 14.9,
+      "platelets": 99.0,
+      "ldl": null,
+      "sbp": 120.0,
+      "bmi": 41.0,
+      "potassium": 4.1,
+      "ntprobnp": 98.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0056",
+    "age": 62,
+    "sex": "M",
+    "diagnoses": [
+      "E11",
+      "J44.9"
+    ],
+    "medications": null,
+    "labs": {
+      "hba1c": 8.1,
+      "egfr": 68.0,
+      "alt": 18.0,
+      "hemoglobin": 12.9,
+      "platelets": 221.0,
+      "ldl": 150.0,
+      "sbp": 133.0,
+      "bmi": null,
+      "potassium": 4.1,
+      "ntprobnp": 64.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0057",
+    "age": 59,
+    "sex": "F",
+    "diagnoses": null,
+    "medications": [
+      "lisinopril",
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": null,
+      "alt": 37.0,
+      "hemoglobin": 14.7,
+      "platelets": 273.0,
+      "ldl": 137.0,
+      "sbp": 146.0,
+      "bmi": 24.3,
+      "potassium": 5.1,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0058",
+    "age": 68,
+    "sex": "F",
+    "diagnoses": [
+      "E11.9"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 7.7,
+      "egfr": 78.0,
+      "alt": 61.0,
+      "hemoglobin": 10.2,
+      "platelets": 282.0,
+      "ldl": 60.0,
+      "sbp": 123.0,
+      "bmi": 25.0,
+      "potassium": 3.4,
+      "ntprobnp": 123.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0059",
+    "age": 65,
+    "sex": "F",
+    "diagnoses": [
+      "E11",
+      "I10",
+      "E78"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 7.2,
+      "egfr": 101.0,
+      "alt": 28.0,
+      "hemoglobin": 9.9,
+      "platelets": 317.0,
+      "ldl": 134.0,
+      "sbp": 168.0,
+      "bmi": 26.6,
+      "potassium": 4.4,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0060",
+    "age": 82,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 95.0,
+      "alt": 21.0,
+      "hemoglobin": 13.7,
+      "platelets": 293.0,
+      "ldl": 92.0,
+      "sbp": 132.0,
+      "bmi": 26.6,
+      "potassium": 3.9,
+      "ntprobnp": 42.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0061",
+    "age": 43,
+    "sex": "F",
+    "diagnoses": [
+      "E78"
+    ],
+    "medications": [
+      "atorvastatin",
+      "rosuvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": 110.0,
+      "alt": null,
+      "hemoglobin": 10.1,
+      "platelets": 280.0,
+      "ldl": 152.0,
+      "sbp": 121.0,
+      "bmi": 31.5,
+      "potassium": 4.0,
+      "ntprobnp": 27.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0062",
+    "age": 41,
+    "sex": "F",
+    "diagnoses": [
+      "E11",
+      "J45"
+    ],
+    "medications": [
+      "metformin",
+      "insulin",
+      "empagliflozin",
+      "fluticasone"
+    ],
+    "labs": {
+      "hba1c": 8.5,
+      "egfr": 80.0,
+      "alt": 21.0,
+      "hemoglobin": 11.3,
+      "platelets": 239.0,
+      "ldl": 165.0,
+      "sbp": 108.0,
+      "bmi": 21.7,
+      "potassium": 3.7,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": null,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0063",
+    "age": 55,
+    "sex": "F",
+    "diagnoses": [
+      "N18.3",
+      "I50.2",
+      "E66"
+    ],
+    "medications": [
+      "lisinopril",
+      "sacubitril"
+    ],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": 37.0,
+      "alt": 23.0,
+      "hemoglobin": 10.6,
+      "platelets": 421.0,
+      "ldl": 127.0,
+      "sbp": 106.0,
+      "bmi": 36.1,
+      "potassium": 4.1,
+      "ntprobnp": 3840.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0064",
+    "age": 68,
+    "sex": "F",
+    "diagnoses": [
+      "J45"
+    ],
+    "medications": [
+      "fluticasone"
+    ],
+    "labs": {
+      "hba1c": null,
+      "egfr": 77.0,
+      "alt": 19.0,
+      "hemoglobin": 12.6,
+      "platelets": 215.0,
+      "ldl": 66.0,
+      "sbp": 134.0,
+      "bmi": 30.4,
+      "potassium": 4.7,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0065",
+    "age": 56,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "M81",
+      "E78"
+    ],
+    "medications": [
+      "lisinopril",
+      "alendronate"
+    ],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 88.0,
+      "alt": 21.0,
+      "hemoglobin": 11.4,
+      "platelets": 155.0,
+      "ldl": 169.0,
+      "sbp": 140.0,
+      "bmi": 40.8,
+      "potassium": null,
+      "ntprobnp": 33.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0066",
+    "age": 62,
+    "sex": "F",
+    "diagnoses": [
+      "M81",
+      "E78",
+      "E66"
+    ],
+    "medications": [
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.2,
+      "egfr": 96.0,
+      "alt": 19.0,
+      "hemoglobin": 10.6,
+      "platelets": 316.0,
+      "ldl": 99.0,
+      "sbp": 119.0,
+      "bmi": 34.2,
+      "potassium": 4.8,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0067",
+    "age": 38,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 77.0,
+      "alt": null,
+      "hemoglobin": 14.4,
+      "platelets": 252.0,
+      "ldl": 101.0,
+      "sbp": 122.0,
+      "bmi": 28.0,
+      "potassium": 5.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": null,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0068",
+    "age": 62,
+    "sex": "F",
+    "diagnoses": [
+      "E11",
+      "I10",
+      "M81"
+    ],
+    "medications": [
+      "metformin",
+      "glimepiride"
+    ],
+    "labs": {
+      "hba1c": 7.7,
+      "egfr": 87.0,
+      "alt": 50.0,
+      "hemoglobin": 12.9,
+      "platelets": null,
+      "ldl": 129.0,
+      "sbp": 171.0,
+      "bmi": 26.7,
+      "potassium": 5.4,
+      "ntprobnp": 61.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0069",
+    "age": 69,
+    "sex": "F",
+    "diagnoses": [
+      "E11.9"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "labs": {
+      "hba1c": 6.5,
+      "egfr": 71.0,
+      "alt": 28.0,
+      "hemoglobin": 12.5,
+      "platelets": 287.0,
+      "ldl": 73.0,
+      "sbp": 129.0,
+      "bmi": 31.9,
+      "potassium": 4.5,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0070",
+    "age": 43,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "E66"
+    ],
+    "medications": [
+      "lisinopril",
+      "semaglutide"
+    ],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 91.0,
+      "alt": null,
+      "hemoglobin": null,
+      "platelets": 332.0,
+      "ldl": 84.0,
+      "sbp": 150.0,
+      "bmi": 26.2,
+      "potassium": 3.7,
+      "ntprobnp": 208.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0071",
+    "age": 77,
+    "sex": "M",
+    "diagnoses": [
+      "C34.1",
+      "I48.0",
+      "E66"
+    ],
+    "medications": [
+      "dexamethasone",
+      "apixaban",
+      "semaglutide"
+    ],
+    "labs": {
+      "hba1c": 5.2,
+      "egfr": 62.0,
+      "alt": 29.0,
+      "hemoglobin": 12.9,
+      "platelets": null,
+      "ldl": null,
+      "sbp": 127.0,
+      "bmi": 36.5,
+      "potassium": 4.3,
+      "ntprobnp": 125.0
+    },
+    "ecog": 1,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0072",
+    "age": 54,
+    "sex": "F",
+    "diagnoses": [
+      "E11.9",
+      "I10"
+    ],
+    "medications": [
+      "metformin",
+      "insulin",
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 7.2,
+      "egfr": 78.0,
+      "alt": 16.0,
+      "hemoglobin": null,
+      "platelets": 319.0,
+      "ldl": null,
+      "sbp": 163.0,
+      "bmi": 27.2,
+      "potassium": null,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0073",
+    "age": 36,
+    "sex": "F",
+    "diagnoses": [
+      "E11"
+    ],
+    "medications": [
+      "metformin",
+      "empagliflozin"
+    ],
+    "labs": {
+      "hba1c": 8.2,
+      "egfr": 98.0,
+      "alt": 15.0,
+      "hemoglobin": null,
+      "platelets": 280.0,
+      "ldl": 70.0,
+      "sbp": 140.0,
+      "bmi": 37.1,
+      "potassium": 4.8,
+      "ntprobnp": null
+    },
+    "ecog": 0,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0074",
+    "age": 74,
+    "sex": "M",
+    "diagnoses": [
+      "E11",
+      "I10",
+      "M81"
+    ],
+    "medications": [
+      "metformin",
+      "insulin",
+      "alendronate"
+    ],
+    "labs": {
+      "hba1c": 8.7,
+      "egfr": null,
+      "alt": 20.0,
+      "hemoglobin": null,
+      "platelets": 71.0,
+      "ldl": 109.0,
+      "sbp": 146.0,
+      "bmi": 23.3,
+      "potassium": 4.8,
+      "ntprobnp": 69.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0075",
+    "age": 37,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "E66"
+    ],
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": null,
+      "egfr": 98.0,
+      "alt": 16.0,
+      "hemoglobin": 13.4,
+      "platelets": 217.0,
+      "ldl": 129.0,
+      "sbp": 148.0,
+      "bmi": 34.6,
+      "potassium": 4.8,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0076",
+    "age": 58,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "M05.7",
+      "E78"
+    ],
+    "medications": [
+      "losartan",
+      "atorvastatin",
+      "rosuvastatin"
+    ],
+    "labs": {
+      "hba1c": null,
+      "egfr": 91.0,
+      "alt": 36.0,
+      "hemoglobin": 11.5,
+      "platelets": null,
+      "ldl": 40.0,
+      "sbp": 142.0,
+      "bmi": 24.6,
+      "potassium": 3.8,
+      "ntprobnp": 103.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0077",
+    "age": 57,
+    "sex": "M",
+    "diagnoses": [
+      "E11.65",
+      "M05.7",
+      "J45"
+    ],
+    "medications": [
+      "metformin",
+      "fluticasone"
+    ],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 79.0,
+      "alt": 29.0,
+      "hemoglobin": null,
+      "platelets": 204.0,
+      "ldl": 142.0,
+      "sbp": 104.0,
+      "bmi": 21.4,
+      "potassium": 4.6,
+      "ntprobnp": 343.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0078",
+    "age": 58,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": null,
+      "alt": null,
+      "hemoglobin": 16.8,
+      "platelets": 253.0,
+      "ldl": 112.0,
+      "sbp": 119.0,
+      "bmi": 32.0,
+      "potassium": 4.2,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0079",
+    "age": 36,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.0,
+      "egfr": 88.0,
+      "alt": 20.0,
+      "hemoglobin": 15.2,
+      "platelets": 313.0,
+      "ldl": 149.0,
+      "sbp": 135.0,
+      "bmi": 31.9,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0080",
+    "age": 67,
+    "sex": "M",
+    "diagnoses": [
+      "J45"
+    ],
+    "medications": [
+      "fluticasone"
+    ],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 92.0,
+      "alt": 18.0,
+      "hemoglobin": 14.1,
+      "platelets": 230.0,
+      "ldl": 62.0,
+      "sbp": 112.0,
+      "bmi": 34.1,
+      "potassium": 4.5,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0081",
+    "age": 55,
+    "sex": "M",
+    "diagnoses": [
+      "J44.9"
+    ],
+    "medications": [
+      "budesonide",
+      "prednisone"
+    ],
+    "labs": {
+      "hba1c": null,
+      "egfr": 69.0,
+      "alt": 23.0,
+      "hemoglobin": 15.9,
+      "platelets": null,
+      "ldl": 132.0,
+      "sbp": 109.0,
+      "bmi": 29.2,
+      "potassium": 4.7,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0082",
+    "age": 62,
+    "sex": "F",
+    "diagnoses": [
+      "J45",
+      "E66"
+    ],
+    "medications": [
+      "fluticasone"
+    ],
+    "labs": {
+      "hba1c": null,
+      "egfr": null,
+      "alt": 25.0,
+      "hemoglobin": 13.7,
+      "platelets": 143.0,
+      "ldl": 154.0,
+      "sbp": 134.0,
+      "bmi": 33.8,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0083",
+    "age": 57,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.2,
+      "egfr": 85.0,
+      "alt": 18.0,
+      "hemoglobin": 13.6,
+      "platelets": 154.0,
+      "ldl": 153.0,
+      "sbp": 119.0,
+      "bmi": 33.2,
+      "potassium": 4.3,
+      "ntprobnp": 282.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0084",
+    "age": 34,
+    "sex": "F",
+    "diagnoses": [
+      "E66"
+    ],
+    "medications": null,
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": 82.0,
+      "alt": 15.0,
+      "hemoglobin": 13.0,
+      "platelets": 171.0,
+      "ldl": 123.0,
+      "sbp": 158.0,
+      "bmi": 40.1,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": null,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0085",
+    "age": 66,
+    "sex": "F",
+    "diagnoses": [
+      "M05.7",
+      "J45",
+      "E78"
+    ],
+    "medications": [
+      "fluticasone",
+      "rosuvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 87.0,
+      "alt": 27.0,
+      "hemoglobin": 11.6,
+      "platelets": 296.0,
+      "ldl": 200.0,
+      "sbp": 119.0,
+      "bmi": 27.3,
+      "potassium": 4.1,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0086",
+    "age": 48,
+    "sex": "F",
+    "diagnoses": [
+      "E11.9"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "labs": {
+      "hba1c": 7.7,
+      "egfr": 69.0,
+      "alt": 30.0,
+      "hemoglobin": 13.4,
+      "platelets": 321.0,
+      "ldl": 82.0,
+      "sbp": 112.0,
+      "bmi": null,
+      "potassium": 4.3,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0087",
+    "age": 67,
+    "sex": "M",
+    "diagnoses": [
+      "E66"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.4,
+      "egfr": 99.0,
+      "alt": 18.0,
+      "hemoglobin": 13.9,
+      "platelets": 262.0,
+      "ldl": 157.0,
+      "sbp": 120.0,
+      "bmi": 38.3,
+      "potassium": 4.9,
+      "ntprobnp": 86.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0088",
+    "age": 55,
+    "sex": "M",
+    "diagnoses": [
+      "C34.1",
+      "E78"
+    ],
+    "medications": [
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 92.0,
+      "alt": 14.0,
+      "hemoglobin": 13.6,
+      "platelets": 173.0,
+      "ldl": 164.0,
+      "sbp": 102.0,
+      "bmi": 22.1,
+      "potassium": 4.5,
+      "ntprobnp": null
+    },
+    "ecog": 3,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0089",
+    "age": 62,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "I10",
+      "E78"
+    ],
+    "medications": [
+      "empagliflozin",
+      "lisinopril",
+      "losartan",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 6.9,
+      "egfr": 70.0,
+      "alt": 13.0,
+      "hemoglobin": 14.5,
+      "platelets": null,
+      "ldl": 101.0,
+      "sbp": 133.0,
+      "bmi": 16.9,
+      "potassium": 4.2,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0090",
+    "age": 69,
+    "sex": "F",
+    "diagnoses": [
+      "E78"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 82.0,
+      "alt": 18.0,
+      "hemoglobin": 15.9,
+      "platelets": 246.0,
+      "ldl": 138.0,
+      "sbp": 124.0,
+      "bmi": 18.0,
+      "potassium": 4.0,
+      "ntprobnp": 198.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0091",
+    "age": 61,
+    "sex": "M",
+    "diagnoses": [
+      "I48.91",
+      "E78"
+    ],
+    "medications": [
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": 75.0,
+      "alt": 39.0,
+      "hemoglobin": 13.7,
+      "platelets": 208.0,
+      "ldl": 77.0,
+      "sbp": 127.0,
+      "bmi": 31.0,
+      "potassium": 4.4,
+      "ntprobnp": 540.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0092",
+    "age": 53,
+    "sex": "M",
+    "diagnoses": [
+      "E66"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.4,
+      "egfr": 87.0,
+      "alt": null,
+      "hemoglobin": 13.8,
+      "platelets": 256.0,
+      "ldl": 105.0,
+      "sbp": null,
+      "bmi": 27.5,
+      "potassium": 3.9,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0093",
+    "age": 66,
+    "sex": "F",
+    "diagnoses": [
+      "E11",
+      "N18.2",
+      "E66"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "labs": {
+      "hba1c": null,
+      "egfr": 37.0,
+      "alt": 17.0,
+      "hemoglobin": 8.8,
+      "platelets": 221.0,
+      "ldl": 133.0,
+      "sbp": 154.0,
+      "bmi": 34.3,
+      "potassium": 4.3,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0094",
+    "age": 80,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "N18.2",
+      "E66"
+    ],
+    "medications": [
+      "lisinopril",
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 5.2,
+      "egfr": 38.0,
+      "alt": 24.0,
+      "hemoglobin": 11.1,
+      "platelets": 210.0,
+      "ldl": 151.0,
+      "sbp": 153.0,
+      "bmi": 29.5,
+      "potassium": 4.7,
+      "ntprobnp": 80.0
+    },
+    "ecog": 0,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0095",
+    "age": 49,
+    "sex": "F",
+    "diagnoses": [
+      "N18.4",
+      "I50.9"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": 47.0,
+      "alt": 10.0,
+      "hemoglobin": 10.1,
+      "platelets": 328.0,
+      "ldl": null,
+      "sbp": 94.0,
+      "bmi": 37.6,
+      "potassium": 4.6,
+      "ntprobnp": 1753.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0096",
+    "age": 66,
+    "sex": "F",
+    "diagnoses": [
+      "N18.2",
+      "K74"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": null,
+      "alt": 32.0,
+      "hemoglobin": 10.2,
+      "platelets": null,
+      "ldl": null,
+      "sbp": null,
+      "bmi": 24.0,
+      "potassium": 5.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0097",
+    "age": 46,
+    "sex": "M",
+    "diagnoses": [
+      "M05.7",
+      "I48.0"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.1,
+      "egfr": 100.0,
+      "alt": 18.0,
+      "hemoglobin": 13.3,
+      "platelets": null,
+      "ldl": 120.0,
+      "sbp": 139.0,
+      "bmi": 26.2,
+      "potassium": 3.7,
+      "ntprobnp": 38.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0098",
+    "age": 47,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9",
+      "E66"
+    ],
+    "medications": [
+      "semaglutide"
+    ],
+    "labs": {
+      "hba1c": 5.2,
+      "egfr": 93.0,
+      "alt": 25.0,
+      "hemoglobin": 14.1,
+      "platelets": 266.0,
+      "ldl": 109.0,
+      "sbp": null,
+      "bmi": 36.8,
+      "potassium": 4.1,
+      "ntprobnp": 42.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0099",
+    "age": 73,
+    "sex": "M",
+    "diagnoses": [
+      "E11",
+      "I10",
+      "N18.4",
+      "E78"
+    ],
+    "medications": [
+      "metformin",
+      "insulin",
+      "semaglutide",
+      "lisinopril",
+      "atorvastatin",
+      "rosuvastatin"
+    ],
+    "labs": {
+      "hba1c": 7.5,
+      "egfr": 8.0,
+      "alt": 38.0,
+      "hemoglobin": 13.2,
+      "platelets": 238.0,
+      "ldl": 111.0,
+      "sbp": 160.0,
+      "bmi": 20.0,
+      "potassium": 4.3,
+      "ntprobnp": 36.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0100",
+    "age": 67,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "J44.9",
+      "E66"
+    ],
+    "medications": [
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 4.8,
+      "egfr": 103.0,
+      "alt": 23.0,
+      "hemoglobin": 15.0,
+      "platelets": 201.0,
+      "ldl": 105.0,
+      "sbp": 139.0,
+      "bmi": 39.6,
+      "potassium": 4.4,
+      "ntprobnp": 121.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0101",
+    "age": 63,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "N18.3",
+      "E78",
+      "K74"
+    ],
+    "medications": [
+      "lisinopril",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 41.0,
+      "alt": 64.0,
+      "hemoglobin": 12.5,
+      "platelets": null,
+      "ldl": 96.0,
+      "sbp": 163.0,
+      "bmi": 29.4,
+      "potassium": 4.6,
+      "ntprobnp": 70.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0102",
+    "age": 64,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": 77.0,
+      "alt": 13.0,
+      "hemoglobin": 14.1,
+      "platelets": 165.0,
+      "ldl": 134.0,
+      "sbp": 115.0,
+      "bmi": 34.2,
+      "potassium": 4.6,
+      "ntprobnp": 40.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0103",
+    "age": 42,
+    "sex": "M",
+    "diagnoses": [
+      "E11.65",
+      "I10",
+      "K74"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "labs": {
+      "hba1c": 9.0,
+      "egfr": 88.0,
+      "alt": 16.0,
+      "hemoglobin": 15.7,
+      "platelets": 199.0,
+      "ldl": 85.0,
+      "sbp": 163.0,
+      "bmi": 24.0,
+      "potassium": 4.0,
+      "ntprobnp": null
+    },
+    "ecog": 0,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0104",
+    "age": 60,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "I50.9"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "labs": {
+      "hba1c": 6.1,
+      "egfr": 56.0,
+      "alt": 36.0,
+      "hemoglobin": 14.8,
+      "platelets": 266.0,
+      "ldl": 101.0,
+      "sbp": 122.0,
+      "bmi": 30.9,
+      "potassium": 4.1,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0105",
+    "age": 51,
+    "sex": "M",
+    "diagnoses": [
+      "I48.0"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.1,
+      "egfr": 71.0,
+      "alt": 28.0,
+      "hemoglobin": 12.3,
+      "platelets": 46.0,
+      "ldl": 79.0,
+      "sbp": 118.0,
+      "bmi": 24.3,
+      "potassium": 5.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0106",
+    "age": 44,
+    "sex": "F",
+    "diagnoses": [
+      "E11.9",
+      "I10"
+    ],
+    "medications": [
+      "metformin",
+      "empagliflozin",
+      "lisinopril",
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 7.1,
+      "egfr": 73.0,
+      "alt": 51.0,
+      "hemoglobin": 12.7,
+      "platelets": 209.0,
+      "ldl": 91.0,
+      "sbp": 142.0,
+      "bmi": 23.8,
+      "potassium": 3.7,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0107",
+    "age": 68,
+    "sex": "F",
+    "diagnoses": [
+      "B18.1"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 4.4,
+      "egfr": 70.0,
+      "alt": 24.0,
+      "hemoglobin": 12.1,
+      "platelets": 266.0,
+      "ldl": null,
+      "sbp": 120.0,
+      "bmi": 22.2,
+      "potassium": 4.4,
+      "ntprobnp": 69.0
+    },
+    "ecog": 0,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0108",
+    "age": 61,
+    "sex": "F",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [
+      "lisinopril",
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 6.1,
+      "egfr": 102.0,
+      "alt": 29.0,
+      "hemoglobin": 11.2,
+      "platelets": 319.0,
+      "ldl": 65.0,
+      "sbp": 171.0,
+      "bmi": 27.9,
+      "potassium": 3.1,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0109",
+    "age": 58,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "labs": {
+      "hba1c": 7.6,
+      "egfr": 85.0,
+      "alt": null,
+      "hemoglobin": 13.5,
+      "platelets": 249.0,
+      "ldl": 109.0,
+      "sbp": 126.0,
+      "bmi": 16.4,
+      "potassium": 5.1,
+      "ntprobnp": 80.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0110",
+    "age": 41,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "I10",
+      "E66"
+    ],
+    "medications": [
+      "metformin",
+      "empagliflozin"
+    ],
+    "labs": {
+      "hba1c": 6.4,
+      "egfr": 79.0,
+      "alt": 19.0,
+      "hemoglobin": null,
+      "platelets": 146.0,
+      "ldl": 128.0,
+      "sbp": 159.0,
+      "bmi": 36.3,
+      "potassium": 3.9,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0111",
+    "age": 48,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 9.9,
+      "egfr": 99.0,
+      "alt": 16.0,
+      "hemoglobin": 13.3,
+      "platelets": 244.0,
+      "ldl": 87.0,
+      "sbp": 131.0,
+      "bmi": 28.6,
+      "potassium": 3.8,
+      "ntprobnp": 234.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0112",
+    "age": 73,
+    "sex": "M",
+    "diagnoses": [
+      "J44.9",
+      "E66"
+    ],
+    "medications": [
+      "budesonide"
+    ],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 97.0,
+      "alt": 17.0,
+      "hemoglobin": null,
+      "platelets": 132.0,
+      "ldl": 144.0,
+      "sbp": 151.0,
+      "bmi": 34.4,
+      "potassium": 3.3,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0113",
+    "age": 18,
+    "sex": "F",
+    "diagnoses": [
+      "E66"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 4.9,
+      "egfr": 87.0,
+      "alt": 19.0,
+      "hemoglobin": 11.7,
+      "platelets": null,
+      "ldl": 142.0,
+      "sbp": 120.0,
+      "bmi": 37.5,
+      "potassium": 4.3,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": null,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0114",
+    "age": 63,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "I10"
+    ],
+    "medications": null,
+    "labs": {
+      "hba1c": 7.3,
+      "egfr": 61.0,
+      "alt": 15.0,
+      "hemoglobin": null,
+      "platelets": 196.0,
+      "ldl": null,
+      "sbp": 126.0,
+      "bmi": null,
+      "potassium": 4.9,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0115",
+    "age": 70,
+    "sex": "M",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [
+      "lisinopril",
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 5.1,
+      "egfr": 73.0,
+      "alt": 26.0,
+      "hemoglobin": 13.7,
+      "platelets": null,
+      "ldl": 149.0,
+      "sbp": 137.0,
+      "bmi": 23.7,
+      "potassium": 3.7,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0116",
+    "age": 58,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "I10"
+    ],
+    "medications": [
+      "metformin",
+      "glimepiride"
+    ],
+    "labs": {
+      "hba1c": 8.6,
+      "egfr": 87.0,
+      "alt": 16.0,
+      "hemoglobin": 12.6,
+      "platelets": null,
+      "ldl": 69.0,
+      "sbp": 143.0,
+      "bmi": 25.5,
+      "potassium": 4.5,
+      "ntprobnp": 130.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0117",
+    "age": 58,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 117.0,
+      "alt": 34.0,
+      "hemoglobin": null,
+      "platelets": 222.0,
+      "ldl": 81.0,
+      "sbp": 151.0,
+      "bmi": 26.2,
+      "potassium": 5.3,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0118",
+    "age": 59,
+    "sex": "F",
+    "diagnoses": [
+      "E11",
+      "I48.91"
+    ],
+    "medications": [
+      "metformin",
+      "insulin"
+    ],
+    "labs": {
+      "hba1c": 9.0,
+      "egfr": 75.0,
+      "alt": 17.0,
+      "hemoglobin": 14.3,
+      "platelets": 307.0,
+      "ldl": 128.0,
+      "sbp": 136.0,
+      "bmi": 18.1,
+      "potassium": 4.9,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0119",
+    "age": 46,
+    "sex": "F",
+    "diagnoses": [
+      "J44.9"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.0,
+      "egfr": 95.0,
+      "alt": 14.0,
+      "hemoglobin": 10.5,
+      "platelets": 266.0,
+      "ldl": 126.0,
+      "sbp": 136.0,
+      "bmi": 29.2,
+      "potassium": null,
+      "ntprobnp": 41.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0120",
+    "age": 63,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "J44.9",
+      "E78"
+    ],
+    "medications": [
+      "metformin",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 8.5,
+      "egfr": 80.0,
+      "alt": 45.0,
+      "hemoglobin": 13.6,
+      "platelets": 186.0,
+      "ldl": 84.0,
+      "sbp": 130.0,
+      "bmi": 26.2,
+      "potassium": null,
+      "ntprobnp": 212.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0121",
+    "age": 63,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "N18.2",
+      "I48.91",
+      "E66"
+    ],
+    "medications": [
+      "losartan",
+      "lisinopril",
+      "warfarin",
+      "semaglutide"
+    ],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 11.0,
+      "alt": 24.0,
+      "hemoglobin": 12.0,
+      "platelets": 241.0,
+      "ldl": 95.0,
+      "sbp": null,
+      "bmi": 42.7,
+      "potassium": 4.5,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0122",
+    "age": 53,
+    "sex": "F",
+    "diagnoses": [
+      "E78",
+      "E66"
+    ],
+    "medications": [
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": 93.0,
+      "alt": null,
+      "hemoglobin": 10.1,
+      "platelets": 327.0,
+      "ldl": 106.0,
+      "sbp": 134.0,
+      "bmi": 28.0,
+      "potassium": 4.3,
+      "ntprobnp": 109.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0123",
+    "age": 39,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "E78",
+      "E66"
+    ],
+    "medications": [
+      "lisinopril",
+      "losartan",
+      "rosuvastatin",
+      "semaglutide"
+    ],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 69.0,
+      "alt": 34.0,
+      "hemoglobin": 12.5,
+      "platelets": 326.0,
+      "ldl": 94.0,
+      "sbp": 129.0,
+      "bmi": 33.8,
+      "potassium": 4.9,
+      "ntprobnp": 102.0
+    },
+    "ecog": null,
+    "pregnant": null,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0124",
+    "age": 65,
+    "sex": "M",
+    "diagnoses": [
+      "I50.2",
+      "J44.9",
+      "E66"
+    ],
+    "medications": [
+      "sacubitril",
+      "prednisone"
+    ],
+    "labs": {
+      "hba1c": 5.2,
+      "egfr": 57.0,
+      "alt": null,
+      "hemoglobin": 13.7,
+      "platelets": 215.0,
+      "ldl": 134.0,
+      "sbp": 117.0,
+      "bmi": null,
+      "potassium": 4.6,
+      "ntprobnp": 2222.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0125",
+    "age": 77,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "E66",
+      "B18.1"
+    ],
+    "medications": [
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": 79.0,
+      "alt": 26.0,
+      "hemoglobin": 14.5,
+      "platelets": 175.0,
+      "ldl": 83.0,
+      "sbp": 121.0,
+      "bmi": 36.5,
+      "potassium": 3.8,
+      "ntprobnp": null
+    },
+    "ecog": 0,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0126",
+    "age": 61,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9",
+      "J44.9",
+      "E78"
+    ],
+    "medications": [
+      "insulin",
+      "atorvastatin",
+      "rosuvastatin"
+    ],
+    "labs": {
+      "hba1c": 8.9,
+      "egfr": 106.0,
+      "alt": 15.0,
+      "hemoglobin": 13.2,
+      "platelets": 260.0,
+      "ldl": 98.0,
+      "sbp": 134.0,
+      "bmi": 26.2,
+      "potassium": 3.9,
+      "ntprobnp": 95.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0127",
+    "age": 39,
+    "sex": "F",
+    "diagnoses": [
+      "J45"
+    ],
+    "medications": [
+      "fluticasone"
+    ],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 64.0,
+      "alt": 20.0,
+      "hemoglobin": 14.3,
+      "platelets": 276.0,
+      "ldl": 40.0,
+      "sbp": null,
+      "bmi": 35.6,
+      "potassium": 3.4,
+      "ntprobnp": 304.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0128",
+    "age": 34,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": null,
+      "egfr": 87.0,
+      "alt": 28.0,
+      "hemoglobin": 12.3,
+      "platelets": 208.0,
+      "ldl": 126.0,
+      "sbp": 117.0,
+      "bmi": 28.7,
+      "potassium": 4.3,
+      "ntprobnp": 71.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0129",
+    "age": 85,
+    "sex": "M",
+    "diagnoses": [
+      "E78"
+    ],
+    "medications": [
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.2,
+      "egfr": 90.0,
+      "alt": 6.0,
+      "hemoglobin": 14.5,
+      "platelets": 417.0,
+      "ldl": null,
+      "sbp": 121.0,
+      "bmi": 27.0,
+      "potassium": 4.1,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0130",
+    "age": 58,
+    "sex": "F",
+    "diagnoses": [
+      "E11.9",
+      "I10",
+      "M81"
+    ],
+    "medications": [
+      "metformin",
+      "empagliflozin",
+      "alendronate"
+    ],
+    "labs": {
+      "hba1c": 8.7,
+      "egfr": 38.0,
+      "alt": 73.0,
+      "hemoglobin": 13.4,
+      "platelets": 211.0,
+      "ldl": 168.0,
+      "sbp": 145.0,
+      "bmi": 27.6,
+      "potassium": 4.1,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0131",
+    "age": 40,
+    "sex": "M",
+    "diagnoses": null,
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 4.9,
+      "egfr": 98.0,
+      "alt": 41.0,
+      "hemoglobin": 13.6,
+      "platelets": null,
+      "ldl": 81.0,
+      "sbp": 148.0,
+      "bmi": 24.5,
+      "potassium": null,
+      "ntprobnp": 409.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0132",
+    "age": 65,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "I48.91"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 97.0,
+      "alt": 47.0,
+      "hemoglobin": 13.4,
+      "platelets": 248.0,
+      "ldl": 140.0,
+      "sbp": 164.0,
+      "bmi": 29.9,
+      "potassium": 3.6,
+      "ntprobnp": 46.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0133",
+    "age": 77,
+    "sex": "M",
+    "diagnoses": [
+      "C34.1",
+      "I48.0"
+    ],
+    "medications": [
+      "apixaban",
+      "warfarin"
+    ],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 77.0,
+      "alt": null,
+      "hemoglobin": 15.0,
+      "platelets": 380.0,
+      "ldl": 146.0,
+      "sbp": 124.0,
+      "bmi": 26.0,
+      "potassium": null,
+      "ntprobnp": null
+    },
+    "ecog": 1,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0134",
+    "age": 61,
+    "sex": "F",
+    "diagnoses": [
+      "E11.9",
+      "I10"
+    ],
+    "medications": [
+      "metformin",
+      "insulin",
+      "empagliflozin"
+    ],
+    "labs": {
+      "hba1c": 6.8,
+      "egfr": 69.0,
+      "alt": null,
+      "hemoglobin": 12.9,
+      "platelets": 290.0,
+      "ldl": 55.0,
+      "sbp": 131.0,
+      "bmi": 30.0,
+      "potassium": null,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0135",
+    "age": 36,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.0,
+      "egfr": 88.0,
+      "alt": 21.0,
+      "hemoglobin": 11.8,
+      "platelets": 214.0,
+      "ldl": 68.0,
+      "sbp": 114.0,
+      "bmi": 33.7,
+      "potassium": 4.2,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": null,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0136",
+    "age": 37,
+    "sex": "M",
+    "diagnoses": [
+      "E66",
+      "K74"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 4.9,
+      "egfr": 103.0,
+      "alt": 50.0,
+      "hemoglobin": 13.9,
+      "platelets": 79.0,
+      "ldl": 106.0,
+      "sbp": 132.0,
+      "bmi": null,
+      "potassium": 4.5,
+      "ntprobnp": 97.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0137",
+    "age": 57,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 71.0,
+      "alt": 22.0,
+      "hemoglobin": 15.5,
+      "platelets": 216.0,
+      "ldl": 84.0,
+      "sbp": 126.0,
+      "bmi": 29.2,
+      "potassium": 5.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0138",
+    "age": 45,
+    "sex": "F",
+    "diagnoses": [
+      "E78",
+      "E66"
+    ],
+    "medications": null,
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 83.0,
+      "alt": 18.0,
+      "hemoglobin": null,
+      "platelets": 363.0,
+      "ldl": 159.0,
+      "sbp": 126.0,
+      "bmi": 32.8,
+      "potassium": 5.4,
+      "ntprobnp": null
+    },
+    "ecog": 1,
+    "pregnant": null,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0139",
+    "age": 36,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 7.7,
+      "egfr": 81.0,
+      "alt": 18.0,
+      "hemoglobin": 9.7,
+      "platelets": 334.0,
+      "ldl": 91.0,
+      "sbp": 114.0,
+      "bmi": 21.7,
+      "potassium": 4.2,
+      "ntprobnp": 369.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0140",
+    "age": 30,
+    "sex": "F",
+    "diagnoses": [
+      "E11.9"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 9.4,
+      "egfr": 69.0,
+      "alt": 22.0,
+      "hemoglobin": 12.0,
+      "platelets": 241.0,
+      "ldl": 135.0,
+      "sbp": 131.0,
+      "bmi": 23.6,
+      "potassium": 4.4,
+      "ntprobnp": 297.0
+    },
+    "ecog": null,
+    "pregnant": null,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0141",
+    "age": 69,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "E66"
+    ],
+    "medications": [
+      "metformin",
+      "empagliflozin"
+    ],
+    "labs": {
+      "hba1c": 8.1,
+      "egfr": 64.0,
+      "alt": 15.0,
+      "hemoglobin": null,
+      "platelets": 324.0,
+      "ldl": 109.0,
+      "sbp": 118.0,
+      "bmi": 39.5,
+      "potassium": 5.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0142",
+    "age": 49,
+    "sex": "F",
+    "diagnoses": [
+      "N18.2",
+      "I50.2",
+      "E78"
+    ],
+    "medications": [
+      "atorvastatin",
+      "rosuvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.0,
+      "egfr": 59.0,
+      "alt": 16.0,
+      "hemoglobin": 11.3,
+      "platelets": 194.0,
+      "ldl": 99.0,
+      "sbp": 131.0,
+      "bmi": 27.5,
+      "potassium": 4.3,
+      "ntprobnp": 601.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0143",
+    "age": 36,
+    "sex": "M",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 102.0,
+      "alt": 27.0,
+      "hemoglobin": 16.0,
+      "platelets": null,
+      "ldl": 103.0,
+      "sbp": null,
+      "bmi": 19.7,
+      "potassium": 3.5,
+      "ntprobnp": 122.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0144",
+    "age": 45,
+    "sex": "F",
+    "diagnoses": [
+      "E66"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.1,
+      "egfr": 75.0,
+      "alt": 51.0,
+      "hemoglobin": 13.5,
+      "platelets": null,
+      "ldl": 96.0,
+      "sbp": 126.0,
+      "bmi": 31.0,
+      "potassium": 4.4,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": null,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0145",
+    "age": 63,
+    "sex": "M",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": null,
+      "egfr": 85.0,
+      "alt": 16.0,
+      "hemoglobin": 13.6,
+      "platelets": 146.0,
+      "ldl": 80.0,
+      "sbp": 168.0,
+      "bmi": 26.4,
+      "potassium": 5.2,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0146",
+    "age": 54,
+    "sex": "F",
+    "diagnoses": [
+      "E11",
+      "I10",
+      "J44.9"
+    ],
+    "medications": [
+      "lisinopril",
+      "budesonide"
+    ],
+    "labs": {
+      "hba1c": 7.8,
+      "egfr": 99.0,
+      "alt": 44.0,
+      "hemoglobin": 14.0,
+      "platelets": null,
+      "ldl": 133.0,
+      "sbp": 151.0,
+      "bmi": 21.4,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": 0,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0147",
+    "age": 83,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": null,
+      "egfr": 98.0,
+      "alt": 86.0,
+      "hemoglobin": 15.1,
+      "platelets": 261.0,
+      "ldl": 139.0,
+      "sbp": 117.0,
+      "bmi": 27.5,
+      "potassium": 4.0,
+      "ntprobnp": 124.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0148",
+    "age": 61,
+    "sex": "F",
+    "diagnoses": [
+      "E78"
+    ],
+    "medications": [
+      "rosuvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 99.0,
+      "alt": 20.0,
+      "hemoglobin": 12.5,
+      "platelets": 248.0,
+      "ldl": 166.0,
+      "sbp": null,
+      "bmi": 22.7,
+      "potassium": 4.3,
+      "ntprobnp": 38.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0149",
+    "age": 75,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "I48.91",
+      "J44.9",
+      "B18.1"
+    ],
+    "medications": [
+      "lisinopril",
+      "budesonide"
+    ],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 86.0,
+      "alt": 53.0,
+      "hemoglobin": 15.1,
+      "platelets": 329.0,
+      "ldl": 92.0,
+      "sbp": 143.0,
+      "bmi": 25.9,
+      "potassium": 4.2,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0150",
+    "age": 58,
+    "sex": "F",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": 81.0,
+      "alt": 20.0,
+      "hemoglobin": 10.7,
+      "platelets": 255.0,
+      "ldl": 105.0,
+      "sbp": 146.0,
+      "bmi": 27.9,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0151",
+    "age": 64,
+    "sex": "F",
+    "diagnoses": [
+      "N18.2",
+      "E66"
+    ],
+    "medications": null,
+    "labs": {
+      "hba1c": 5.2,
+      "egfr": 36.0,
+      "alt": 21.0,
+      "hemoglobin": 12.0,
+      "platelets": 365.0,
+      "ldl": 127.0,
+      "sbp": 104.0,
+      "bmi": 27.8,
+      "potassium": 4.4,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0152",
+    "age": 72,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": null,
+      "alt": 10.0,
+      "hemoglobin": 13.9,
+      "platelets": 349.0,
+      "ldl": 144.0,
+      "sbp": 116.0,
+      "bmi": 20.7,
+      "potassium": 4.5,
+      "ntprobnp": 14.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0153",
+    "age": 37,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 95.0,
+      "alt": null,
+      "hemoglobin": 10.9,
+      "platelets": 363.0,
+      "ldl": 156.0,
+      "sbp": 135.0,
+      "bmi": 25.3,
+      "potassium": 4.2,
+      "ntprobnp": 272.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0154",
+    "age": 75,
+    "sex": "M",
+    "diagnoses": [
+      "E78"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 4.9,
+      "egfr": 102.0,
+      "alt": 20.0,
+      "hemoglobin": 15.5,
+      "platelets": 242.0,
+      "ldl": 168.0,
+      "sbp": 133.0,
+      "bmi": null,
+      "potassium": null,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0155",
+    "age": 92,
+    "sex": "M",
+    "diagnoses": [
+      "E78",
+      "E66"
+    ],
+    "medications": [
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 75.0,
+      "alt": 21.0,
+      "hemoglobin": null,
+      "platelets": 231.0,
+      "ldl": 40.0,
+      "sbp": 85.0,
+      "bmi": 39.7,
+      "potassium": 4.9,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0156",
+    "age": 49,
+    "sex": "M",
+    "diagnoses": [
+      "E11.65",
+      "I10",
+      "E66"
+    ],
+    "medications": [
+      "metformin",
+      "empagliflozin",
+      "semaglutide",
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 6.9,
+      "egfr": 83.0,
+      "alt": 13.0,
+      "hemoglobin": 15.3,
+      "platelets": 244.0,
+      "ldl": 84.0,
+      "sbp": 151.0,
+      "bmi": 28.6,
+      "potassium": 3.8,
+      "ntprobnp": 28.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0157",
+    "age": 33,
+    "sex": "F",
+    "diagnoses": [
+      "I48.0",
+      "E66"
+    ],
+    "medications": [
+      "apixaban",
+      "warfarin"
+    ],
+    "labs": {
+      "hba1c": null,
+      "egfr": 82.0,
+      "alt": 18.0,
+      "hemoglobin": 11.8,
+      "platelets": 237.0,
+      "ldl": 107.0,
+      "sbp": 113.0,
+      "bmi": 24.9,
+      "potassium": 4.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": null,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0158",
+    "age": 55,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "labs": {
+      "hba1c": 7.6,
+      "egfr": null,
+      "alt": 14.0,
+      "hemoglobin": 12.5,
+      "platelets": 276.0,
+      "ldl": 77.0,
+      "sbp": 134.0,
+      "bmi": null,
+      "potassium": 3.8,
+      "ntprobnp": 59.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0159",
+    "age": 68,
+    "sex": "F",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 83.0,
+      "alt": 48.0,
+      "hemoglobin": 14.4,
+      "platelets": null,
+      "ldl": 102.0,
+      "sbp": 157.0,
+      "bmi": 26.2,
+      "potassium": 5.1,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0160",
+    "age": 68,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9",
+      "I10"
+    ],
+    "medications": null,
+    "labs": {
+      "hba1c": 7.8,
+      "egfr": 83.0,
+      "alt": 42.0,
+      "hemoglobin": null,
+      "platelets": 288.0,
+      "ldl": null,
+      "sbp": 138.0,
+      "bmi": 28.5,
+      "potassium": 4.9,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0161",
+    "age": 38,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.0,
+      "egfr": 91.0,
+      "alt": 13.0,
+      "hemoglobin": 12.4,
+      "platelets": 263.0,
+      "ldl": 76.0,
+      "sbp": 119.0,
+      "bmi": 20.7,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": null,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0162",
+    "age": 49,
+    "sex": "F",
+    "diagnoses": [
+      "C34.9",
+      "M06.9"
+    ],
+    "medications": [
+      "methotrexate"
+    ],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": 70.0,
+      "alt": 24.0,
+      "hemoglobin": 11.5,
+      "platelets": null,
+      "ldl": 120.0,
+      "sbp": 124.0,
+      "bmi": 30.5,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": 0,
+    "pregnant": null,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0163",
+    "age": 61,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "N18.2",
+      "E66"
+    ],
+    "medications": [
+      "lisinopril",
+      "epoetin alfa"
+    ],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 29.0,
+      "alt": 25.0,
+      "hemoglobin": 12.2,
+      "platelets": 177.0,
+      "ldl": 115.0,
+      "sbp": 145.0,
+      "bmi": 29.7,
+      "potassium": 3.9,
+      "ntprobnp": null
+    },
+    "ecog": 3,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0164",
+    "age": 52,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "E78"
+    ],
+    "medications": [
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 5.1,
+      "egfr": 81.0,
+      "alt": 16.0,
+      "hemoglobin": 12.5,
+      "platelets": null,
+      "ldl": 141.0,
+      "sbp": 172.0,
+      "bmi": 23.8,
+      "potassium": 4.9,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0165",
+    "age": 36,
+    "sex": "M",
+    "diagnoses": [
+      "C61"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 113.0,
+      "alt": 17.0,
+      "hemoglobin": 13.7,
+      "platelets": 275.0,
+      "ldl": 84.0,
+      "sbp": null,
+      "bmi": 26.0,
+      "potassium": null,
+      "ntprobnp": 94.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0166",
+    "age": 82,
+    "sex": "M",
+    "diagnoses": [
+      "N18.2"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.4,
+      "egfr": 60.0,
+      "alt": 23.0,
+      "hemoglobin": 14.5,
+      "platelets": 360.0,
+      "ldl": 79.0,
+      "sbp": null,
+      "bmi": 22.4,
+      "potassium": 4.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0167",
+    "age": 60,
+    "sex": "M",
+    "diagnoses": [
+      "M05.7",
+      "I48.0"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.1,
+      "egfr": null,
+      "alt": 13.0,
+      "hemoglobin": null,
+      "platelets": 245.0,
+      "ldl": 86.0,
+      "sbp": null,
+      "bmi": null,
+      "potassium": 4.8,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0168",
+    "age": 58,
+    "sex": "M",
+    "diagnoses": [
+      "E11.65"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "labs": {
+      "hba1c": 8.1,
+      "egfr": 93.0,
+      "alt": 27.0,
+      "hemoglobin": 14.3,
+      "platelets": 156.0,
+      "ldl": null,
+      "sbp": 120.0,
+      "bmi": 26.3,
+      "potassium": null,
+      "ntprobnp": 51.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0169",
+    "age": 74,
+    "sex": "F",
+    "diagnoses": [
+      "N18.4",
+      "I50.2",
+      "J44.9"
+    ],
+    "medications": [
+      "lisinopril",
+      "sacubitril",
+      "budesonide"
+    ],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 38.0,
+      "alt": 29.0,
+      "hemoglobin": 10.3,
+      "platelets": 209.0,
+      "ldl": 147.0,
+      "sbp": 120.0,
+      "bmi": 22.4,
+      "potassium": 4.7,
+      "ntprobnp": 254.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0170",
+    "age": 30,
+    "sex": "M",
+    "diagnoses": [
+      "J45"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 71.0,
+      "alt": 28.0,
+      "hemoglobin": 14.2,
+      "platelets": 312.0,
+      "ldl": 106.0,
+      "sbp": 134.0,
+      "bmi": null,
+      "potassium": 4.5,
+      "ntprobnp": 27.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0171",
+    "age": 64,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 86.0,
+      "alt": 33.0,
+      "hemoglobin": 15.1,
+      "platelets": 261.0,
+      "ldl": 103.0,
+      "sbp": 144.0,
+      "bmi": 24.8,
+      "potassium": null,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0172",
+    "age": 55,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "M81"
+    ],
+    "medications": [
+      "alendronate"
+    ],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 68.0,
+      "alt": 24.0,
+      "hemoglobin": 11.1,
+      "platelets": 224.0,
+      "ldl": 138.0,
+      "sbp": 153.0,
+      "bmi": 20.3,
+      "potassium": 4.7,
+      "ntprobnp": 90.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0173",
+    "age": 54,
+    "sex": "M",
+    "diagnoses": [
+      "N18.4"
+    ],
+    "medications": [
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": 36.0,
+      "alt": 36.0,
+      "hemoglobin": 10.7,
+      "platelets": 196.0,
+      "ldl": null,
+      "sbp": 140.0,
+      "bmi": 17.1,
+      "potassium": 5.2,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0174",
+    "age": 44,
+    "sex": "M",
+    "diagnoses": [
+      "J45",
+      "E10"
+    ],
+    "medications": [
+      "fluticasone",
+      "insulin"
+    ],
+    "labs": {
+      "hba1c": 7.9,
+      "egfr": null,
+      "alt": 23.0,
+      "hemoglobin": 11.4,
+      "platelets": null,
+      "ldl": 64.0,
+      "sbp": 127.0,
+      "bmi": 29.3,
+      "potassium": 4.4,
+      "ntprobnp": 48.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0175",
+    "age": 59,
+    "sex": "F",
+    "diagnoses": [
+      "N18.3",
+      "E78"
+    ],
+    "medications": [
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 6.1,
+      "egfr": 36.0,
+      "alt": 48.0,
+      "hemoglobin": null,
+      "platelets": 180.0,
+      "ldl": 141.0,
+      "sbp": 122.0,
+      "bmi": 22.7,
+      "potassium": 4.2,
+      "ntprobnp": 300.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0176",
+    "age": 40,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65"
+    ],
+    "medications": [
+      "metformin",
+      "empagliflozin",
+      "glimepiride"
+    ],
+    "labs": {
+      "hba1c": 8.2,
+      "egfr": 105.0,
+      "alt": null,
+      "hemoglobin": 12.3,
+      "platelets": 319.0,
+      "ldl": 107.0,
+      "sbp": 110.0,
+      "bmi": 38.5,
+      "potassium": 3.8,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0177",
+    "age": 40,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": null,
+      "egfr": 75.0,
+      "alt": 16.0,
+      "hemoglobin": 15.0,
+      "platelets": 209.0,
+      "ldl": 40.0,
+      "sbp": 132.0,
+      "bmi": 22.3,
+      "potassium": 4.5,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0178",
+    "age": 75,
+    "sex": "M",
+    "diagnoses": [
+      "M05.7",
+      "E78"
+    ],
+    "medications": [
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 4.8,
+      "egfr": 75.0,
+      "alt": 18.0,
+      "hemoglobin": 14.2,
+      "platelets": 251.0,
+      "ldl": 108.0,
+      "sbp": 137.0,
+      "bmi": 22.0,
+      "potassium": 3.8,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0179",
+    "age": 65,
+    "sex": "F",
+    "diagnoses": [
+      "E11",
+      "C34.1",
+      "E78"
+    ],
+    "medications": [
+      "metformin",
+      "insulin",
+      "semaglutide",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 9.7,
+      "egfr": 76.0,
+      "alt": 18.0,
+      "hemoglobin": 12.2,
+      "platelets": 287.0,
+      "ldl": 73.0,
+      "sbp": 109.0,
+      "bmi": 16.0,
+      "potassium": 4.6,
+      "ntprobnp": 73.0
+    },
+    "ecog": 0,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0180",
+    "age": 46,
+    "sex": "F",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": null,
+      "egfr": 96.0,
+      "alt": 25.0,
+      "hemoglobin": 12.0,
+      "platelets": 333.0,
+      "ldl": 67.0,
+      "sbp": 171.0,
+      "bmi": 26.9,
+      "potassium": 4.4,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0181",
+    "age": 64,
+    "sex": "F",
+    "diagnoses": [
+      "J44.9"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.4,
+      "egfr": 86.0,
+      "alt": 18.0,
+      "hemoglobin": 16.3,
+      "platelets": 158.0,
+      "ldl": 92.0,
+      "sbp": null,
+      "bmi": 36.2,
+      "potassium": 3.7,
+      "ntprobnp": 127.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0182",
+    "age": 60,
+    "sex": "F",
+    "diagnoses": [
+      "M81"
+    ],
+    "medications": [
+      "alendronate"
+    ],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": 92.0,
+      "alt": 28.0,
+      "hemoglobin": 13.4,
+      "platelets": 263.0,
+      "ldl": null,
+      "sbp": 103.0,
+      "bmi": 26.4,
+      "potassium": 3.7,
+      "ntprobnp": 112.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0183",
+    "age": 66,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "E66"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.2,
+      "egfr": 93.0,
+      "alt": 13.0,
+      "hemoglobin": 12.9,
+      "platelets": 389.0,
+      "ldl": 84.0,
+      "sbp": 149.0,
+      "bmi": 40.4,
+      "potassium": 4.6,
+      "ntprobnp": 655.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0184",
+    "age": 68,
+    "sex": "M",
+    "diagnoses": [
+      "E11",
+      "M05.7",
+      "E66"
+    ],
+    "medications": [
+      "empagliflozin"
+    ],
+    "labs": {
+      "hba1c": 9.0,
+      "egfr": 67.0,
+      "alt": 13.0,
+      "hemoglobin": 15.1,
+      "platelets": 266.0,
+      "ldl": 138.0,
+      "sbp": 117.0,
+      "bmi": 30.4,
+      "potassium": 4.9,
+      "ntprobnp": 27.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0185",
+    "age": 66,
+    "sex": "M",
+    "diagnoses": [
+      "I48.0",
+      "J44.9"
+    ],
+    "medications": [
+      "budesonide"
+    ],
+    "labs": {
+      "hba1c": 6.1,
+      "egfr": 67.0,
+      "alt": 34.0,
+      "hemoglobin": 17.1,
+      "platelets": 320.0,
+      "ldl": 109.0,
+      "sbp": 109.0,
+      "bmi": 20.9,
+      "potassium": 4.1,
+      "ntprobnp": 52.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0186",
+    "age": 39,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 4.8,
+      "egfr": 95.0,
+      "alt": null,
+      "hemoglobin": 14.4,
+      "platelets": 227.0,
+      "ldl": 76.0,
+      "sbp": 125.0,
+      "bmi": 22.9,
+      "potassium": 4.9,
+      "ntprobnp": 90.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0187",
+    "age": 37,
+    "sex": "F",
+    "diagnoses": null,
+    "medications": [
+      "losartan",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.0,
+      "egfr": 106.0,
+      "alt": 27.0,
+      "hemoglobin": 11.7,
+      "platelets": 239.0,
+      "ldl": 99.0,
+      "sbp": 167.0,
+      "bmi": 26.1,
+      "potassium": 4.4,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0188",
+    "age": 67,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "I50.2",
+      "E78"
+    ],
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 56.0,
+      "alt": 19.0,
+      "hemoglobin": 12.0,
+      "platelets": 322.0,
+      "ldl": 132.0,
+      "sbp": 145.0,
+      "bmi": 28.4,
+      "potassium": 3.7,
+      "ntprobnp": 1926.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0189",
+    "age": 68,
+    "sex": "M",
+    "diagnoses": [
+      "E11",
+      "I48.91",
+      "E66"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "labs": {
+      "hba1c": 9.5,
+      "egfr": 60.0,
+      "alt": 28.0,
+      "hemoglobin": 12.8,
+      "platelets": 157.0,
+      "ldl": 117.0,
+      "sbp": 120.0,
+      "bmi": 37.8,
+      "potassium": 3.7,
+      "ntprobnp": 49.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0190",
+    "age": 62,
+    "sex": "M",
+    "diagnoses": [
+      "N18.3",
+      "J45",
+      "E66"
+    ],
+    "medications": [
+      "lisinopril",
+      "fluticasone"
+    ],
+    "labs": {
+      "hba1c": 5.2,
+      "egfr": 35.0,
+      "alt": 15.0,
+      "hemoglobin": 13.3,
+      "platelets": 225.0,
+      "ldl": 90.0,
+      "sbp": 130.0,
+      "bmi": 28.9,
+      "potassium": 4.9,
+      "ntprobnp": 61.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0191",
+    "age": 67,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "C34.9",
+      "E78"
+    ],
+    "medications": [
+      "lisinopril",
+      "dexamethasone",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 67.0,
+      "alt": 38.0,
+      "hemoglobin": 12.5,
+      "platelets": 186.0,
+      "ldl": 155.0,
+      "sbp": 169.0,
+      "bmi": 28.2,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0192",
+    "age": 60,
+    "sex": "F",
+    "diagnoses": [
+      "N18.3",
+      "M81"
+    ],
+    "medications": [
+      "lisinopril",
+      "losartan",
+      "alendronate"
+    ],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": 55.0,
+      "alt": 25.0,
+      "hemoglobin": 13.0,
+      "platelets": 242.0,
+      "ldl": 99.0,
+      "sbp": 115.0,
+      "bmi": 18.8,
+      "potassium": 4.7,
+      "ntprobnp": null
+    },
+    "ecog": 1,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0193",
+    "age": 35,
+    "sex": "M",
+    "diagnoses": [
+      "E11.65",
+      "I10",
+      "M06.9"
+    ],
+    "medications": [
+      "metformin",
+      "losartan",
+      "prednisone"
+    ],
+    "labs": {
+      "hba1c": 7.6,
+      "egfr": 93.0,
+      "alt": 61.0,
+      "hemoglobin": 15.7,
+      "platelets": 270.0,
+      "ldl": 136.0,
+      "sbp": 139.0,
+      "bmi": 25.8,
+      "potassium": 4.7,
+      "ntprobnp": 296.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0194",
+    "age": 50,
+    "sex": "F",
+    "diagnoses": [
+      "I50.2"
+    ],
+    "medications": [
+      "sacubitril"
+    ],
+    "labs": {
+      "hba1c": 6.2,
+      "egfr": 88.0,
+      "alt": 11.0,
+      "hemoglobin": 13.0,
+      "platelets": 186.0,
+      "ldl": 74.0,
+      "sbp": 111.0,
+      "bmi": 32.5,
+      "potassium": 4.6,
+      "ntprobnp": 812.0
+    },
+    "ecog": null,
+    "pregnant": true,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0195",
+    "age": 75,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.0,
+      "egfr": 78.0,
+      "alt": 35.0,
+      "hemoglobin": 12.5,
+      "platelets": 300.0,
+      "ldl": null,
+      "sbp": 109.0,
+      "bmi": 26.2,
+      "potassium": 4.9,
+      "ntprobnp": 104.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0196",
+    "age": 53,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65"
+    ],
+    "medications": [
+      "metformin",
+      "glimepiride"
+    ],
+    "labs": {
+      "hba1c": 8.0,
+      "egfr": 94.0,
+      "alt": null,
+      "hemoglobin": 12.7,
+      "platelets": 299.0,
+      "ldl": null,
+      "sbp": 144.0,
+      "bmi": 32.1,
+      "potassium": 4.2,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0197",
+    "age": 66,
+    "sex": "F",
+    "diagnoses": [
+      "E11.9",
+      "I10"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "labs": {
+      "hba1c": 9.8,
+      "egfr": 84.0,
+      "alt": 18.0,
+      "hemoglobin": 14.3,
+      "platelets": 212.0,
+      "ldl": 153.0,
+      "sbp": null,
+      "bmi": 27.3,
+      "potassium": 3.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0198",
+    "age": 44,
+    "sex": "M",
+    "diagnoses": [
+      "E11",
+      "E66"
+    ],
+    "medications": [
+      "metformin",
+      "empagliflozin"
+    ],
+    "labs": {
+      "hba1c": 7.4,
+      "egfr": 108.0,
+      "alt": 25.0,
+      "hemoglobin": 15.5,
+      "platelets": 205.0,
+      "ldl": 152.0,
+      "sbp": 128.0,
+      "bmi": 36.0,
+      "potassium": 4.4,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0199",
+    "age": 18,
+    "sex": "F",
+    "diagnoses": [
+      "J45",
+      "E78"
+    ],
+    "medications": [
+      "fluticasone",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.4,
+      "egfr": 83.0,
+      "alt": 41.0,
+      "hemoglobin": 14.9,
+      "platelets": 201.0,
+      "ldl": 107.0,
+      "sbp": null,
+      "bmi": 29.2,
+      "potassium": 4.1,
+      "ntprobnp": 406.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0200",
+    "age": 31,
+    "sex": "M",
+    "diagnoses": [
+      "E11.65",
+      "I10",
+      "E78"
+    ],
+    "medications": [
+      "semaglutide",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 10.8,
+      "egfr": 68.0,
+      "alt": 15.0,
+      "hemoglobin": 15.3,
+      "platelets": null,
+      "ldl": 80.0,
+      "sbp": 170.0,
+      "bmi": 29.1,
+      "potassium": 4.1,
+      "ntprobnp": null
+    },
+    "ecog": 0,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0201",
+    "age": 46,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.0,
+      "egfr": 100.0,
+      "alt": 44.0,
+      "hemoglobin": 13.8,
+      "platelets": 194.0,
+      "ldl": 173.0,
+      "sbp": 104.0,
+      "bmi": 20.6,
+      "potassium": 4.6,
+      "ntprobnp": 330.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0202",
+    "age": 41,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 4.8,
+      "egfr": 107.0,
+      "alt": 45.0,
+      "hemoglobin": 12.4,
+      "platelets": 86.0,
+      "ldl": 108.0,
+      "sbp": 139.0,
+      "bmi": 34.2,
+      "potassium": 3.9,
+      "ntprobnp": 366.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0203",
+    "age": 38,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "I10"
+    ],
+    "medications": [
+      "metformin",
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 8.6,
+      "egfr": 93.0,
+      "alt": 44.0,
+      "hemoglobin": 11.7,
+      "platelets": 104.0,
+      "ldl": 80.0,
+      "sbp": 136.0,
+      "bmi": 30.3,
+      "potassium": 3.1,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0204",
+    "age": 32,
+    "sex": "M",
+    "diagnoses": [
+      "J44.9",
+      "E66"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 89.0,
+      "alt": 72.0,
+      "hemoglobin": 16.0,
+      "platelets": 327.0,
+      "ldl": 133.0,
+      "sbp": 147.0,
+      "bmi": 27.5,
+      "potassium": 4.9,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0205",
+    "age": 65,
+    "sex": "M",
+    "diagnoses": [
+      "I50.9",
+      "J44.9",
+      "C61"
+    ],
+    "medications": [
+      "sacubitril",
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 45.0,
+      "alt": 19.0,
+      "hemoglobin": 13.3,
+      "platelets": 206.0,
+      "ldl": 88.0,
+      "sbp": null,
+      "bmi": 25.7,
+      "potassium": 5.1,
+      "ntprobnp": 1016.0
+    },
+    "ecog": 1,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0206",
+    "age": 79,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65"
+    ],
+    "medications": [
+      "metformin",
+      "insulin"
+    ],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": 70.0,
+      "alt": 30.0,
+      "hemoglobin": 11.2,
+      "platelets": null,
+      "ldl": 93.0,
+      "sbp": 124.0,
+      "bmi": 29.7,
+      "potassium": 4.7,
+      "ntprobnp": 97.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0207",
+    "age": 66,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9",
+      "E78"
+    ],
+    "medications": [
+      "insulin",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 9.5,
+      "egfr": 68.0,
+      "alt": 23.0,
+      "hemoglobin": 14.3,
+      "platelets": 217.0,
+      "ldl": 186.0,
+      "sbp": 127.0,
+      "bmi": 26.7,
+      "potassium": 4.8,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0208",
+    "age": 58,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.0,
+      "egfr": 40.0,
+      "alt": 20.0,
+      "hemoglobin": 12.5,
+      "platelets": 207.0,
+      "ldl": 136.0,
+      "sbp": 140.0,
+      "bmi": 20.6,
+      "potassium": 5.2,
+      "ntprobnp": 29.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0209",
+    "age": 59,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9",
+      "I10"
+    ],
+    "medications": [
+      "metformin",
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 8.2,
+      "egfr": 97.0,
+      "alt": 12.0,
+      "hemoglobin": 13.0,
+      "platelets": 287.0,
+      "ldl": 111.0,
+      "sbp": 168.0,
+      "bmi": 20.6,
+      "potassium": 5.4,
+      "ntprobnp": 26.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0210",
+    "age": 38,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "E78"
+    ],
+    "medications": [
+      "metformin",
+      "empagliflozin",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 8.2,
+      "egfr": 79.0,
+      "alt": 25.0,
+      "hemoglobin": 12.4,
+      "platelets": 240.0,
+      "ldl": 103.0,
+      "sbp": 107.0,
+      "bmi": 27.3,
+      "potassium": 3.9,
+      "ntprobnp": 40.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0211",
+    "age": 60,
+    "sex": "M",
+    "diagnoses": [
+      "J45"
+    ],
+    "medications": [
+      "fluticasone"
+    ],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": null,
+      "alt": 19.0,
+      "hemoglobin": 16.2,
+      "platelets": 277.0,
+      "ldl": null,
+      "sbp": 126.0,
+      "bmi": 22.4,
+      "potassium": null,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0212",
+    "age": 55,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "I50.9"
+    ],
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 4.9,
+      "egfr": 77.0,
+      "alt": 17.0,
+      "hemoglobin": 12.8,
+      "platelets": 417.0,
+      "ldl": 81.0,
+      "sbp": 129.0,
+      "bmi": 26.9,
+      "potassium": 3.9,
+      "ntprobnp": 2487.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0213",
+    "age": 55,
+    "sex": "F",
+    "diagnoses": [
+      "E11.9",
+      "M81"
+    ],
+    "medications": [
+      "empagliflozin"
+    ],
+    "labs": {
+      "hba1c": 9.2,
+      "egfr": 76.0,
+      "alt": 16.0,
+      "hemoglobin": 12.0,
+      "platelets": 315.0,
+      "ldl": 116.0,
+      "sbp": 123.0,
+      "bmi": 20.6,
+      "potassium": 3.8,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0214",
+    "age": 66,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "C34.1",
+      "E78"
+    ],
+    "medications": [
+      "metformin",
+      "insulin",
+      "semaglutide",
+      "glimepiride",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 8.2,
+      "egfr": 85.0,
+      "alt": null,
+      "hemoglobin": 11.9,
+      "platelets": null,
+      "ldl": 86.0,
+      "sbp": 129.0,
+      "bmi": 21.7,
+      "potassium": 4.6,
+      "ntprobnp": 89.0
+    },
+    "ecog": 0,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0215",
+    "age": 55,
+    "sex": "M",
+    "diagnoses": [
+      "I50.9",
+      "M05.7"
+    ],
+    "medications": [
+      "valsartan"
+    ],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": 44.0,
+      "alt": 27.0,
+      "hemoglobin": 11.8,
+      "platelets": 183.0,
+      "ldl": 49.0,
+      "sbp": 110.0,
+      "bmi": 34.2,
+      "potassium": 4.2,
+      "ntprobnp": 2102.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0216",
+    "age": 92,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 72.0,
+      "alt": 37.0,
+      "hemoglobin": 9.8,
+      "platelets": 234.0,
+      "ldl": null,
+      "sbp": 136.0,
+      "bmi": 30.0,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0217",
+    "age": 65,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "J44.9"
+    ],
+    "medications": [
+      "metformin",
+      "empagliflozin"
+    ],
+    "labs": {
+      "hba1c": 10.0,
+      "egfr": 111.0,
+      "alt": 32.0,
+      "hemoglobin": 12.9,
+      "platelets": 160.0,
+      "ldl": null,
+      "sbp": 117.0,
+      "bmi": 28.0,
+      "potassium": 4.3,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0218",
+    "age": 41,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "M05.7"
+    ],
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 98.0,
+      "alt": 68.0,
+      "hemoglobin": 10.7,
+      "platelets": 220.0,
+      "ldl": 135.0,
+      "sbp": 146.0,
+      "bmi": 32.6,
+      "potassium": 4.3,
+      "ntprobnp": 100.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0219",
+    "age": 64,
+    "sex": "M",
+    "diagnoses": [
+      "N18.3"
+    ],
+    "medications": null,
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 37.0,
+      "alt": 53.0,
+      "hemoglobin": 11.9,
+      "platelets": 341.0,
+      "ldl": 128.0,
+      "sbp": 124.0,
+      "bmi": null,
+      "potassium": 4.7,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0220",
+    "age": 45,
+    "sex": "M",
+    "diagnoses": [
+      "E78",
+      "E66"
+    ],
+    "medications": [
+      "atorvastatin",
+      "semaglutide"
+    ],
+    "labs": {
+      "hba1c": 6.0,
+      "egfr": 71.0,
+      "alt": 27.0,
+      "hemoglobin": 11.4,
+      "platelets": 309.0,
+      "ldl": 66.0,
+      "sbp": 114.0,
+      "bmi": 34.0,
+      "potassium": 4.5,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0221",
+    "age": 39,
+    "sex": "F",
+    "diagnoses": null,
+    "medications": [
+      "metformin",
+      "insulin",
+      "semaglutide"
+    ],
+    "labs": {
+      "hba1c": 8.6,
+      "egfr": 91.0,
+      "alt": 39.0,
+      "hemoglobin": 13.4,
+      "platelets": 279.0,
+      "ldl": 132.0,
+      "sbp": 100.0,
+      "bmi": 19.0,
+      "potassium": 4.3,
+      "ntprobnp": 77.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0222",
+    "age": 47,
+    "sex": "M",
+    "diagnoses": [
+      "M81",
+      "I48.0",
+      "E78",
+      "E66"
+    ],
+    "medications": [
+      "warfarin"
+    ],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 68.0,
+      "alt": 18.0,
+      "hemoglobin": 13.5,
+      "platelets": 255.0,
+      "ldl": null,
+      "sbp": 121.0,
+      "bmi": 32.9,
+      "potassium": 3.5,
+      "ntprobnp": 139.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0223",
+    "age": 46,
+    "sex": "M",
+    "diagnoses": [
+      "E11.65",
+      "C34.1"
+    ],
+    "medications": [
+      "metformin",
+      "dexamethasone"
+    ],
+    "labs": {
+      "hba1c": 7.5,
+      "egfr": null,
+      "alt": 30.0,
+      "hemoglobin": 10.4,
+      "platelets": 213.0,
+      "ldl": 153.0,
+      "sbp": 110.0,
+      "bmi": 23.6,
+      "potassium": 4.3,
+      "ntprobnp": 113.0
+    },
+    "ecog": 1,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0224",
+    "age": 57,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "M05.7",
+      "M81",
+      "E66"
+    ],
+    "medications": [
+      "alendronate"
+    ],
+    "labs": {
+      "hba1c": 5.4,
+      "egfr": 104.0,
+      "alt": 25.0,
+      "hemoglobin": 12.8,
+      "platelets": 150.0,
+      "ldl": 129.0,
+      "sbp": 147.0,
+      "bmi": 36.1,
+      "potassium": 4.4,
+      "ntprobnp": 104.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0225",
+    "age": 55,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "M81",
+      "J45",
+      "E66"
+    ],
+    "medications": [
+      "metformin",
+      "fluticasone"
+    ],
+    "labs": {
+      "hba1c": 7.3,
+      "egfr": 85.0,
+      "alt": 18.0,
+      "hemoglobin": 12.6,
+      "platelets": 182.0,
+      "ldl": 72.0,
+      "sbp": 140.0,
+      "bmi": 29.6,
+      "potassium": null,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0226",
+    "age": 55,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "I48.0"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 70.0,
+      "alt": 22.0,
+      "hemoglobin": 12.3,
+      "platelets": 277.0,
+      "ldl": 110.0,
+      "sbp": 143.0,
+      "bmi": 32.6,
+      "potassium": 4.1,
+      "ntprobnp": 71.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0227",
+    "age": 81,
+    "sex": "M",
+    "diagnoses": [
+      "E11.65",
+      "E78"
+    ],
+    "medications": [
+      "metformin",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 7.1,
+      "egfr": 88.0,
+      "alt": 17.0,
+      "hemoglobin": 12.6,
+      "platelets": 260.0,
+      "ldl": 186.0,
+      "sbp": 134.0,
+      "bmi": 27.6,
+      "potassium": 4.5,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0228",
+    "age": 31,
+    "sex": "F",
+    "diagnoses": null,
+    "medications": [
+      "metformin"
+    ],
+    "labs": {
+      "hba1c": 11.3,
+      "egfr": 73.0,
+      "alt": 23.0,
+      "hemoglobin": 11.6,
+      "platelets": 193.0,
+      "ldl": 89.0,
+      "sbp": 135.0,
+      "bmi": 24.8,
+      "potassium": 5.3,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0229",
+    "age": 30,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.2,
+      "egfr": 102.0,
+      "alt": 35.0,
+      "hemoglobin": 13.7,
+      "platelets": 264.0,
+      "ldl": 141.0,
+      "sbp": 141.0,
+      "bmi": 28.3,
+      "potassium": 4.2,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": null,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0230",
+    "age": 46,
+    "sex": "F",
+    "diagnoses": null,
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 34.0,
+      "alt": 24.0,
+      "hemoglobin": 9.9,
+      "platelets": 176.0,
+      "ldl": 181.0,
+      "sbp": 143.0,
+      "bmi": 16.1,
+      "potassium": 5.4,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0231",
+    "age": 43,
+    "sex": "F",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 85.0,
+      "alt": 23.0,
+      "hemoglobin": 12.5,
+      "platelets": 326.0,
+      "ldl": 40.0,
+      "sbp": 150.0,
+      "bmi": 26.6,
+      "potassium": null,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0232",
+    "age": 65,
+    "sex": "F",
+    "diagnoses": [
+      "M81",
+      "K74"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 78.0,
+      "alt": 97.0,
+      "hemoglobin": 12.8,
+      "platelets": 273.0,
+      "ldl": 125.0,
+      "sbp": 120.0,
+      "bmi": 25.2,
+      "potassium": 4.6,
+      "ntprobnp": 174.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0233",
+    "age": 50,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9",
+      "N18.2"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "labs": {
+      "hba1c": 8.0,
+      "egfr": 54.0,
+      "alt": 26.0,
+      "hemoglobin": 11.8,
+      "platelets": null,
+      "ldl": 122.0,
+      "sbp": 123.0,
+      "bmi": 20.8,
+      "potassium": 5.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0234",
+    "age": 23,
+    "sex": "M",
+    "diagnoses": [
+      "E66"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.0,
+      "egfr": 79.0,
+      "alt": 66.0,
+      "hemoglobin": 14.9,
+      "platelets": 268.0,
+      "ldl": 81.0,
+      "sbp": 136.0,
+      "bmi": 27.9,
+      "potassium": 3.6,
+      "ntprobnp": 58.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0235",
+    "age": 64,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.0,
+      "egfr": 82.0,
+      "alt": 12.0,
+      "hemoglobin": 11.6,
+      "platelets": 229.0,
+      "ldl": 40.0,
+      "sbp": 147.0,
+      "bmi": 29.7,
+      "potassium": 4.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0236",
+    "age": 48,
+    "sex": "M",
+    "diagnoses": [
+      "J44.9",
+      "E78"
+    ],
+    "medications": [
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 91.0,
+      "alt": 39.0,
+      "hemoglobin": 15.9,
+      "platelets": null,
+      "ldl": 100.0,
+      "sbp": 138.0,
+      "bmi": 29.1,
+      "potassium": null,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0237",
+    "age": 62,
+    "sex": "M",
+    "diagnoses": [
+      "N18.2"
+    ],
+    "medications": null,
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": 35.0,
+      "alt": 18.0,
+      "hemoglobin": 12.2,
+      "platelets": 293.0,
+      "ldl": 132.0,
+      "sbp": 126.0,
+      "bmi": 31.9,
+      "potassium": 5.2,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0238",
+    "age": 64,
+    "sex": "F",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [
+      "lisinopril",
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": 66.0,
+      "alt": 23.0,
+      "hemoglobin": 13.3,
+      "platelets": 236.0,
+      "ldl": 80.0,
+      "sbp": 163.0,
+      "bmi": 30.3,
+      "potassium": 3.8,
+      "ntprobnp": 32.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0239",
+    "age": 47,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9"
+    ],
+    "medications": [
+      "metformin",
+      "semaglutide"
+    ],
+    "labs": {
+      "hba1c": null,
+      "egfr": 76.0,
+      "alt": 16.0,
+      "hemoglobin": 13.5,
+      "platelets": 254.0,
+      "ldl": 57.0,
+      "sbp": 130.0,
+      "bmi": 32.8,
+      "potassium": 4.6,
+      "ntprobnp": 52.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0240",
+    "age": 56,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "C34.1",
+      "M05.7"
+    ],
+    "medications": [
+      "lisinopril",
+      "dexamethasone"
+    ],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 93.0,
+      "alt": 13.0,
+      "hemoglobin": 10.9,
+      "platelets": 453.0,
+      "ldl": null,
+      "sbp": 140.0,
+      "bmi": 22.5,
+      "potassium": 5.1,
+      "ntprobnp": null
+    },
+    "ecog": 0,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0241",
+    "age": 70,
+    "sex": "F",
+    "diagnoses": [
+      "E78"
+    ],
+    "medications": [
+      "atorvastatin",
+      "rosuvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.0,
+      "egfr": 92.0,
+      "alt": 22.0,
+      "hemoglobin": 9.8,
+      "platelets": 257.0,
+      "ldl": 128.0,
+      "sbp": 137.0,
+      "bmi": 26.7,
+      "potassium": 4.1,
+      "ntprobnp": 441.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0242",
+    "age": 65,
+    "sex": "M",
+    "diagnoses": [
+      "E66"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": 86.0,
+      "alt": 31.0,
+      "hemoglobin": 14.6,
+      "platelets": 190.0,
+      "ldl": 121.0,
+      "sbp": 134.0,
+      "bmi": 39.2,
+      "potassium": 4.5,
+      "ntprobnp": 42.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0243",
+    "age": 36,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "E78"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 75.0,
+      "alt": null,
+      "hemoglobin": 13.4,
+      "platelets": 258.0,
+      "ldl": 161.0,
+      "sbp": 133.0,
+      "bmi": 29.5,
+      "potassium": 4.1,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0244",
+    "age": 33,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 80.0,
+      "alt": 19.0,
+      "hemoglobin": 13.2,
+      "platelets": 219.0,
+      "ldl": 72.0,
+      "sbp": 121.0,
+      "bmi": 25.4,
+      "potassium": 4.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0245",
+    "age": 65,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9",
+      "E66"
+    ],
+    "medications": [
+      "metformin",
+      "semaglutide"
+    ],
+    "labs": {
+      "hba1c": 6.4,
+      "egfr": 88.0,
+      "alt": 27.0,
+      "hemoglobin": 15.8,
+      "platelets": 318.0,
+      "ldl": 182.0,
+      "sbp": 123.0,
+      "bmi": 32.8,
+      "potassium": 3.7,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0246",
+    "age": 29,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "E78"
+    ],
+    "medications": [
+      "lisinopril",
+      "atorvastatin",
+      "rosuvastatin"
+    ],
+    "labs": {
+      "hba1c": 6.1,
+      "egfr": 83.0,
+      "alt": 23.0,
+      "hemoglobin": 12.8,
+      "platelets": 394.0,
+      "ldl": 115.0,
+      "sbp": 164.0,
+      "bmi": 24.3,
+      "potassium": null,
+      "ntprobnp": 91.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0247",
+    "age": 39,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 77.0,
+      "alt": 13.0,
+      "hemoglobin": 14.1,
+      "platelets": 136.0,
+      "ldl": 100.0,
+      "sbp": 117.0,
+      "bmi": 29.2,
+      "potassium": 5.2,
+      "ntprobnp": 19.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0248",
+    "age": 81,
+    "sex": "F",
+    "diagnoses": [
+      "M81"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 100.0,
+      "alt": 52.0,
+      "hemoglobin": 14.1,
+      "platelets": 328.0,
+      "ldl": 112.0,
+      "sbp": 97.0,
+      "bmi": 27.1,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0249",
+    "age": 82,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "M81",
+      "E78"
+    ],
+    "medications": [
+      "lisinopril",
+      "losartan",
+      "atorvastatin",
+      "rosuvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.4,
+      "egfr": 94.0,
+      "alt": 42.0,
+      "hemoglobin": 14.2,
+      "platelets": 252.0,
+      "ldl": 89.0,
+      "sbp": 175.0,
+      "bmi": 30.9,
+      "potassium": 4.1,
+      "ntprobnp": 281.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0250",
+    "age": 62,
+    "sex": "M",
+    "diagnoses": [
+      "M05.7",
+      "E78",
+      "E10"
+    ],
+    "medications": [
+      "atorvastatin",
+      "insulin"
+    ],
+    "labs": {
+      "hba1c": 12.2,
+      "egfr": 89.0,
+      "alt": null,
+      "hemoglobin": 14.6,
+      "platelets": 216.0,
+      "ldl": 86.0,
+      "sbp": 151.0,
+      "bmi": 31.8,
+      "potassium": 4.5,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0251",
+    "age": 48,
+    "sex": "M",
+    "diagnoses": [
+      "N18.3",
+      "C34.1",
+      "E78"
+    ],
+    "medications": [
+      "losartan",
+      "rosuvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 42.0,
+      "alt": 17.0,
+      "hemoglobin": 11.4,
+      "platelets": 206.0,
+      "ldl": null,
+      "sbp": 131.0,
+      "bmi": 20.6,
+      "potassium": 4.4,
+      "ntprobnp": null
+    },
+    "ecog": 1,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0252",
+    "age": 82,
+    "sex": "M",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 4.9,
+      "egfr": 80.0,
+      "alt": null,
+      "hemoglobin": 13.4,
+      "platelets": 394.0,
+      "ldl": null,
+      "sbp": 148.0,
+      "bmi": 41.4,
+      "potassium": 3.9,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0253",
+    "age": 79,
+    "sex": "M",
+    "diagnoses": null,
+    "medications": [
+      "insulin",
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 8.7,
+      "egfr": 13.0,
+      "alt": 35.0,
+      "hemoglobin": 13.7,
+      "platelets": 313.0,
+      "ldl": 119.0,
+      "sbp": 158.0,
+      "bmi": 43.8,
+      "potassium": 4.5,
+      "ntprobnp": 39.0
+    },
+    "ecog": 0,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0254",
+    "age": 45,
+    "sex": "M",
+    "diagnoses": [
+      "E11.65",
+      "E78"
+    ],
+    "medications": [
+      "metformin",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 8.7,
+      "egfr": null,
+      "alt": null,
+      "hemoglobin": 13.6,
+      "platelets": 235.0,
+      "ldl": 152.0,
+      "sbp": 117.0,
+      "bmi": 28.2,
+      "potassium": 4.4,
+      "ntprobnp": 227.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0255",
+    "age": 83,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 96.0,
+      "alt": 27.0,
+      "hemoglobin": 13.7,
+      "platelets": null,
+      "ldl": 69.0,
+      "sbp": 139.0,
+      "bmi": 30.6,
+      "potassium": 4.9,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0256",
+    "age": 34,
+    "sex": "M",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 5.1,
+      "egfr": 105.0,
+      "alt": 22.0,
+      "hemoglobin": 14.4,
+      "platelets": 193.0,
+      "ldl": 109.0,
+      "sbp": 132.0,
+      "bmi": 27.4,
+      "potassium": 4.5,
+      "ntprobnp": 116.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0257",
+    "age": 48,
+    "sex": "M",
+    "diagnoses": [
+      "E66"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.2,
+      "egfr": 109.0,
+      "alt": 17.0,
+      "hemoglobin": 14.7,
+      "platelets": 317.0,
+      "ldl": 124.0,
+      "sbp": 106.0,
+      "bmi": 29.8,
+      "potassium": 4.8,
+      "ntprobnp": 47.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0258",
+    "age": 56,
+    "sex": "M",
+    "diagnoses": [
+      "N18.4"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.1,
+      "egfr": 21.0,
+      "alt": 28.0,
+      "hemoglobin": 13.3,
+      "platelets": 193.0,
+      "ldl": 131.0,
+      "sbp": 117.0,
+      "bmi": 30.1,
+      "potassium": 3.8,
+      "ntprobnp": 118.0
+    },
+    "ecog": 0,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0259",
+    "age": 47,
+    "sex": "M",
+    "diagnoses": [
+      "I50.9",
+      "I48.91",
+      "J44.9"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 89.0,
+      "alt": 22.0,
+      "hemoglobin": 13.8,
+      "platelets": 283.0,
+      "ldl": 103.0,
+      "sbp": 117.0,
+      "bmi": 28.3,
+      "potassium": 4.4,
+      "ntprobnp": 9288.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0260",
+    "age": 70,
+    "sex": "M",
+    "diagnoses": [
+      "N18.2",
+      "J45",
+      "C61"
+    ],
+    "medications": [
+      "epoetin alfa"
+    ],
+    "labs": {
+      "hba1c": 5.1,
+      "egfr": 44.0,
+      "alt": 30.0,
+      "hemoglobin": 14.4,
+      "platelets": 249.0,
+      "ldl": 98.0,
+      "sbp": 134.0,
+      "bmi": 23.4,
+      "potassium": 5.1,
+      "ntprobnp": 214.0
+    },
+    "ecog": 0,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0261",
+    "age": 73,
+    "sex": "F",
+    "diagnoses": [
+      "M05.7"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": null,
+      "egfr": 81.0,
+      "alt": 19.0,
+      "hemoglobin": 14.4,
+      "platelets": 305.0,
+      "ldl": 103.0,
+      "sbp": 109.0,
+      "bmi": 25.4,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": 0,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0262",
+    "age": 33,
+    "sex": "M",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 89.0,
+      "alt": 24.0,
+      "hemoglobin": 12.4,
+      "platelets": 206.0,
+      "ldl": 91.0,
+      "sbp": null,
+      "bmi": 24.7,
+      "potassium": 3.8,
+      "ntprobnp": 143.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0263",
+    "age": 59,
+    "sex": "F",
+    "diagnoses": [
+      "N18.3"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": 66.0,
+      "alt": 17.0,
+      "hemoglobin": 7.2,
+      "platelets": 182.0,
+      "ldl": null,
+      "sbp": 124.0,
+      "bmi": 21.5,
+      "potassium": 4.0,
+      "ntprobnp": 68.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0264",
+    "age": 52,
+    "sex": "M",
+    "diagnoses": [
+      "E11",
+      "I10"
+    ],
+    "medications": [
+      "metformin",
+      "lisinopril",
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": null,
+      "alt": 19.0,
+      "hemoglobin": 14.4,
+      "platelets": 372.0,
+      "ldl": 127.0,
+      "sbp": 169.0,
+      "bmi": 29.9,
+      "potassium": 4.8,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0265",
+    "age": 66,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "E66"
+    ],
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 5.0,
+      "egfr": 104.0,
+      "alt": 19.0,
+      "hemoglobin": 13.7,
+      "platelets": null,
+      "ldl": 108.0,
+      "sbp": 167.0,
+      "bmi": 45.1,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0266",
+    "age": 60,
+    "sex": "M",
+    "diagnoses": [
+      "J45"
+    ],
+    "medications": null,
+    "labs": {
+      "hba1c": 5.4,
+      "egfr": 100.0,
+      "alt": 19.0,
+      "hemoglobin": 13.2,
+      "platelets": 195.0,
+      "ldl": 76.0,
+      "sbp": 131.0,
+      "bmi": 26.4,
+      "potassium": 4.3,
+      "ntprobnp": 250.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0267",
+    "age": 38,
+    "sex": "M",
+    "diagnoses": [
+      "E78",
+      "E66"
+    ],
+    "medications": [
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": 87.0,
+      "alt": 16.0,
+      "hemoglobin": 16.1,
+      "platelets": null,
+      "ldl": 128.0,
+      "sbp": 118.0,
+      "bmi": 33.1,
+      "potassium": 3.7,
+      "ntprobnp": 264.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0268",
+    "age": 37,
+    "sex": "F",
+    "diagnoses": [
+      "E66"
+    ],
+    "medications": null,
+    "labs": {
+      "hba1c": 5.2,
+      "egfr": 88.0,
+      "alt": 38.0,
+      "hemoglobin": 12.8,
+      "platelets": null,
+      "ldl": 116.0,
+      "sbp": 102.0,
+      "bmi": 35.8,
+      "potassium": 4.4,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0269",
+    "age": 55,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "N18.4"
+    ],
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": 39.0,
+      "alt": 32.0,
+      "hemoglobin": 12.1,
+      "platelets": 133.0,
+      "ldl": 103.0,
+      "sbp": 147.0,
+      "bmi": 19.8,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0270",
+    "age": 53,
+    "sex": "F",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [
+      "lisinopril",
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 87.0,
+      "alt": 49.0,
+      "hemoglobin": 12.6,
+      "platelets": 208.0,
+      "ldl": 128.0,
+      "sbp": 139.0,
+      "bmi": 29.4,
+      "potassium": 4.5,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0271",
+    "age": 58,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "N18.4",
+      "M05.7"
+    ],
+    "medications": [
+      "lisinopril",
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 5.4,
+      "egfr": 24.0,
+      "alt": 35.0,
+      "hemoglobin": 10.6,
+      "platelets": 223.0,
+      "ldl": 118.0,
+      "sbp": 148.0,
+      "bmi": 30.8,
+      "potassium": 4.2,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0272",
+    "age": 63,
+    "sex": "M",
+    "diagnoses": [
+      "E11",
+      "I10"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "labs": {
+      "hba1c": 8.0,
+      "egfr": 102.0,
+      "alt": 10.0,
+      "hemoglobin": 14.4,
+      "platelets": 213.0,
+      "ldl": null,
+      "sbp": 154.0,
+      "bmi": 28.6,
+      "potassium": 3.8,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0273",
+    "age": 55,
+    "sex": "M",
+    "diagnoses": [
+      "E11",
+      "I10"
+    ],
+    "medications": [
+      "metformin",
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 7.8,
+      "egfr": 69.0,
+      "alt": 20.0,
+      "hemoglobin": 13.7,
+      "platelets": 297.0,
+      "ldl": 98.0,
+      "sbp": 134.0,
+      "bmi": 19.8,
+      "potassium": 4.4,
+      "ntprobnp": 95.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0274",
+    "age": 40,
+    "sex": "F",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": null,
+      "alt": 25.0,
+      "hemoglobin": null,
+      "platelets": 259.0,
+      "ldl": 111.0,
+      "sbp": 151.0,
+      "bmi": 26.0,
+      "potassium": 4.1,
+      "ntprobnp": 106.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0275",
+    "age": 51,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 88.0,
+      "alt": 27.0,
+      "hemoglobin": 11.5,
+      "platelets": 244.0,
+      "ldl": 137.0,
+      "sbp": 102.0,
+      "bmi": 27.0,
+      "potassium": null,
+      "ntprobnp": 39.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0276",
+    "age": 38,
+    "sex": "M",
+    "diagnoses": [
+      "C61"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.4,
+      "egfr": 86.0,
+      "alt": 17.0,
+      "hemoglobin": 12.7,
+      "platelets": null,
+      "ldl": 91.0,
+      "sbp": 111.0,
+      "bmi": 27.5,
+      "potassium": 3.9,
+      "ntprobnp": 61.0
+    },
+    "ecog": 0,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0277",
+    "age": 72,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "M06.9"
+    ],
+    "medications": [
+      "methotrexate"
+    ],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 86.0,
+      "alt": 17.0,
+      "hemoglobin": 12.5,
+      "platelets": 214.0,
+      "ldl": 120.0,
+      "sbp": 175.0,
+      "bmi": 25.3,
+      "potassium": 4.5,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0278",
+    "age": 49,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.0,
+      "egfr": 88.0,
+      "alt": 26.0,
+      "hemoglobin": 10.2,
+      "platelets": 203.0,
+      "ldl": 137.0,
+      "sbp": 125.0,
+      "bmi": 28.7,
+      "potassium": 4.4,
+      "ntprobnp": 520.0
+    },
+    "ecog": null,
+    "pregnant": null,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0279",
+    "age": 55,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": null,
+      "egfr": 68.0,
+      "alt": null,
+      "hemoglobin": 13.7,
+      "platelets": 225.0,
+      "ldl": 149.0,
+      "sbp": 114.0,
+      "bmi": 20.7,
+      "potassium": 4.7,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0280",
+    "age": 65,
+    "sex": "F",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": null,
+      "egfr": 94.0,
+      "alt": 36.0,
+      "hemoglobin": 12.3,
+      "platelets": 237.0,
+      "ldl": 91.0,
+      "sbp": null,
+      "bmi": 24.6,
+      "potassium": 4.1,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0281",
+    "age": 76,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.4,
+      "egfr": 100.0,
+      "alt": 24.0,
+      "hemoglobin": 14.3,
+      "platelets": 112.0,
+      "ldl": null,
+      "sbp": 125.0,
+      "bmi": 24.0,
+      "potassium": 4.4,
+      "ntprobnp": 103.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0282",
+    "age": 49,
+    "sex": "M",
+    "diagnoses": [
+      "E11.65"
+    ],
+    "medications": [
+      "metformin",
+      "empagliflozin",
+      "glimepiride"
+    ],
+    "labs": {
+      "hba1c": 7.3,
+      "egfr": 92.0,
+      "alt": 82.0,
+      "hemoglobin": 14.8,
+      "platelets": 244.0,
+      "ldl": null,
+      "sbp": 107.0,
+      "bmi": 30.3,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0283",
+    "age": 39,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "B18.1"
+    ],
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 96.0,
+      "alt": 24.0,
+      "hemoglobin": 11.7,
+      "platelets": 218.0,
+      "ldl": null,
+      "sbp": 147.0,
+      "bmi": 27.7,
+      "potassium": 5.1,
+      "ntprobnp": 137.0
+    },
+    "ecog": null,
+    "pregnant": null,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0284",
+    "age": 54,
+    "sex": "F",
+    "diagnoses": [
+      "J45",
+      "E78"
+    ],
+    "medications": [
+      "fluticasone"
+    ],
+    "labs": {
+      "hba1c": 5.4,
+      "egfr": 75.0,
+      "alt": 15.0,
+      "hemoglobin": 12.1,
+      "platelets": 213.0,
+      "ldl": null,
+      "sbp": 115.0,
+      "bmi": 29.4,
+      "potassium": 5.2,
+      "ntprobnp": 174.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0285",
+    "age": 59,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9",
+      "E78"
+    ],
+    "medications": [
+      "metformin",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 9.4,
+      "egfr": 105.0,
+      "alt": 15.0,
+      "hemoglobin": 13.8,
+      "platelets": 111.0,
+      "ldl": 110.0,
+      "sbp": 113.0,
+      "bmi": 26.0,
+      "potassium": null,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0286",
+    "age": 71,
+    "sex": "F",
+    "diagnoses": [
+      "M81",
+      "E66"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.1,
+      "egfr": 111.0,
+      "alt": 29.0,
+      "hemoglobin": 12.0,
+      "platelets": 192.0,
+      "ldl": 103.0,
+      "sbp": 99.0,
+      "bmi": 32.1,
+      "potassium": 4.2,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0287",
+    "age": 68,
+    "sex": "F",
+    "diagnoses": [
+      "E78"
+    ],
+    "medications": [
+      "rosuvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": 76.0,
+      "alt": 19.0,
+      "hemoglobin": 14.0,
+      "platelets": 141.0,
+      "ldl": 81.0,
+      "sbp": 121.0,
+      "bmi": 33.1,
+      "potassium": 4.1,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0288",
+    "age": 53,
+    "sex": "M",
+    "diagnoses": [
+      "E66"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": null,
+      "egfr": 75.0,
+      "alt": 16.0,
+      "hemoglobin": 15.6,
+      "platelets": null,
+      "ldl": 95.0,
+      "sbp": 100.0,
+      "bmi": 28.9,
+      "potassium": null,
+      "ntprobnp": 156.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0289",
+    "age": 84,
+    "sex": "M",
+    "diagnoses": [
+      "E78"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.0,
+      "egfr": null,
+      "alt": 25.0,
+      "hemoglobin": 14.3,
+      "platelets": 202.0,
+      "ldl": 139.0,
+      "sbp": 124.0,
+      "bmi": 24.7,
+      "potassium": 4.4,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0290",
+    "age": 59,
+    "sex": "F",
+    "diagnoses": [
+      "J44.9"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.7,
+      "egfr": 106.0,
+      "alt": 45.0,
+      "hemoglobin": 11.7,
+      "platelets": 251.0,
+      "ldl": 86.0,
+      "sbp": 107.0,
+      "bmi": 24.4,
+      "potassium": 4.9,
+      "ntprobnp": 176.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0291",
+    "age": 37,
+    "sex": "M",
+    "diagnoses": [
+      "E78"
+    ],
+    "medications": [
+      "rosuvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": null,
+      "alt": null,
+      "hemoglobin": 13.8,
+      "platelets": 261.0,
+      "ldl": 138.0,
+      "sbp": 128.0,
+      "bmi": 32.2,
+      "potassium": 4.2,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0292",
+    "age": 86,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "N18.4",
+      "E78"
+    ],
+    "medications": [
+      "losartan",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 6.1,
+      "egfr": 58.0,
+      "alt": 26.0,
+      "hemoglobin": 10.8,
+      "platelets": 211.0,
+      "ldl": 115.0,
+      "sbp": 143.0,
+      "bmi": 26.6,
+      "potassium": 4.8,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0293",
+    "age": 68,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": null,
+    "labs": {
+      "hba1c": 6.0,
+      "egfr": 91.0,
+      "alt": 14.0,
+      "hemoglobin": 11.7,
+      "platelets": 248.0,
+      "ldl": null,
+      "sbp": 98.0,
+      "bmi": 26.3,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0294",
+    "age": 46,
+    "sex": "M",
+    "diagnoses": [
+      "E11",
+      "I10"
+    ],
+    "medications": [
+      "glimepiride",
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 9.8,
+      "egfr": 93.0,
+      "alt": 21.0,
+      "hemoglobin": 12.7,
+      "platelets": 180.0,
+      "ldl": 116.0,
+      "sbp": 146.0,
+      "bmi": 34.0,
+      "potassium": 4.2,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0295",
+    "age": 66,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "J44.9",
+      "E78"
+    ],
+    "medications": [
+      "losartan",
+      "budesonide",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": 73.0,
+      "alt": 69.0,
+      "hemoglobin": 12.4,
+      "platelets": 174.0,
+      "ldl": 85.0,
+      "sbp": 165.0,
+      "bmi": 25.2,
+      "potassium": 3.7,
+      "ntprobnp": 178.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0296",
+    "age": 46,
+    "sex": "F",
+    "diagnoses": [
+      "E11.9",
+      "I10",
+      "N18.2",
+      "E66"
+    ],
+    "medications": [
+      "lisinopril",
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 10.0,
+      "egfr": 34.0,
+      "alt": 46.0,
+      "hemoglobin": 9.7,
+      "platelets": 231.0,
+      "ldl": 152.0,
+      "sbp": 152.0,
+      "bmi": 44.2,
+      "potassium": 4.5,
+      "ntprobnp": 111.0
+    },
+    "ecog": null,
+    "pregnant": null,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0297",
+    "age": 51,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9",
+      "I10"
+    ],
+    "medications": [
+      "metformin",
+      "lisinopril",
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": null,
+      "egfr": 50.0,
+      "alt": 21.0,
+      "hemoglobin": 15.1,
+      "platelets": 260.0,
+      "ldl": 114.0,
+      "sbp": 145.0,
+      "bmi": 22.2,
+      "potassium": 4.3,
+      "ntprobnp": 94.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0298",
+    "age": 53,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "J44.9"
+    ],
+    "medications": [
+      "lisinopril",
+      "losartan",
+      "budesonide",
+      "prednisone"
+    ],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 76.0,
+      "alt": 22.0,
+      "hemoglobin": 14.2,
+      "platelets": 243.0,
+      "ldl": 157.0,
+      "sbp": 163.0,
+      "bmi": 28.3,
+      "potassium": 4.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0299",
+    "age": 52,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 105.0,
+      "alt": 60.0,
+      "hemoglobin": 11.7,
+      "platelets": 194.0,
+      "ldl": null,
+      "sbp": 118.0,
+      "bmi": 30.9,
+      "potassium": 4.4,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0300",
+    "age": 55,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "N18.2",
+      "E78",
+      "E66"
+    ],
+    "medications": [
+      "metformin",
+      "insulin",
+      "lisinopril",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 7.1,
+      "egfr": 59.0,
+      "alt": 31.0,
+      "hemoglobin": null,
+      "platelets": 216.0,
+      "ldl": 99.0,
+      "sbp": 126.0,
+      "bmi": 33.1,
+      "potassium": 4.1,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0301",
+    "age": 69,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "C34.9"
+    ],
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 75.0,
+      "alt": null,
+      "hemoglobin": 11.6,
+      "platelets": 387.0,
+      "ldl": null,
+      "sbp": 137.0,
+      "bmi": 28.0,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": 1,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0302",
+    "age": 73,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "E66"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 4.9,
+      "egfr": 63.0,
+      "alt": 25.0,
+      "hemoglobin": 15.7,
+      "platelets": 248.0,
+      "ldl": null,
+      "sbp": null,
+      "bmi": 38.3,
+      "potassium": 4.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0303",
+    "age": 59,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "J44.9",
+      "E66"
+    ],
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 74.0,
+      "alt": 23.0,
+      "hemoglobin": 13.3,
+      "platelets": 226.0,
+      "ldl": 100.0,
+      "sbp": 150.0,
+      "bmi": null,
+      "potassium": 3.3,
+      "ntprobnp": 109.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0304",
+    "age": 72,
+    "sex": "M",
+    "diagnoses": [
+      "E66"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.2,
+      "egfr": 90.0,
+      "alt": 9.0,
+      "hemoglobin": 14.6,
+      "platelets": 212.0,
+      "ldl": 137.0,
+      "sbp": 129.0,
+      "bmi": 26.2,
+      "potassium": 4.4,
+      "ntprobnp": 107.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0305",
+    "age": 75,
+    "sex": "F",
+    "diagnoses": [
+      "E11",
+      "M05.7",
+      "E78"
+    ],
+    "medications": [
+      "metformin",
+      "empagliflozin"
+    ],
+    "labs": {
+      "hba1c": 7.9,
+      "egfr": 70.0,
+      "alt": 17.0,
+      "hemoglobin": 11.8,
+      "platelets": 237.0,
+      "ldl": 168.0,
+      "sbp": 128.0,
+      "bmi": 22.2,
+      "potassium": 4.9,
+      "ntprobnp": 192.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0306",
+    "age": 52,
+    "sex": "F",
+    "diagnoses": [
+      "I50.9",
+      "M05.7"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.1,
+      "egfr": 62.0,
+      "alt": 44.0,
+      "hemoglobin": 12.6,
+      "platelets": 354.0,
+      "ldl": 96.0,
+      "sbp": 85.0,
+      "bmi": 26.6,
+      "potassium": 5.1,
+      "ntprobnp": 1948.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0307",
+    "age": 63,
+    "sex": "F",
+    "diagnoses": [
+      "M81"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 4.7,
+      "egfr": 81.0,
+      "alt": 19.0,
+      "hemoglobin": 12.9,
+      "platelets": 274.0,
+      "ldl": 108.0,
+      "sbp": 122.0,
+      "bmi": 31.8,
+      "potassium": null,
+      "ntprobnp": 93.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0308",
+    "age": 41,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "M06.9"
+    ],
+    "medications": [
+      "metformin",
+      "methotrexate"
+    ],
+    "labs": {
+      "hba1c": 8.1,
+      "egfr": 101.0,
+      "alt": null,
+      "hemoglobin": 14.8,
+      "platelets": 263.0,
+      "ldl": 107.0,
+      "sbp": 92.0,
+      "bmi": 19.7,
+      "potassium": 4.1,
+      "ntprobnp": 37.0
+    },
+    "ecog": null,
+    "pregnant": null,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0309",
+    "age": 46,
+    "sex": "F",
+    "diagnoses": [
+      "E11",
+      "E66"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 9.5,
+      "egfr": 74.0,
+      "alt": 24.0,
+      "hemoglobin": 11.1,
+      "platelets": 128.0,
+      "ldl": 105.0,
+      "sbp": 108.0,
+      "bmi": 33.9,
+      "potassium": 4.8,
+      "ntprobnp": null
+    },
+    "ecog": 2,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0310",
+    "age": 75,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 4.8,
+      "egfr": 80.0,
+      "alt": 24.0,
+      "hemoglobin": 14.4,
+      "platelets": 187.0,
+      "ldl": 67.0,
+      "sbp": 106.0,
+      "bmi": 33.0,
+      "potassium": 3.9,
+      "ntprobnp": 60.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0311",
+    "age": 45,
+    "sex": "M",
+    "diagnoses": [
+      "N18.3"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.2,
+      "egfr": 33.0,
+      "alt": null,
+      "hemoglobin": 12.9,
+      "platelets": 242.0,
+      "ldl": 166.0,
+      "sbp": 118.0,
+      "bmi": 32.6,
+      "potassium": 4.8,
+      "ntprobnp": 89.0
+    },
+    "ecog": 1,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0312",
+    "age": 53,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9",
+      "I10"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "labs": {
+      "hba1c": 8.7,
+      "egfr": 93.0,
+      "alt": 16.0,
+      "hemoglobin": 11.7,
+      "platelets": 270.0,
+      "ldl": 126.0,
+      "sbp": 159.0,
+      "bmi": 29.5,
+      "potassium": 5.0,
+      "ntprobnp": 200.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0313",
+    "age": 53,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "C34.9"
+    ],
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 5.2,
+      "egfr": 84.0,
+      "alt": 56.0,
+      "hemoglobin": 12.4,
+      "platelets": 387.0,
+      "ldl": 98.0,
+      "sbp": 169.0,
+      "bmi": 19.7,
+      "potassium": 4.2,
+      "ntprobnp": null
+    },
+    "ecog": 2,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0314",
+    "age": 53,
+    "sex": "M",
+    "diagnoses": [
+      "E78"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 90.0,
+      "alt": 18.0,
+      "hemoglobin": 14.7,
+      "platelets": null,
+      "ldl": 131.0,
+      "sbp": 141.0,
+      "bmi": 27.9,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0315",
+    "age": 77,
+    "sex": "F",
+    "diagnoses": [
+      "N18.2",
+      "I50.9",
+      "C34.9",
+      "E66"
+    ],
+    "medications": [
+      "epoetin alfa"
+    ],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 26.0,
+      "alt": 17.0,
+      "hemoglobin": 13.1,
+      "platelets": 274.0,
+      "ldl": 152.0,
+      "sbp": 111.0,
+      "bmi": 36.3,
+      "potassium": 4.7,
+      "ntprobnp": 865.0
+    },
+    "ecog": 1,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0316",
+    "age": 40,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.2,
+      "egfr": 82.0,
+      "alt": 23.0,
+      "hemoglobin": 15.1,
+      "platelets": 283.0,
+      "ldl": 165.0,
+      "sbp": 133.0,
+      "bmi": 28.9,
+      "potassium": 4.2,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0317",
+    "age": 77,
+    "sex": "F",
+    "diagnoses": [
+      "E11",
+      "I10",
+      "I50.2",
+      "C34.1",
+      "M05.7",
+      "M81"
+    ],
+    "medications": [
+      "metformin",
+      "glimepiride",
+      "sacubitril",
+      "dexamethasone"
+    ],
+    "labs": {
+      "hba1c": 8.3,
+      "egfr": 43.0,
+      "alt": 29.0,
+      "hemoglobin": 11.5,
+      "platelets": 312.0,
+      "ldl": null,
+      "sbp": 137.0,
+      "bmi": 24.9,
+      "potassium": 4.3,
+      "ntprobnp": 1727.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0318",
+    "age": 36,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9",
+      "M06.9"
+    ],
+    "medications": [
+      "metformin",
+      "methotrexate"
+    ],
+    "labs": {
+      "hba1c": 10.0,
+      "egfr": 75.0,
+      "alt": 25.0,
+      "hemoglobin": 15.7,
+      "platelets": 270.0,
+      "ldl": 99.0,
+      "sbp": 102.0,
+      "bmi": 16.8,
+      "potassium": 5.2,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0319",
+    "age": 58,
+    "sex": "M",
+    "diagnoses": [
+      "E11"
+    ],
+    "medications": [
+      "metformin",
+      "empagliflozin"
+    ],
+    "labs": {
+      "hba1c": 10.2,
+      "egfr": 91.0,
+      "alt": 21.0,
+      "hemoglobin": 13.3,
+      "platelets": 345.0,
+      "ldl": 128.0,
+      "sbp": null,
+      "bmi": 24.4,
+      "potassium": null,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0320",
+    "age": 49,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": 63.0,
+      "alt": null,
+      "hemoglobin": 11.2,
+      "platelets": 268.0,
+      "ldl": 40.0,
+      "sbp": 113.0,
+      "bmi": 18.3,
+      "potassium": 4.2,
+      "ntprobnp": 431.0
+    },
+    "ecog": null,
+    "pregnant": true,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0321",
+    "age": 65,
+    "sex": "F",
+    "diagnoses": [
+      "E11.9"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 8.3,
+      "egfr": 93.0,
+      "alt": 36.0,
+      "hemoglobin": null,
+      "platelets": 276.0,
+      "ldl": null,
+      "sbp": 130.0,
+      "bmi": 23.5,
+      "potassium": 4.0,
+      "ntprobnp": 71.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0322",
+    "age": 56,
+    "sex": "M",
+    "diagnoses": null,
+    "medications": [
+      "metformin"
+    ],
+    "labs": {
+      "hba1c": 7.5,
+      "egfr": 79.0,
+      "alt": 49.0,
+      "hemoglobin": 13.7,
+      "platelets": 227.0,
+      "ldl": 105.0,
+      "sbp": 130.0,
+      "bmi": 22.3,
+      "potassium": 4.5,
+      "ntprobnp": 110.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0323",
+    "age": 62,
+    "sex": "F",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 74.0,
+      "alt": 14.0,
+      "hemoglobin": 11.9,
+      "platelets": 229.0,
+      "ldl": 171.0,
+      "sbp": 148.0,
+      "bmi": 21.6,
+      "potassium": 4.3,
+      "ntprobnp": 111.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0324",
+    "age": 43,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "J44.9",
+      "E78"
+    ],
+    "medications": null,
+    "labs": {
+      "hba1c": 5.2,
+      "egfr": 89.0,
+      "alt": null,
+      "hemoglobin": 14.6,
+      "platelets": 296.0,
+      "ldl": 113.0,
+      "sbp": 158.0,
+      "bmi": 17.8,
+      "potassium": 4.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0325",
+    "age": 50,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "J45"
+    ],
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": 76.0,
+      "alt": 30.0,
+      "hemoglobin": 15.7,
+      "platelets": 290.0,
+      "ldl": 40.0,
+      "sbp": 184.0,
+      "bmi": 18.7,
+      "potassium": 4.2,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0326",
+    "age": 43,
+    "sex": "M",
+    "diagnoses": [
+      "E11.65"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "labs": {
+      "hba1c": 7.0,
+      "egfr": 103.0,
+      "alt": 33.0,
+      "hemoglobin": 14.3,
+      "platelets": 247.0,
+      "ldl": 90.0,
+      "sbp": 96.0,
+      "bmi": 20.6,
+      "potassium": 4.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0327",
+    "age": 26,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9",
+      "I48.0",
+      "J45",
+      "K74"
+    ],
+    "medications": [
+      "semaglutide",
+      "apixaban",
+      "fluticasone"
+    ],
+    "labs": {
+      "hba1c": 8.5,
+      "egfr": 115.0,
+      "alt": 69.0,
+      "hemoglobin": 16.0,
+      "platelets": null,
+      "ldl": null,
+      "sbp": 140.0,
+      "bmi": 31.1,
+      "potassium": 4.5,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0328",
+    "age": 62,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 78.0,
+      "alt": 24.0,
+      "hemoglobin": 11.5,
+      "platelets": 212.0,
+      "ldl": null,
+      "sbp": 115.0,
+      "bmi": 31.7,
+      "potassium": 4.6,
+      "ntprobnp": 43.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0329",
+    "age": 77,
+    "sex": "M",
+    "diagnoses": [
+      "J44.9",
+      "E66"
+    ],
+    "medications": [
+      "prednisone"
+    ],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": 81.0,
+      "alt": 27.0,
+      "hemoglobin": 17.1,
+      "platelets": 254.0,
+      "ldl": null,
+      "sbp": 148.0,
+      "bmi": 32.6,
+      "potassium": 3.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0330",
+    "age": 84,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "I50.9",
+      "E66"
+    ],
+    "medications": [
+      "valsartan"
+    ],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": 43.0,
+      "alt": 24.0,
+      "hemoglobin": 14.9,
+      "platelets": 316.0,
+      "ldl": 108.0,
+      "sbp": 148.0,
+      "bmi": 31.0,
+      "potassium": null,
+      "ntprobnp": 2701.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0331",
+    "age": 53,
+    "sex": "M",
+    "diagnoses": [
+      "E78"
+    ],
+    "medications": [
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 107.0,
+      "alt": 54.0,
+      "hemoglobin": 14.5,
+      "platelets": 170.0,
+      "ldl": 168.0,
+      "sbp": 111.0,
+      "bmi": 28.5,
+      "potassium": 4.2,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0332",
+    "age": 51,
+    "sex": "M",
+    "diagnoses": [
+      "E78"
+    ],
+    "medications": [
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 91.0,
+      "alt": 30.0,
+      "hemoglobin": 14.3,
+      "platelets": 271.0,
+      "ldl": 101.0,
+      "sbp": 121.0,
+      "bmi": 32.2,
+      "potassium": 4.9,
+      "ntprobnp": 34.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0333",
+    "age": 34,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "E66"
+    ],
+    "medications": [
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": 84.0,
+      "alt": 20.0,
+      "hemoglobin": 14.6,
+      "platelets": 341.0,
+      "ldl": 107.0,
+      "sbp": 169.0,
+      "bmi": null,
+      "potassium": 4.5,
+      "ntprobnp": 617.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0334",
+    "age": 42,
+    "sex": "M",
+    "diagnoses": [
+      "M05.7",
+      "E78"
+    ],
+    "medications": [
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": null,
+      "egfr": 77.0,
+      "alt": 31.0,
+      "hemoglobin": 14.0,
+      "platelets": 216.0,
+      "ldl": 98.0,
+      "sbp": 110.0,
+      "bmi": 25.2,
+      "potassium": null,
+      "ntprobnp": 109.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0335",
+    "age": 65,
+    "sex": "M",
+    "diagnoses": [
+      "E78"
+    ],
+    "medications": [
+      "rosuvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": null,
+      "alt": 31.0,
+      "hemoglobin": 13.1,
+      "platelets": 151.0,
+      "ldl": null,
+      "sbp": 133.0,
+      "bmi": 24.6,
+      "potassium": 4.5,
+      "ntprobnp": 246.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0336",
+    "age": 92,
+    "sex": "F",
+    "diagnoses": [
+      "E11"
+    ],
+    "medications": [
+      "metformin",
+      "semaglutide"
+    ],
+    "labs": {
+      "hba1c": 9.3,
+      "egfr": 79.0,
+      "alt": 34.0,
+      "hemoglobin": null,
+      "platelets": 265.0,
+      "ldl": 103.0,
+      "sbp": 137.0,
+      "bmi": 28.5,
+      "potassium": 4.2,
+      "ntprobnp": 77.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0337",
+    "age": 48,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "E78"
+    ],
+    "medications": [
+      "losartan",
+      "atorvastatin",
+      "rosuvastatin"
+    ],
+    "labs": {
+      "hba1c": 4.9,
+      "egfr": 108.0,
+      "alt": 28.0,
+      "hemoglobin": 12.5,
+      "platelets": 184.0,
+      "ldl": null,
+      "sbp": 162.0,
+      "bmi": 21.8,
+      "potassium": 4.8,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0338",
+    "age": 38,
+    "sex": "F",
+    "diagnoses": null,
+    "medications": [],
+    "labs": {
+      "hba1c": null,
+      "egfr": 66.0,
+      "alt": 15.0,
+      "hemoglobin": 11.7,
+      "platelets": 262.0,
+      "ldl": 78.0,
+      "sbp": 108.0,
+      "bmi": 22.8,
+      "potassium": 3.8,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": null,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0339",
+    "age": 56,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "E66"
+    ],
+    "medications": [
+      "lisinopril",
+      "semaglutide"
+    ],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 82.0,
+      "alt": 19.0,
+      "hemoglobin": 14.5,
+      "platelets": null,
+      "ldl": 89.0,
+      "sbp": 149.0,
+      "bmi": 38.7,
+      "potassium": 4.3,
+      "ntprobnp": 145.0
+    },
+    "ecog": 1,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0340",
+    "age": 64,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "M81"
+    ],
+    "medications": null,
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 75.0,
+      "alt": 15.0,
+      "hemoglobin": 12.1,
+      "platelets": 263.0,
+      "ldl": 51.0,
+      "sbp": 140.0,
+      "bmi": 18.0,
+      "potassium": null,
+      "ntprobnp": 235.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0341",
+    "age": 56,
+    "sex": "F",
+    "diagnoses": [
+      "N18.4"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 65.0,
+      "alt": 23.0,
+      "hemoglobin": 9.3,
+      "platelets": 315.0,
+      "ldl": 114.0,
+      "sbp": 144.0,
+      "bmi": 28.1,
+      "potassium": null,
+      "ntprobnp": 305.0
+    },
+    "ecog": 2,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0342",
+    "age": 40,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.0,
+      "egfr": 52.0,
+      "alt": 43.0,
+      "hemoglobin": 13.1,
+      "platelets": 150.0,
+      "ldl": 132.0,
+      "sbp": 126.0,
+      "bmi": 28.7,
+      "potassium": 4.7,
+      "ntprobnp": 127.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0343",
+    "age": 79,
+    "sex": "M",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": 68.0,
+      "alt": 37.0,
+      "hemoglobin": 14.4,
+      "platelets": 222.0,
+      "ldl": 117.0,
+      "sbp": 154.0,
+      "bmi": 31.9,
+      "potassium": 3.8,
+      "ntprobnp": 260.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0344",
+    "age": 54,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "N18.2",
+      "C34.1",
+      "K74"
+    ],
+    "medications": [
+      "lisinopril",
+      "epoetin alfa"
+    ],
+    "labs": {
+      "hba1c": 6.0,
+      "egfr": 18.0,
+      "alt": null,
+      "hemoglobin": 9.9,
+      "platelets": 152.0,
+      "ldl": 139.0,
+      "sbp": null,
+      "bmi": null,
+      "potassium": 4.8,
+      "ntprobnp": 95.0
+    },
+    "ecog": 0,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0345",
+    "age": 45,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "J44.9"
+    ],
+    "medications": [
+      "budesonide"
+    ],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": 100.0,
+      "alt": 47.0,
+      "hemoglobin": 11.6,
+      "platelets": null,
+      "ldl": 117.0,
+      "sbp": 151.0,
+      "bmi": null,
+      "potassium": 4.3,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0346",
+    "age": 86,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "E78"
+    ],
+    "medications": [
+      "lisinopril",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.6,
+      "egfr": 70.0,
+      "alt": 31.0,
+      "hemoglobin": 12.7,
+      "platelets": 230.0,
+      "ldl": 49.0,
+      "sbp": 165.0,
+      "bmi": 26.2,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0347",
+    "age": 59,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "E78"
+    ],
+    "medications": [
+      "losartan",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 4.5,
+      "egfr": 70.0,
+      "alt": 78.0,
+      "hemoglobin": 13.5,
+      "platelets": 157.0,
+      "ldl": 116.0,
+      "sbp": 138.0,
+      "bmi": 30.9,
+      "potassium": 3.9,
+      "ntprobnp": 112.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0348",
+    "age": 55,
+    "sex": "M",
+    "diagnoses": null,
+    "medications": [
+      "lisinopril",
+      "apixaban"
+    ],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 91.0,
+      "alt": null,
+      "hemoglobin": 15.7,
+      "platelets": 332.0,
+      "ldl": 126.0,
+      "sbp": null,
+      "bmi": 27.0,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0349",
+    "age": 67,
+    "sex": "F",
+    "diagnoses": [
+      "I48.91",
+      "J45"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": null,
+      "alt": 17.0,
+      "hemoglobin": 12.9,
+      "platelets": 351.0,
+      "ldl": 71.0,
+      "sbp": 143.0,
+      "bmi": 24.4,
+      "potassium": 4.5,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0350",
+    "age": 80,
+    "sex": "M",
+    "diagnoses": [
+      "N18.3",
+      "E78"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.2,
+      "egfr": 39.0,
+      "alt": 27.0,
+      "hemoglobin": null,
+      "platelets": 143.0,
+      "ldl": 113.0,
+      "sbp": 102.0,
+      "bmi": 27.3,
+      "potassium": null,
+      "ntprobnp": 42.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0351",
+    "age": 53,
+    "sex": "M",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 6.0,
+      "egfr": 68.0,
+      "alt": 12.0,
+      "hemoglobin": 13.8,
+      "platelets": 195.0,
+      "ldl": 72.0,
+      "sbp": 142.0,
+      "bmi": 23.6,
+      "potassium": null,
+      "ntprobnp": 55.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0352",
+    "age": 43,
+    "sex": "F",
+    "diagnoses": [
+      "E78",
+      "E10"
+    ],
+    "medications": [
+      "insulin"
+    ],
+    "labs": {
+      "hba1c": 9.0,
+      "egfr": 92.0,
+      "alt": 25.0,
+      "hemoglobin": 10.8,
+      "platelets": 183.0,
+      "ldl": 109.0,
+      "sbp": 122.0,
+      "bmi": 28.0,
+      "potassium": 3.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0353",
+    "age": 53,
+    "sex": "M",
+    "diagnoses": null,
+    "medications": [
+      "metformin",
+      "empagliflozin",
+      "lisinopril",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 7.6,
+      "egfr": 67.0,
+      "alt": 20.0,
+      "hemoglobin": 15.8,
+      "platelets": 182.0,
+      "ldl": 155.0,
+      "sbp": 144.0,
+      "bmi": 36.5,
+      "potassium": 4.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0354",
+    "age": 80,
+    "sex": "M",
+    "diagnoses": [
+      "E11.65",
+      "E66"
+    ],
+    "medications": [
+      "metformin",
+      "empagliflozin"
+    ],
+    "labs": {
+      "hba1c": 7.8,
+      "egfr": 92.0,
+      "alt": 26.0,
+      "hemoglobin": 13.6,
+      "platelets": 174.0,
+      "ldl": 119.0,
+      "sbp": 121.0,
+      "bmi": 38.1,
+      "potassium": 4.0,
+      "ntprobnp": 147.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0355",
+    "age": 71,
+    "sex": "F",
+    "diagnoses": [
+      "E11",
+      "I10",
+      "N18.3",
+      "J44.9",
+      "E78",
+      "E66"
+    ],
+    "medications": [
+      "metformin",
+      "semaglutide",
+      "lisinopril",
+      "losartan",
+      "epoetin alfa",
+      "atorvastatin",
+      "rosuvastatin"
+    ],
+    "labs": {
+      "hba1c": 9.9,
+      "egfr": 11.0,
+      "alt": 18.0,
+      "hemoglobin": 12.9,
+      "platelets": 369.0,
+      "ldl": null,
+      "sbp": 151.0,
+      "bmi": 36.1,
+      "potassium": 5.0,
+      "ntprobnp": 250.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0356",
+    "age": 54,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.7,
+      "egfr": 80.0,
+      "alt": 36.0,
+      "hemoglobin": 11.7,
+      "platelets": 154.0,
+      "ldl": 156.0,
+      "sbp": 108.0,
+      "bmi": 29.0,
+      "potassium": 3.9,
+      "ntprobnp": 222.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0357",
+    "age": 52,
+    "sex": "M",
+    "diagnoses": [
+      "E11.65",
+      "I10",
+      "I48.0"
+    ],
+    "medications": [
+      "metformin",
+      "empagliflozin",
+      "semaglutide",
+      "glimepiride"
+    ],
+    "labs": {
+      "hba1c": 7.3,
+      "egfr": 79.0,
+      "alt": 11.0,
+      "hemoglobin": 14.4,
+      "platelets": 350.0,
+      "ldl": 79.0,
+      "sbp": 163.0,
+      "bmi": 26.7,
+      "potassium": 3.5,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0358",
+    "age": 77,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.4,
+      "egfr": 63.0,
+      "alt": 47.0,
+      "hemoglobin": null,
+      "platelets": 367.0,
+      "ldl": 175.0,
+      "sbp": 107.0,
+      "bmi": 21.2,
+      "potassium": 3.0,
+      "ntprobnp": 188.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0359",
+    "age": 64,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "N18.4",
+      "J44.9"
+    ],
+    "medications": [
+      "insulin",
+      "glimepiride",
+      "lisinopril",
+      "budesonide"
+    ],
+    "labs": {
+      "hba1c": 8.9,
+      "egfr": 33.0,
+      "alt": 16.0,
+      "hemoglobin": 14.0,
+      "platelets": 188.0,
+      "ldl": 76.0,
+      "sbp": 122.0,
+      "bmi": 23.5,
+      "potassium": 4.6,
+      "ntprobnp": 102.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0360",
+    "age": 54,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 6.5,
+      "egfr": 86.0,
+      "alt": 15.0,
+      "hemoglobin": 13.1,
+      "platelets": 239.0,
+      "ldl": 105.0,
+      "sbp": 141.0,
+      "bmi": 26.6,
+      "potassium": 5.1,
+      "ntprobnp": null
+    },
+    "ecog": 1,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0361",
+    "age": 41,
+    "sex": "M",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": null,
+      "alt": 20.0,
+      "hemoglobin": 15.2,
+      "platelets": 230.0,
+      "ldl": 107.0,
+      "sbp": 155.0,
+      "bmi": 28.0,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0362",
+    "age": 52,
+    "sex": "M",
+    "diagnoses": [
+      "N18.2"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 35.0,
+      "alt": 38.0,
+      "hemoglobin": 13.0,
+      "platelets": 214.0,
+      "ldl": 65.0,
+      "sbp": 138.0,
+      "bmi": 23.7,
+      "potassium": null,
+      "ntprobnp": 591.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0363",
+    "age": 33,
+    "sex": "F",
+    "diagnoses": [
+      "E66"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.0,
+      "egfr": null,
+      "alt": 18.0,
+      "hemoglobin": 10.4,
+      "platelets": 306.0,
+      "ldl": 118.0,
+      "sbp": 126.0,
+      "bmi": 30.9,
+      "potassium": 4.3,
+      "ntprobnp": 136.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0364",
+    "age": 47,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 88.0,
+      "alt": 40.0,
+      "hemoglobin": 12.9,
+      "platelets": 189.0,
+      "ldl": null,
+      "sbp": 145.0,
+      "bmi": 29.2,
+      "potassium": 4.2,
+      "ntprobnp": 547.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0365",
+    "age": 71,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9",
+      "N18.2",
+      "I48.0",
+      "J44.9"
+    ],
+    "medications": [
+      "metformin",
+      "budesonide"
+    ],
+    "labs": {
+      "hba1c": 6.2,
+      "egfr": 17.0,
+      "alt": 13.0,
+      "hemoglobin": 14.4,
+      "platelets": 277.0,
+      "ldl": 112.0,
+      "sbp": 127.0,
+      "bmi": 26.7,
+      "potassium": 4.1,
+      "ntprobnp": 136.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0366",
+    "age": 68,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "C34.1",
+      "I48.0"
+    ],
+    "medications": [
+      "apixaban"
+    ],
+    "labs": {
+      "hba1c": 6.0,
+      "egfr": 69.0,
+      "alt": 44.0,
+      "hemoglobin": 11.1,
+      "platelets": 353.0,
+      "ldl": 110.0,
+      "sbp": 123.0,
+      "bmi": 30.8,
+      "potassium": 4.1,
+      "ntprobnp": 67.0
+    },
+    "ecog": 1,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0367",
+    "age": 58,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "C34.1",
+      "M05.7",
+      "I48.91"
+    ],
+    "medications": [
+      "apixaban"
+    ],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 117.0,
+      "alt": 19.0,
+      "hemoglobin": 13.1,
+      "platelets": 264.0,
+      "ldl": 140.0,
+      "sbp": 179.0,
+      "bmi": 33.8,
+      "potassium": 4.2,
+      "ntprobnp": 137.0
+    },
+    "ecog": 1,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0368",
+    "age": 73,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.1,
+      "egfr": 76.0,
+      "alt": null,
+      "hemoglobin": 14.7,
+      "platelets": 219.0,
+      "ldl": 40.0,
+      "sbp": 115.0,
+      "bmi": 24.8,
+      "potassium": 3.9,
+      "ntprobnp": 65.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0369",
+    "age": 61,
+    "sex": "F",
+    "diagnoses": [
+      "E11.9",
+      "I10"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "labs": {
+      "hba1c": 10.3,
+      "egfr": 67.0,
+      "alt": 17.0,
+      "hemoglobin": 14.1,
+      "platelets": 232.0,
+      "ldl": 107.0,
+      "sbp": 164.0,
+      "bmi": 23.8,
+      "potassium": 3.6,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0370",
+    "age": 57,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "E78"
+    ],
+    "medications": [
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 79.0,
+      "alt": 29.0,
+      "hemoglobin": 14.9,
+      "platelets": 146.0,
+      "ldl": 161.0,
+      "sbp": 158.0,
+      "bmi": 16.4,
+      "potassium": 4.4,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0371",
+    "age": 83,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": 67.0,
+      "alt": 28.0,
+      "hemoglobin": 14.4,
+      "platelets": 238.0,
+      "ldl": 85.0,
+      "sbp": 125.0,
+      "bmi": 24.7,
+      "potassium": 4.3,
+      "ntprobnp": 217.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0372",
+    "age": 46,
+    "sex": "F",
+    "diagnoses": [
+      "I50.9",
+      "J45"
+    ],
+    "medications": [
+      "fluticasone"
+    ],
+    "labs": {
+      "hba1c": 5.2,
+      "egfr": 62.0,
+      "alt": 16.0,
+      "hemoglobin": null,
+      "platelets": 338.0,
+      "ldl": 135.0,
+      "sbp": 125.0,
+      "bmi": 20.8,
+      "potassium": 4.2,
+      "ntprobnp": 1858.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0373",
+    "age": 89,
+    "sex": "F",
+    "diagnoses": [
+      "M81",
+      "E78"
+    ],
+    "medications": [
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.4,
+      "egfr": 76.0,
+      "alt": 17.0,
+      "hemoglobin": 13.0,
+      "platelets": 263.0,
+      "ldl": null,
+      "sbp": 109.0,
+      "bmi": 28.2,
+      "potassium": 4.1,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0374",
+    "age": 66,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "E78"
+    ],
+    "medications": [
+      "losartan",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": null,
+      "egfr": 91.0,
+      "alt": 20.0,
+      "hemoglobin": 15.2,
+      "platelets": 188.0,
+      "ldl": null,
+      "sbp": 187.0,
+      "bmi": 16.0,
+      "potassium": null,
+      "ntprobnp": 112.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0375",
+    "age": 64,
+    "sex": "F",
+    "diagnoses": null,
+    "medications": [
+      "metformin",
+      "empagliflozin"
+    ],
+    "labs": {
+      "hba1c": 8.1,
+      "egfr": null,
+      "alt": 70.0,
+      "hemoglobin": 11.0,
+      "platelets": 176.0,
+      "ldl": 92.0,
+      "sbp": 115.0,
+      "bmi": null,
+      "potassium": null,
+      "ntprobnp": 218.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0376",
+    "age": 78,
+    "sex": "F",
+    "diagnoses": null,
+    "medications": [
+      "epoetin alfa"
+    ],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 31.0,
+      "alt": 21.0,
+      "hemoglobin": 11.4,
+      "platelets": 277.0,
+      "ldl": 130.0,
+      "sbp": 116.0,
+      "bmi": 19.9,
+      "potassium": 5.2,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0377",
+    "age": 82,
+    "sex": "M",
+    "diagnoses": [
+      "E11.65",
+      "I10",
+      "C34.9"
+    ],
+    "medications": [
+      "metformin",
+      "insulin",
+      "glimepiride"
+    ],
+    "labs": {
+      "hba1c": null,
+      "egfr": 59.0,
+      "alt": 42.0,
+      "hemoglobin": 11.6,
+      "platelets": 285.0,
+      "ldl": null,
+      "sbp": 179.0,
+      "bmi": 20.5,
+      "potassium": 4.3,
+      "ntprobnp": null
+    },
+    "ecog": 3,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0378",
+    "age": 82,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "M81",
+      "E78"
+    ],
+    "medications": [
+      "losartan",
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 5.1,
+      "egfr": 87.0,
+      "alt": 38.0,
+      "hemoglobin": 14.2,
+      "platelets": 363.0,
+      "ldl": 152.0,
+      "sbp": 173.0,
+      "bmi": 33.2,
+      "potassium": 5.0,
+      "ntprobnp": null
+    },
+    "ecog": 1,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0379",
+    "age": 68,
+    "sex": "F",
+    "diagnoses": [
+      "E11.9",
+      "E78"
+    ],
+    "medications": [
+      "metformin",
+      "semaglutide",
+      "glimepiride"
+    ],
+    "labs": {
+      "hba1c": 8.6,
+      "egfr": 106.0,
+      "alt": 20.0,
+      "hemoglobin": 13.5,
+      "platelets": 193.0,
+      "ldl": null,
+      "sbp": 127.0,
+      "bmi": 28.7,
+      "potassium": 4.3,
+      "ntprobnp": 27.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0380",
+    "age": 78,
+    "sex": "F",
+    "diagnoses": [
+      "I10"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.4,
+      "egfr": 95.0,
+      "alt": null,
+      "hemoglobin": 12.4,
+      "platelets": 283.0,
+      "ldl": 107.0,
+      "sbp": 135.0,
+      "bmi": 16.3,
+      "potassium": 5.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0381",
+    "age": 81,
+    "sex": "F",
+    "diagnoses": [
+      "I48.0",
+      "E66"
+    ],
+    "medications": null,
+    "labs": {
+      "hba1c": 6.0,
+      "egfr": 50.0,
+      "alt": 30.0,
+      "hemoglobin": 13.6,
+      "platelets": 196.0,
+      "ldl": 139.0,
+      "sbp": 124.0,
+      "bmi": null,
+      "potassium": 4.7,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0382",
+    "age": 61,
+    "sex": "F",
+    "diagnoses": [
+      "E78"
+    ],
+    "medications": [
+      "atorvastatin"
+    ],
+    "labs": {
+      "hba1c": 6.3,
+      "egfr": 82.0,
+      "alt": 13.0,
+      "hemoglobin": 10.2,
+      "platelets": 140.0,
+      "ldl": null,
+      "sbp": 121.0,
+      "bmi": 30.1,
+      "potassium": 4.3,
+      "ntprobnp": 177.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0383",
+    "age": 62,
+    "sex": "F",
+    "diagnoses": [
+      "E11.65",
+      "I10",
+      "M05.7"
+    ],
+    "medications": [
+      "insulin",
+      "semaglutide",
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 8.0,
+      "egfr": 73.0,
+      "alt": 22.0,
+      "hemoglobin": 14.8,
+      "platelets": 280.0,
+      "ldl": 71.0,
+      "sbp": 164.0,
+      "bmi": 23.0,
+      "potassium": null,
+      "ntprobnp": 140.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0384",
+    "age": 86,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "C34.9"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.5,
+      "egfr": null,
+      "alt": 23.0,
+      "hemoglobin": 13.2,
+      "platelets": 357.0,
+      "ldl": null,
+      "sbp": 140.0,
+      "bmi": 29.1,
+      "potassium": 4.6,
+      "ntprobnp": null
+    },
+    "ecog": 0,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0385",
+    "age": 77,
+    "sex": "F",
+    "diagnoses": [
+      "N18.2",
+      "E10"
+    ],
+    "medications": [
+      "lisinopril",
+      "losartan",
+      "insulin"
+    ],
+    "labs": {
+      "hba1c": 6.6,
+      "egfr": 31.0,
+      "alt": 10.0,
+      "hemoglobin": 11.6,
+      "platelets": 250.0,
+      "ldl": 99.0,
+      "sbp": 112.0,
+      "bmi": 27.0,
+      "potassium": 4.4,
+      "ntprobnp": 81.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0386",
+    "age": 82,
+    "sex": "F",
+    "diagnoses": [
+      "E11",
+      "I50.9",
+      "E66"
+    ],
+    "medications": [
+      "metformin",
+      "glimepiride",
+      "valsartan"
+    ],
+    "labs": {
+      "hba1c": null,
+      "egfr": 68.0,
+      "alt": 42.0,
+      "hemoglobin": 11.6,
+      "platelets": 200.0,
+      "ldl": 147.0,
+      "sbp": 104.0,
+      "bmi": 42.0,
+      "potassium": 4.3,
+      "ntprobnp": 1022.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0387",
+    "age": 56,
+    "sex": "M",
+    "diagnoses": null,
+    "medications": [
+      "metformin",
+      "empagliflozin",
+      "lisinopril",
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 8.2,
+      "egfr": 90.0,
+      "alt": 25.0,
+      "hemoglobin": 14.3,
+      "platelets": 212.0,
+      "ldl": 95.0,
+      "sbp": 150.0,
+      "bmi": 18.1,
+      "potassium": 5.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0388",
+    "age": 75,
+    "sex": "F",
+    "diagnoses": [
+      "M81",
+      "E66"
+    ],
+    "medications": [
+      "alendronate"
+    ],
+    "labs": {
+      "hba1c": 5.4,
+      "egfr": 68.0,
+      "alt": null,
+      "hemoglobin": 10.1,
+      "platelets": 212.0,
+      "ldl": 66.0,
+      "sbp": 105.0,
+      "bmi": 34.5,
+      "potassium": 4.5,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0389",
+    "age": 74,
+    "sex": "F",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": null,
+      "egfr": 86.0,
+      "alt": null,
+      "hemoglobin": 12.5,
+      "platelets": 237.0,
+      "ldl": 130.0,
+      "sbp": 126.0,
+      "bmi": 23.7,
+      "potassium": 4.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0390",
+    "age": 27,
+    "sex": "M",
+    "diagnoses": [
+      "E11.9",
+      "I10"
+    ],
+    "medications": [
+      "metformin",
+      "lisinopril",
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 7.3,
+      "egfr": 94.0,
+      "alt": 24.0,
+      "hemoglobin": null,
+      "platelets": 326.0,
+      "ldl": 141.0,
+      "sbp": 168.0,
+      "bmi": 28.7,
+      "potassium": 4.9,
+      "ntprobnp": 65.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0391",
+    "age": 74,
+    "sex": "F",
+    "diagnoses": [
+      "M81"
+    ],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.1,
+      "egfr": 85.0,
+      "alt": 30.0,
+      "hemoglobin": 13.4,
+      "platelets": 86.0,
+      "ldl": 205.0,
+      "sbp": 139.0,
+      "bmi": 26.1,
+      "potassium": 4.0,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0392",
+    "age": 77,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "N18.2"
+    ],
+    "medications": [
+      "losartan",
+      "epoetin alfa"
+    ],
+    "labs": {
+      "hba1c": 5.3,
+      "egfr": 44.0,
+      "alt": null,
+      "hemoglobin": 12.4,
+      "platelets": 195.0,
+      "ldl": 51.0,
+      "sbp": 169.0,
+      "bmi": 26.1,
+      "potassium": 4.4,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0393",
+    "age": 27,
+    "sex": "F",
+    "diagnoses": [
+      "E11"
+    ],
+    "medications": [
+      "metformin",
+      "empagliflozin"
+    ],
+    "labs": {
+      "hba1c": 7.2,
+      "egfr": 93.0,
+      "alt": null,
+      "hemoglobin": 11.3,
+      "platelets": 250.0,
+      "ldl": 99.0,
+      "sbp": 107.0,
+      "bmi": 24.8,
+      "potassium": 4.4,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0394",
+    "age": 26,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "E78"
+    ],
+    "medications": [
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 5.4,
+      "egfr": 98.0,
+      "alt": null,
+      "hemoglobin": 16.4,
+      "platelets": 202.0,
+      "ldl": 156.0,
+      "sbp": 147.0,
+      "bmi": 25.0,
+      "potassium": 5.3,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0395",
+    "age": 47,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "J45"
+    ],
+    "medications": [
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 5.8,
+      "egfr": 93.0,
+      "alt": 25.0,
+      "hemoglobin": 12.2,
+      "platelets": 113.0,
+      "ldl": 52.0,
+      "sbp": 171.0,
+      "bmi": 24.4,
+      "potassium": null,
+      "ntprobnp": 25.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0396",
+    "age": 65,
+    "sex": "M",
+    "diagnoses": [
+      "E11.65",
+      "I10",
+      "E78"
+    ],
+    "medications": [
+      "metformin"
+    ],
+    "labs": {
+      "hba1c": 9.0,
+      "egfr": 88.0,
+      "alt": 32.0,
+      "hemoglobin": 12.8,
+      "platelets": 191.0,
+      "ldl": 149.0,
+      "sbp": 150.0,
+      "bmi": 24.6,
+      "potassium": 4.4,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0397",
+    "age": 73,
+    "sex": "F",
+    "diagnoses": [
+      "I10",
+      "I50.9"
+    ],
+    "medications": [
+      "losartan",
+      "sacubitril"
+    ],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 53.0,
+      "alt": 19.0,
+      "hemoglobin": 14.3,
+      "platelets": 198.0,
+      "ldl": 98.0,
+      "sbp": 135.0,
+      "bmi": 28.6,
+      "potassium": 4.2,
+      "ntprobnp": 533.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0398",
+    "age": 65,
+    "sex": "F",
+    "diagnoses": [
+      "I50.2"
+    ],
+    "medications": [
+      "sacubitril",
+      "valsartan",
+      "lisinopril"
+    ],
+    "labs": {
+      "hba1c": 5.9,
+      "egfr": 74.0,
+      "alt": 31.0,
+      "hemoglobin": 14.0,
+      "platelets": 148.0,
+      "ldl": 107.0,
+      "sbp": 94.0,
+      "bmi": 25.4,
+      "potassium": 5.0,
+      "ntprobnp": 2879.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0399",
+    "age": 61,
+    "sex": "M",
+    "diagnoses": [],
+    "medications": [],
+    "labs": {
+      "hba1c": 5.4,
+      "egfr": 78.0,
+      "alt": 27.0,
+      "hemoglobin": 14.1,
+      "platelets": 223.0,
+      "ldl": 96.0,
+      "sbp": 125.0,
+      "bmi": 31.3,
+      "potassium": null,
+      "ntprobnp": null
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  },
+  {
+    "patient_id": "SYN-0400",
+    "age": 30,
+    "sex": "M",
+    "diagnoses": [
+      "I10",
+      "J45"
+    ],
+    "medications": [
+      "losartan"
+    ],
+    "labs": {
+      "hba1c": 5.0,
+      "egfr": null,
+      "alt": 39.0,
+      "hemoglobin": 13.0,
+      "platelets": 278.0,
+      "ldl": 91.0,
+      "sbp": 137.0,
+      "bmi": 36.3,
+      "potassium": 3.8,
+      "ntprobnp": 32.0
+    },
+    "ecog": null,
+    "pregnant": false,
+    "synthetic": true
+  }
+]

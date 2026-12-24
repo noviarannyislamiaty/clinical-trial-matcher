@@ -1,0 +1,1497 @@
+{
+  "MVR-T2D-101": [
+    {
+      "id": "MVR-T2D-101-I1",
+      "kind": "inclusion",
+      "text": "Age 18 to 75 years",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "age",
+          "field": "age",
+          "op": "between",
+          "value": 18.0,
+          "value2": 75.0,
+          "values": [],
+          "unit": "years"
+        }
+      ]
+    },
+    {
+      "id": "MVR-T2D-101-I2",
+      "kind": "inclusion",
+      "text": "Diagnosis of type 2 diabetes mellitus (ICD-10 E11)",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "diagnosis",
+          "field": "diagnosis",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "E11"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-T2D-101-I3",
+      "kind": "inclusion",
+      "text": "HbA1c between 7.0% and 10.5% at screening",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "hba1c",
+          "op": "between",
+          "value": 7.0,
+          "value2": 10.5,
+          "values": [],
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": "MVR-T2D-101-I4",
+      "kind": "inclusion",
+      "text": "On a stable dose of metformin for at least 3 months",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "medication",
+          "field": "medication",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "metformin"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-T2D-101-I5",
+      "kind": "inclusion",
+      "text": "eGFR ≥ 45 mL/min/1.73m²",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "egfr",
+          "op": ">=",
+          "value": 45.0,
+          "value2": null,
+          "values": [],
+          "unit": "mL/min/1.73m2"
+        }
+      ]
+    },
+    {
+      "id": "MVR-T2D-101-E1",
+      "kind": "exclusion",
+      "text": "Current use of insulin",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "medication",
+          "field": "medication",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "insulin"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-T2D-101-E2",
+      "kind": "exclusion",
+      "text": "Type 1 diabetes (E10)",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "diagnosis",
+          "field": "diagnosis",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "E10"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-T2D-101-E3",
+      "kind": "exclusion",
+      "text": "ALT > 120 U/L",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "alt",
+          "op": ">",
+          "value": 120.0,
+          "value2": null,
+          "values": [],
+          "unit": "U/L"
+        }
+      ]
+    },
+    {
+      "id": "MVR-T2D-101-E4",
+      "kind": "exclusion",
+      "text": "Pregnant or breastfeeding women",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "pregnancy",
+          "field": "pregnant",
+          "op": "==",
+          "value": true,
+          "value2": null,
+          "values": [],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-T2D-101-E5",
+      "kind": "exclusion",
+      "text": "Unable or unwilling to perform home glucose monitoring",
+      "parsed": false,
+      "parser": "rule",
+      "rules": []
+    }
+  ],
+  "MVR-CKD-202": [
+    {
+      "id": "MVR-CKD-202-I1",
+      "kind": "inclusion",
+      "text": "Adults aged 40-80 years",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "age",
+          "field": "age",
+          "op": "between",
+          "value": 40.0,
+          "value2": 80.0,
+          "values": [],
+          "unit": "years"
+        }
+      ]
+    },
+    {
+      "id": "MVR-CKD-202-I2",
+      "kind": "inclusion",
+      "text": "Chronic kidney disease (N18)",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "diagnosis",
+          "field": "diagnosis",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "N18"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-CKD-202-I3",
+      "kind": "inclusion",
+      "text": "eGFR between 20 and 60 mL/min/1.73m²",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "egfr",
+          "op": "between",
+          "value": 20.0,
+          "value2": 60.0,
+          "values": [],
+          "unit": "mL/min/1.73m2"
+        }
+      ]
+    },
+    {
+      "id": "MVR-CKD-202-I4",
+      "kind": "inclusion",
+      "text": "Receiving an ACE inhibitor or angiotensin receptor blocker",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "medication",
+          "field": "medication",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "lisinopril",
+            "enalapril",
+            "ramipril",
+            "losartan",
+            "valsartan",
+            "candesartan"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-CKD-202-E1",
+      "kind": "exclusion",
+      "text": "Serum potassium > 5.5 mmol/L",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "potassium",
+          "op": ">",
+          "value": 5.5,
+          "value2": null,
+          "values": [],
+          "unit": "mmol/L"
+        }
+      ]
+    },
+    {
+      "id": "MVR-CKD-202-E2",
+      "kind": "exclusion",
+      "text": "Systolic blood pressure > 170 mmHg",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "sbp",
+          "op": ">",
+          "value": 170.0,
+          "value2": null,
+          "values": [],
+          "unit": "mmHg"
+        }
+      ]
+    },
+    {
+      "id": "MVR-CKD-202-E3",
+      "kind": "exclusion",
+      "text": "Pregnancy",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "pregnancy",
+          "field": "pregnant",
+          "op": "==",
+          "value": true,
+          "value2": null,
+          "values": [],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-CKD-202-E4",
+      "kind": "exclusion",
+      "text": "Planned kidney transplant within 6 months",
+      "parsed": false,
+      "parser": "rule",
+      "rules": []
+    }
+  ],
+  "MVR-HF-303": [
+    {
+      "id": "MVR-HF-303-I1",
+      "kind": "inclusion",
+      "text": "Age ≥ 50 years",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "age",
+          "field": "age",
+          "op": ">=",
+          "value": 50.0,
+          "value2": null,
+          "values": [],
+          "unit": "years"
+        }
+      ]
+    },
+    {
+      "id": "MVR-HF-303-I2",
+      "kind": "inclusion",
+      "text": "Documented heart failure (I50)",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "diagnosis",
+          "field": "diagnosis",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "I50"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-HF-303-I3",
+      "kind": "inclusion",
+      "text": "NT-proBNP ≥ 600 pg/mL",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "ntprobnp",
+          "op": ">=",
+          "value": 600.0,
+          "value2": null,
+          "values": [],
+          "unit": "pg/mL"
+        }
+      ]
+    },
+    {
+      "id": "MVR-HF-303-E1",
+      "kind": "exclusion",
+      "text": "Systolic blood pressure < 95 mmHg",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "sbp",
+          "op": "<",
+          "value": 95.0,
+          "value2": null,
+          "values": [],
+          "unit": "mmHg"
+        }
+      ]
+    },
+    {
+      "id": "MVR-HF-303-E2",
+      "kind": "exclusion",
+      "text": "eGFR < 30 mL/min/1.73m²",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "egfr",
+          "op": "<",
+          "value": 30.0,
+          "value2": null,
+          "values": [],
+          "unit": "mL/min/1.73m2"
+        }
+      ]
+    },
+    {
+      "id": "MVR-HF-303-E3",
+      "kind": "exclusion",
+      "text": "Serum potassium > 5.0 mmol/L",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "potassium",
+          "op": ">",
+          "value": 5.0,
+          "value2": null,
+          "values": [],
+          "unit": "mmol/L"
+        }
+      ]
+    },
+    {
+      "id": "MVR-HF-303-E4",
+      "kind": "exclusion",
+      "text": "Pregnant or lactating",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "pregnancy",
+          "field": "pregnant",
+          "op": "==",
+          "value": true,
+          "value2": null,
+          "values": [],
+          "unit": null
+        }
+      ]
+    }
+  ],
+  "MVR-NSCLC-404": [
+    {
+      "id": "MVR-NSCLC-404-I1",
+      "kind": "inclusion",
+      "text": "Age 18 years or older",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "age",
+          "field": "age",
+          "op": ">=",
+          "value": 18.0,
+          "value2": null,
+          "values": [],
+          "unit": "years"
+        }
+      ]
+    },
+    {
+      "id": "MVR-NSCLC-404-I2",
+      "kind": "inclusion",
+      "text": "Histologically confirmed non-small cell lung cancer (C34)",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "diagnosis",
+          "field": "diagnosis",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "C34"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-NSCLC-404-I3",
+      "kind": "inclusion",
+      "text": "ECOG performance status 0-1",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "ecog",
+          "field": "ecog",
+          "op": "between",
+          "value": 0.0,
+          "value2": 1.0,
+          "values": [],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-NSCLC-404-I4",
+      "kind": "inclusion",
+      "text": "Hemoglobin ≥ 9.0 g/dL",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "hemoglobin",
+          "op": ">=",
+          "value": 9.0,
+          "value2": null,
+          "values": [],
+          "unit": "g/dL"
+        }
+      ]
+    },
+    {
+      "id": "MVR-NSCLC-404-I5",
+      "kind": "inclusion",
+      "text": "Platelet count ≥ 100,000/µL",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "platelets",
+          "op": ">=",
+          "value": 100.0,
+          "value2": null,
+          "values": [],
+          "unit": "x10^9/L"
+        }
+      ]
+    },
+    {
+      "id": "MVR-NSCLC-404-E1",
+      "kind": "exclusion",
+      "text": "Pregnancy or breastfeeding",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "pregnancy",
+          "field": "pregnant",
+          "op": "==",
+          "value": true,
+          "value2": null,
+          "values": [],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-NSCLC-404-E2",
+      "kind": "exclusion",
+      "text": "ALT > 150 U/L",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "alt",
+          "op": ">",
+          "value": 150.0,
+          "value2": null,
+          "values": [],
+          "unit": "U/L"
+        }
+      ]
+    },
+    {
+      "id": "MVR-NSCLC-404-E3",
+      "kind": "exclusion",
+      "text": "Current treatment with systemic corticosteroids",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "medication",
+          "field": "medication",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "prednisone",
+            "prednisolone",
+            "dexamethasone",
+            "methylprednisolone"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-NSCLC-404-E4",
+      "kind": "exclusion",
+      "text": "Life expectancy of less than 12 weeks in the investigator's judgment",
+      "parsed": false,
+      "parser": "rule",
+      "rules": []
+    }
+  ],
+  "MVR-RA-505": [
+    {
+      "id": "MVR-RA-505-I1",
+      "kind": "inclusion",
+      "text": "Age between 18 and 70 years",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "age",
+          "field": "age",
+          "op": "between",
+          "value": 18.0,
+          "value2": 70.0,
+          "values": [],
+          "unit": "years"
+        }
+      ]
+    },
+    {
+      "id": "MVR-RA-505-I2",
+      "kind": "inclusion",
+      "text": "Rheumatoid arthritis (M05 or M06)",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "diagnosis",
+          "field": "diagnosis",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "M05",
+            "M06"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-RA-505-I3",
+      "kind": "inclusion",
+      "text": "Currently receiving methotrexate",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "medication",
+          "field": "medication",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "methotrexate"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-RA-505-E1",
+      "kind": "exclusion",
+      "text": "Prior treatment with a TNF inhibitor",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "medication",
+          "field": "medication",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "adalimumab",
+            "etanercept",
+            "infliximab"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-RA-505-E2",
+      "kind": "exclusion",
+      "text": "Chronic hepatitis B (B18.1)",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "diagnosis",
+          "field": "diagnosis",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "B18.1"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-RA-505-E3",
+      "kind": "exclusion",
+      "text": "ALT > 100 U/L",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "alt",
+          "op": ">",
+          "value": 100.0,
+          "value2": null,
+          "values": [],
+          "unit": "U/L"
+        }
+      ]
+    },
+    {
+      "id": "MVR-RA-505-E4",
+      "kind": "exclusion",
+      "text": "Pregnant or breastfeeding",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "pregnancy",
+          "field": "pregnant",
+          "op": "==",
+          "value": true,
+          "value2": null,
+          "values": [],
+          "unit": null
+        }
+      ]
+    }
+  ],
+  "MVR-OST-606": [
+    {
+      "id": "MVR-OST-606-I1",
+      "kind": "inclusion",
+      "text": "Postmenopausal women aged 55 to 85 years",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "age",
+          "field": "age",
+          "op": "between",
+          "value": 55.0,
+          "value2": 85.0,
+          "values": [],
+          "unit": "years"
+        },
+        {
+          "type": "sex",
+          "field": "sex",
+          "op": "in",
+          "value": null,
+          "value2": null,
+          "values": [
+            "F"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-OST-606-I2",
+      "kind": "inclusion",
+      "text": "Osteoporosis (M81)",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "diagnosis",
+          "field": "diagnosis",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "M81"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-OST-606-E1",
+      "kind": "exclusion",
+      "text": "Current bisphosphonate therapy",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "medication",
+          "field": "medication",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "alendronate",
+            "risedronate",
+            "zoledronic acid"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-OST-606-E2",
+      "kind": "exclusion",
+      "text": "eGFR < 35 mL/min/1.73m²",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "egfr",
+          "op": "<",
+          "value": 35.0,
+          "value2": null,
+          "values": [],
+          "unit": "mL/min/1.73m2"
+        }
+      ]
+    },
+    {
+      "id": "MVR-OST-606-E3",
+      "kind": "exclusion",
+      "text": "History of hip fracture within the previous 12 months",
+      "parsed": false,
+      "parser": "rule",
+      "rules": []
+    }
+  ],
+  "MVR-HTN-707": [
+    {
+      "id": "MVR-HTN-707-I1",
+      "kind": "inclusion",
+      "text": "Age 30-79 years",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "age",
+          "field": "age",
+          "op": "between",
+          "value": 30.0,
+          "value2": 79.0,
+          "values": [],
+          "unit": "years"
+        }
+      ]
+    },
+    {
+      "id": "MVR-HTN-707-I2",
+      "kind": "inclusion",
+      "text": "Essential hypertension (I10)",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "diagnosis",
+          "field": "diagnosis",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "I10"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-HTN-707-I3",
+      "kind": "inclusion",
+      "text": "Seated systolic blood pressure between 140 and 179 mmHg",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "sbp",
+          "op": "between",
+          "value": 140.0,
+          "value2": 179.0,
+          "values": [],
+          "unit": "mmHg"
+        }
+      ]
+    },
+    {
+      "id": "MVR-HTN-707-E1",
+      "kind": "exclusion",
+      "text": "Heart failure (I50)",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "diagnosis",
+          "field": "diagnosis",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "I50"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-HTN-707-E2",
+      "kind": "exclusion",
+      "text": "eGFR < 45 mL/min/1.73m²",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "egfr",
+          "op": "<",
+          "value": 45.0,
+          "value2": null,
+          "values": [],
+          "unit": "mL/min/1.73m2"
+        }
+      ]
+    },
+    {
+      "id": "MVR-HTN-707-E3",
+      "kind": "exclusion",
+      "text": "Pregnant women",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "pregnancy",
+          "field": "pregnant",
+          "op": "==",
+          "value": true,
+          "value2": null,
+          "values": [],
+          "unit": null
+        }
+      ]
+    }
+  ],
+  "MVR-AF-808": [
+    {
+      "id": "MVR-AF-808-I1",
+      "kind": "inclusion",
+      "text": "Aged ≥ 65 years",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "age",
+          "field": "age",
+          "op": ">=",
+          "value": 65.0,
+          "value2": null,
+          "values": [],
+          "unit": "years"
+        }
+      ]
+    },
+    {
+      "id": "MVR-AF-808-I2",
+      "kind": "inclusion",
+      "text": "Atrial fibrillation (I48)",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "diagnosis",
+          "field": "diagnosis",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "I48"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-AF-808-E1",
+      "kind": "exclusion",
+      "text": "Current anticoagulant therapy",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "medication",
+          "field": "medication",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "warfarin",
+            "apixaban",
+            "rivaroxaban",
+            "dabigatran"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-AF-808-E2",
+      "kind": "exclusion",
+      "text": "Hemoglobin < 10 g/dL",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "hemoglobin",
+          "op": "<",
+          "value": 10.0,
+          "value2": null,
+          "values": [],
+          "unit": "g/dL"
+        }
+      ]
+    },
+    {
+      "id": "MVR-AF-808-E3",
+      "kind": "exclusion",
+      "text": "Platelet count < 100 x10^9/L",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "platelets",
+          "op": "<",
+          "value": 100.0,
+          "value2": null,
+          "values": [],
+          "unit": "x10^9/L"
+        }
+      ]
+    }
+  ],
+  "MVR-COPD-909": [
+    {
+      "id": "MVR-COPD-909-I1",
+      "kind": "inclusion",
+      "text": "Age 40 to 80 years",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "age",
+          "field": "age",
+          "op": "between",
+          "value": 40.0,
+          "value2": 80.0,
+          "values": [],
+          "unit": "years"
+        }
+      ]
+    },
+    {
+      "id": "MVR-COPD-909-I2",
+      "kind": "inclusion",
+      "text": "Chronic obstructive pulmonary disease (J44)",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "diagnosis",
+          "field": "diagnosis",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "J44"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-COPD-909-E1",
+      "kind": "exclusion",
+      "text": "Current diagnosis of asthma (J45)",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "diagnosis",
+          "field": "diagnosis",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "J45"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-COPD-909-E2",
+      "kind": "exclusion",
+      "text": "Systemic corticosteroids within the last 4 weeks",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "medication",
+          "field": "medication",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "prednisone",
+            "prednisolone",
+            "dexamethasone",
+            "methylprednisolone"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-COPD-909-E3",
+      "kind": "exclusion",
+      "text": "BMI > 40 kg/m²",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "bmi",
+          "op": ">",
+          "value": 40.0,
+          "value2": null,
+          "values": [],
+          "unit": "kg/m2"
+        }
+      ]
+    }
+  ],
+  "MVR-PCA-110": [
+    {
+      "id": "MVR-PCA-110-I1",
+      "kind": "inclusion",
+      "text": "Men aged 45 years or older",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "age",
+          "field": "age",
+          "op": ">=",
+          "value": 45.0,
+          "value2": null,
+          "values": [],
+          "unit": "years"
+        },
+        {
+          "type": "sex",
+          "field": "sex",
+          "op": "in",
+          "value": null,
+          "value2": null,
+          "values": [
+            "M"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-PCA-110-I2",
+      "kind": "inclusion",
+      "text": "Adenocarcinoma of the prostate (C61)",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "diagnosis",
+          "field": "diagnosis",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "C61"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-PCA-110-I3",
+      "kind": "inclusion",
+      "text": "ECOG performance status ≤ 2",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "ecog",
+          "field": "ecog",
+          "op": "<=",
+          "value": 2.0,
+          "value2": null,
+          "values": [],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-PCA-110-E1",
+      "kind": "exclusion",
+      "text": "ALT > 120 U/L",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "alt",
+          "op": ">",
+          "value": 120.0,
+          "value2": null,
+          "values": [],
+          "unit": "U/L"
+        }
+      ]
+    },
+    {
+      "id": "MVR-PCA-110-E2",
+      "kind": "exclusion",
+      "text": "Platelet count < 100 x10^9/L",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "platelets",
+          "op": "<",
+          "value": 100.0,
+          "value2": null,
+          "values": [],
+          "unit": "x10^9/L"
+        }
+      ]
+    },
+    {
+      "id": "MVR-PCA-110-E3",
+      "kind": "exclusion",
+      "text": "Brain metastases requiring active treatment",
+      "parsed": false,
+      "parser": "rule",
+      "rules": []
+    }
+  ],
+  "MVR-LIP-111": [
+    {
+      "id": "MVR-LIP-111-I1",
+      "kind": "inclusion",
+      "text": "Age 18-80 years",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "age",
+          "field": "age",
+          "op": "between",
+          "value": 18.0,
+          "value2": 80.0,
+          "values": [],
+          "unit": "years"
+        }
+      ]
+    },
+    {
+      "id": "MVR-LIP-111-I2",
+      "kind": "inclusion",
+      "text": "LDL cholesterol ≥ 130 mg/dL",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "ldl",
+          "op": ">=",
+          "value": 130.0,
+          "value2": null,
+          "values": [],
+          "unit": "mg/dL"
+        }
+      ]
+    },
+    {
+      "id": "MVR-LIP-111-I3",
+      "kind": "inclusion",
+      "text": "On stable statin therapy",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "medication",
+          "field": "medication",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "atorvastatin",
+            "rosuvastatin",
+            "simvastatin"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-LIP-111-E1",
+      "kind": "exclusion",
+      "text": "ALT > 120 U/L",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "alt",
+          "op": ">",
+          "value": 120.0,
+          "value2": null,
+          "values": [],
+          "unit": "U/L"
+        }
+      ]
+    },
+    {
+      "id": "MVR-LIP-111-E2",
+      "kind": "exclusion",
+      "text": "Cirrhosis (K74)",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "diagnosis",
+          "field": "diagnosis",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "K74"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-LIP-111-E3",
+      "kind": "exclusion",
+      "text": "Pregnant or breastfeeding women",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "pregnancy",
+          "field": "pregnant",
+          "op": "==",
+          "value": true,
+          "value2": null,
+          "values": [],
+          "unit": null
+        }
+      ]
+    }
+  ],
+  "MVR-OB-112": [
+    {
+      "id": "MVR-OB-112-I1",
+      "kind": "inclusion",
+      "text": "Age 18-65 years",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "age",
+          "field": "age",
+          "op": "between",
+          "value": 18.0,
+          "value2": 65.0,
+          "values": [],
+          "unit": "years"
+        }
+      ]
+    },
+    {
+      "id": "MVR-OB-112-I2",
+      "kind": "inclusion",
+      "text": "BMI between 30 and 45 kg/m²",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "lab",
+          "field": "bmi",
+          "op": "between",
+          "value": 30.0,
+          "value2": 45.0,
+          "values": [],
+          "unit": "kg/m2"
+        }
+      ]
+    },
+    {
+      "id": "MVR-OB-112-E1",
+      "kind": "exclusion",
+      "text": "Type 1 diabetes (E10)",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "diagnosis",
+          "field": "diagnosis",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "E10"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-OB-112-E2",
+      "kind": "exclusion",
+      "text": "Current use of a GLP-1 receptor agonist",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "medication",
+          "field": "medication",
+          "op": "any_of",
+          "value": null,
+          "value2": null,
+          "values": [
+            "liraglutide",
+            "semaglutide",
+            "dulaglutide"
+          ],
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "MVR-OB-112-E3",
+      "kind": "exclusion",
+      "text": "Pregnant or breastfeeding",
+      "parsed": true,
+      "parser": "rule",
+      "rules": [
+        {
+          "type": "pregnancy",
+          "field": "pregnant",
+          "op": "==",
+          "value": true,
+          "value2": null,
+          "values": [],
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

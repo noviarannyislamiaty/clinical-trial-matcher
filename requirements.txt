@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+fastapi
+httpx
+pydantic>=2
+pillow
+pytest
+# optional: real LLM adapter
+# anthropic
+# optional: serve the API
+# uvicorn

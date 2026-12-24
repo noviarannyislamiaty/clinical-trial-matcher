@@ -1,0 +1,54 @@
+# Hand-labeled eligibility criteria (TEST split - written before evaluation, not used to tune the parser).
+# Format and DSL identical to the dev split.
+Patients aged 30-79 years with essential hypertension (I10) || age between 30 79 ; dx I10
+Subjects must be between the ages of 25 and 60 years || age between 25 60
+Age over 60 years || age > 60
+Adults 18 years and older || age >= 18
+Aged ≥ 65 years || age >= 65
+Age no more than 75 years || age <= 75
+Age sixty-five or older || age >= 65
+Women aged 40 years or older || age >= 40 ; sex F
+Male subjects with adenocarcinoma of the prostate (C61) || sex M ; dx C61
+Either sex, aged 18-70 years || age between 18 70
+Glycated hemoglobin no lower than 7% || lab hba1c >= 7
+A1c between 6.5 and 9.0 percent || lab hba1c between 6.5 9
+HbA1c of 7.0–11.0% || lab hba1c between 7 11
+eGFR of at least 60 mL/min/1.73m2 || lab egfr >= 60
+GFR under 15 or on dialysis || lab egfr < 15
+ALT more than 2.5 times the upper limit of normal || none
+ALT exceeding 150 U/L || lab alt > 150
+Haemoglobin below 8.5 g/dL || lab hemoglobin < 8.5
+Hemoglobin less than 90 g/L || lab hemoglobin < 9
+Platelets below 75,000/mm3 || lab platelets < 75
+Platelet count of at least 150 x 10^9/L || lab platelets >= 150
+Serum potassium ≥ 5.1 mmol/L || lab potassium >= 5.1
+NT-proBNP greater than 400 pg/mL || lab ntprobnp > 400
+LDL-C ≥ 70 mg/dL || lab ldl >= 70
+Systolic BP > 160 mmHg at screening || lab sbp > 160
+BMI 30–40 kg/m² || lab bmi between 30 40
+BMI of less than 18.5 || lab bmi < 18.5
+HbA1c ≥ 7.0% and eGFR ≥ 30 mL/min/1.73m² || lab hba1c >= 7 ; lab egfr >= 30
+Type 2 diabetes with HbA1c 7.5-10% || dx E11 ; lab hba1c between 7.5 10
+Established heart failure (ICD-10 I50.x) || dx I50
+Diagnosis of NSCLC || dx C34
+History of chronic hepatitis B infection || dx B18.1
+Known cirrhosis of the liver || dx K74
+COPD exacerbation requiring hospitalization within 3 months || dx J44
+Iron-deficiency anemia (D50) || dx D50
+Persistent or permanent atrial fibrillation || dx I48
+Currently taking an SGLT2 inhibitor || med dapagliflozin,empagliflozin,canagliflozin
+Use of sulfonylureas within 8 weeks || med glipizide,glimepiride,gliclazide
+Ongoing therapy with prednisone > 10 mg/day || med prednisone
+Prior exposure to adalimumab or etanercept || med adalimumab,etanercept
+Background statin therapy at a stable dose || med atorvastatin,rosuvastatin,simvastatin
+Concomitant use of strong CYP3A4 inhibitors || none
+ECOG PS 0 or 1 || ecog between 0 1
+ECOG performance status of 2 or less || ecog <= 2
+ECOG score > 2 || ecog > 2
+Karnofsky performance status ≥ 70% || none
+Women who are pregnant, planning pregnancy, or nursing mothers || preg true
+Breast-feeding || preg true
+Negative serum pregnancy test within 72 hours before randomization || preg false
+Known hypersensitivity to the study drug or excipients || none
+History of major surgery within 4 weeks || none
+Participation in another interventional study within 30 days || none

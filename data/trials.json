@@ -1,0 +1,225 @@
+[
+  {
+    "trial_id": "MVR-T2D-101",
+    "title": "Oral add-on agent AUR-201 for type 2 diabetes inadequately controlled on metformin",
+    "phase": "Phase 2",
+    "condition": "Type 2 diabetes",
+    "sponsor": "Aurelith Therapeutics (fictional)",
+    "site": "Meridian Vale Research Hospital (fictional)",
+    "inclusion": [
+      "Age 18 to 75 years",
+      "Diagnosis of type 2 diabetes mellitus (ICD-10 E11)",
+      "HbA1c between 7.0% and 10.5% at screening",
+      "On a stable dose of metformin for at least 3 months",
+      "eGFR ≥ 45 mL/min/1.73m²"
+    ],
+    "exclusion": [
+      "Current use of insulin",
+      "Type 1 diabetes (E10)",
+      "ALT > 120 U/L",
+      "Pregnant or breastfeeding women",
+      "Unable or unwilling to perform home glucose monitoring"
+    ]
+  },
+  {
+    "trial_id": "MVR-CKD-202",
+    "title": "AUR-310 to slow progression of chronic kidney disease",
+    "phase": "Phase 3",
+    "condition": "Chronic kidney disease",
+    "sponsor": "Aurelith Therapeutics (fictional)",
+    "site": "Meridian Vale Research Hospital (fictional)",
+    "inclusion": [
+      "Adults aged 40-80 years",
+      "Chronic kidney disease (N18)",
+      "eGFR between 20 and 60 mL/min/1.73m²",
+      "Receiving an ACE inhibitor or angiotensin receptor blocker"
+    ],
+    "exclusion": [
+      "Serum potassium > 5.5 mmol/L",
+      "Systolic blood pressure > 170 mmHg",
+      "Pregnancy",
+      "Planned kidney transplant within 6 months"
+    ]
+  },
+  {
+    "trial_id": "MVR-HF-303",
+    "title": "AUR-415 in chronic heart failure with elevated natriuretic peptides",
+    "phase": "Phase 2",
+    "condition": "Heart failure",
+    "sponsor": "Aurelith Therapeutics (fictional)",
+    "site": "Meridian Vale Research Hospital (fictional)",
+    "inclusion": [
+      "Age ≥ 50 years",
+      "Documented heart failure (I50)",
+      "NT-proBNP ≥ 600 pg/mL"
+    ],
+    "exclusion": [
+      "Systolic blood pressure < 95 mmHg",
+      "eGFR < 30 mL/min/1.73m²",
+      "Serum potassium > 5.0 mmol/L",
+      "Pregnant or lactating"
+    ]
+  },
+  {
+    "trial_id": "MVR-NSCLC-404",
+    "title": "AUR-520 plus standard therapy in advanced non-small cell lung cancer",
+    "phase": "Phase 2",
+    "condition": "Non-small cell lung cancer",
+    "sponsor": "Aurelith Therapeutics (fictional)",
+    "site": "Meridian Vale Research Hospital (fictional)",
+    "inclusion": [
+      "Age 18 years or older",
+      "Histologically confirmed non-small cell lung cancer (C34)",
+      "ECOG performance status 0-1",
+      "Hemoglobin ≥ 9.0 g/dL",
+      "Platelet count ≥ 100,000/µL"
+    ],
+    "exclusion": [
+      "Pregnancy or breastfeeding",
+      "ALT > 150 U/L",
+      "Current treatment with systemic corticosteroids",
+      "Life expectancy of less than 12 weeks in the investigator's judgment"
+    ]
+  },
+  {
+    "trial_id": "MVR-RA-505",
+    "title": "AUR-612 for rheumatoid arthritis with inadequate response to methotrexate",
+    "phase": "Phase 3",
+    "condition": "Rheumatoid arthritis",
+    "sponsor": "Aurelith Therapeutics (fictional)",
+    "site": "Meridian Vale Research Hospital (fictional)",
+    "inclusion": [
+      "Age between 18 and 70 years",
+      "Rheumatoid arthritis (M05 or M06)",
+      "Currently receiving methotrexate"
+    ],
+    "exclusion": [
+      "Prior treatment with a TNF inhibitor",
+      "Chronic hepatitis B (B18.1)",
+      "ALT > 100 U/L",
+      "Pregnant or breastfeeding"
+    ]
+  },
+  {
+    "trial_id": "MVR-OST-606",
+    "title": "AUR-707 bone-forming agent in postmenopausal osteoporosis",
+    "phase": "Phase 3",
+    "condition": "Osteoporosis",
+    "sponsor": "Aurelith Therapeutics (fictional)",
+    "site": "Meridian Vale Research Hospital (fictional)",
+    "inclusion": [
+      "Postmenopausal women aged 55 to 85 years",
+      "Osteoporosis (M81)"
+    ],
+    "exclusion": [
+      "Current bisphosphonate therapy",
+      "eGFR < 35 mL/min/1.73m²",
+      "History of hip fracture within the previous 12 months"
+    ]
+  },
+  {
+    "trial_id": "MVR-HTN-707",
+    "title": "AUR-118 for uncontrolled essential hypertension",
+    "phase": "Phase 2",
+    "condition": "Hypertension",
+    "sponsor": "Aurelith Therapeutics (fictional)",
+    "site": "Meridian Vale Research Hospital (fictional)",
+    "inclusion": [
+      "Age 30-79 years",
+      "Essential hypertension (I10)",
+      "Seated systolic blood pressure between 140 and 179 mmHg"
+    ],
+    "exclusion": [
+      "Heart failure (I50)",
+      "eGFR < 45 mL/min/1.73m²",
+      "Pregnant women"
+    ]
+  },
+  {
+    "trial_id": "MVR-AF-808",
+    "title": "AUR-833 for stroke prevention in anticoagulant-naive atrial fibrillation",
+    "phase": "Phase 3",
+    "condition": "Atrial fibrillation",
+    "sponsor": "Aurelith Therapeutics (fictional)",
+    "site": "Meridian Vale Research Hospital (fictional)",
+    "inclusion": [
+      "Aged ≥ 65 years",
+      "Atrial fibrillation (I48)"
+    ],
+    "exclusion": [
+      "Current anticoagulant therapy",
+      "Hemoglobin < 10 g/dL",
+      "Platelet count < 100 x10^9/L"
+    ]
+  },
+  {
+    "trial_id": "MVR-COPD-909",
+    "title": "Inhaled AUR-940 in moderate chronic obstructive pulmonary disease",
+    "phase": "Phase 2",
+    "condition": "COPD",
+    "sponsor": "Aurelith Therapeutics (fictional)",
+    "site": "Meridian Vale Research Hospital (fictional)",
+    "inclusion": [
+      "Age 40 to 80 years",
+      "Chronic obstructive pulmonary disease (J44)"
+    ],
+    "exclusion": [
+      "Current diagnosis of asthma (J45)",
+      "Systemic corticosteroids within the last 4 weeks",
+      "BMI > 40 kg/m²"
+    ]
+  },
+  {
+    "trial_id": "MVR-PCA-110",
+    "title": "AUR-1010 in metastatic prostate cancer",
+    "phase": "Phase 2",
+    "condition": "Prostate cancer",
+    "sponsor": "Aurelith Therapeutics (fictional)",
+    "site": "Meridian Vale Research Hospital (fictional)",
+    "inclusion": [
+      "Men aged 45 years or older",
+      "Adenocarcinoma of the prostate (C61)",
+      "ECOG performance status ≤ 2"
+    ],
+    "exclusion": [
+      "ALT > 120 U/L",
+      "Platelet count < 100 x10^9/L",
+      "Brain metastases requiring active treatment"
+    ]
+  },
+  {
+    "trial_id": "MVR-LIP-111",
+    "title": "AUR-1120 for LDL lowering on top of statin therapy",
+    "phase": "Phase 3",
+    "condition": "Hypercholesterolemia",
+    "sponsor": "Aurelith Therapeutics (fictional)",
+    "site": "Meridian Vale Research Hospital (fictional)",
+    "inclusion": [
+      "Age 18-80 years",
+      "LDL cholesterol ≥ 130 mg/dL",
+      "On stable statin therapy"
+    ],
+    "exclusion": [
+      "ALT > 120 U/L",
+      "Cirrhosis (K74)",
+      "Pregnant or breastfeeding women"
+    ]
+  },
+  {
+    "trial_id": "MVR-OB-112",
+    "title": "AUR-1200 weight management study",
+    "phase": "Phase 2",
+    "condition": "Obesity",
+    "sponsor": "Aurelith Therapeutics (fictional)",
+    "site": "Meridian Vale Research Hospital (fictional)",
+    "inclusion": [
+      "Age 18-65 years",
+      "BMI between 30 and 45 kg/m²"
+    ],
+    "exclusion": [
+      "Type 1 diabetes (E10)",
+      "Current use of a GLP-1 receptor agonist",
+      "Pregnant or breastfeeding"
+    ]
+  }
+]

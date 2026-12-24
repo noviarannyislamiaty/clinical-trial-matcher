@@ -1,0 +1,22 @@
+DISCLAIMER: Pre-screening aid only - not medical advice. Results are based on synthetic data and automated rule parsing; final eligibility is decided by qualified clinicians and the study team.
+
+1. MVR-HTN-707 [potential_match] score=1.00  AUR-118 for uncontrolled essential hypertension
+     [MET] Inclusion: "Age 30-79 years" - age = 70 years (rule: 30 <= age <= 79 years -> true)
+     [MET] Inclusion: "Essential hypertension (I10)" - diagnoses = E11.9, I10, J44.9 (rule: diagnosis any of [I10] -> true)
+     [MET] Inclusion: "Seated systolic blood pressure between 140 and 179 mmHg" - Systolic BP = 152 mmHg (rule: 140 <= Systolic BP <= 179 mmHg -> true)
+     [MET] Exclusion: "Heart failure (I50)" - diagnoses = E11.9, I10, J44.9 (rule: diagnosis any of [I50] -> false) => exclusion does not apply
+     [MET] Exclusion: "eGFR < 45 mL/min/1.73m²" - eGFR = 68 mL/min/1.73m2 (rule: eGFR < 45 mL/min/1.73m2 -> false) => exclusion does not apply
+     [MET] Exclusion: "Pregnant women" - pregnant = False (rule: pregnant == True -> false) => exclusion does not apply
+2. MVR-LIP-111 [needs_data] score=0.92  AUR-1120 for LDL lowering on top of statin therapy
+     [UNKNOWN] Inclusion: "On stable statin therapy" - medication not recorded (rule: medication any of [atorvastatin, rosuvastatin, simvastatin] -> unknown)
+     [MET] Inclusion: "Age 18-80 years" - age = 70 years (rule: 18 <= age <= 80 years -> true)
+     [MET] Inclusion: "LDL cholesterol ≥ 130 mg/dL" - LDL-C = 163 mg/dL (rule: LDL-C >= 130 mg/dL -> true)
+     [MET] Exclusion: "ALT > 120 U/L" - ALT = 12 U/L (rule: ALT > 120 U/L -> false) => exclusion does not apply
+     [MET] Exclusion: "Cirrhosis (K74)" - diagnoses = E11.9, I10, J44.9 (rule: diagnosis any of [K74] -> false) => exclusion does not apply
+     [MET] Exclusion: "Pregnant or breastfeeding women" - pregnant = False (rule: pregnant == True -> false) => exclusion does not apply
+3. MVR-COPD-909 [needs_data] score=0.90  Inhaled AUR-940 in moderate chronic obstructive pulmonary disease
+     [UNKNOWN] Exclusion: "Systemic corticosteroids within the last 4 weeks" - medication not recorded (rule: medication any of [prednisone, prednisolone, dexamethasone, methylprednisolone] -> unknown) => cannot rule out exclusion
+     [MET] Inclusion: "Age 40 to 80 years" - age = 70 years (rule: 40 <= age <= 80 years -> true)
+     [MET] Inclusion: "Chronic obstructive pulmonary disease (J44)" - diagnoses = E11.9, I10, J44.9 (rule: diagnosis any of [J44] -> true)
+     [MET] Exclusion: "Current diagnosis of asthma (J45)" - diagnoses = E11.9, I10, J44.9 (rule: diagnosis any of [J45] -> false) => exclusion does not apply
+     [MET] Exclusion: "BMI > 40 kg/m²" - BMI = 31.4 kg/m2 (rule: BMI > 40 kg/m2 -> false) => exclusion does not apply

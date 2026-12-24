@@ -1,0 +1,75 @@
+# Hand-labeled eligibility criteria (DEV split - used while developing the parser).
+# Format: criterion text || gold rule ; gold rule ...   ("none" = no structured rule)
+# Rule DSL: age|ecog <op> a [b] | lab <field> <op> a [b] | sex F|M | dx CODE,CODE | med drug,drug | preg true|false
+Age 18 to 75 years || age between 18 75
+Adults aged 40-80 years || age between 40 80
+Age ≥ 50 years || age >= 50
+Age 18 years or older || age >= 18
+Aged between 18 and 65 years || age between 18 65
+Patients at least 21 years of age || age >= 21
+Participants younger than 70 years || age < 70
+Age 65 years or older at screening || age >= 65
+Men aged 45 years or older || age >= 45 ; sex M
+Postmenopausal women aged 55 to 85 years || age between 55 85 ; sex F
+Female participants only || sex F
+Male patients || sex M
+Men and women of any ethnicity || none
+HbA1c between 7.0% and 10.5% at screening || lab hba1c between 7 10.5
+HbA1c ≥ 7.5% || lab hba1c >= 7.5
+Hemoglobin A1c of at least 8% || lab hba1c >= 8
+HbA1c < 6.5% || lab hba1c < 6.5
+eGFR ≥ 45 mL/min/1.73m² || lab egfr >= 45
+eGFR between 20 and 60 mL/min/1.73m² || lab egfr between 20 60
+eGFR < 30 mL/min/1.73m² || lab egfr < 30
+Estimated glomerular filtration rate below 25 || lab egfr < 25
+ALT > 120 U/L || lab alt > 120
+Alanine aminotransferase greater than 3 x ULN || none
+Hemoglobin ≥ 9.0 g/dL || lab hemoglobin >= 9
+Hemoglobin < 10 g/dL || lab hemoglobin < 10
+Platelet count ≥ 100,000/µL || lab platelets >= 100
+Platelet count < 100 x10^9/L || lab platelets < 100
+Serum potassium > 5.5 mmol/L || lab potassium > 5.5
+Potassium above 5.0 mmol/L || lab potassium > 5
+NT-proBNP ≥ 600 pg/mL || lab ntprobnp >= 600
+LDL cholesterol ≥ 130 mg/dL || lab ldl >= 130
+LDL-C of at least 100 mg/dL despite statin therapy || lab ldl >= 100 ; med atorvastatin,rosuvastatin,simvastatin
+Systolic blood pressure < 95 mmHg || lab sbp < 95
+Seated systolic blood pressure between 140 and 179 mmHg || lab sbp between 140 179
+BMI between 30 and 45 kg/m² || lab bmi between 30 45
+BMI > 40 kg/m² || lab bmi > 40
+Body mass index of 27 or higher || lab bmi >= 27
+Serum creatinine > 2.0 mg/dL || lab creatinine > 2
+Diagnosis of type 2 diabetes mellitus (ICD-10 E11) || dx E11
+Type 1 diabetes (E10) || dx E10
+Chronic kidney disease (N18) || dx N18
+Documented heart failure (I50) || dx I50
+Histologically confirmed non-small cell lung cancer (C34) || dx C34
+Rheumatoid arthritis (M05 or M06) || dx M05,M06
+Osteoporosis (M81) || dx M81
+Atrial fibrillation (I48) || dx I48
+Chronic obstructive pulmonary disease (J44) || dx J44
+Current diagnosis of asthma (J45) || dx J45
+Cirrhosis (K74) || dx K74
+History of stroke || dx I63
+History of myocardial infarction within 6 months || dx I21
+Diagnosis of type 2 diabetes treated with metformin || dx E11 ; med metformin
+Current use of insulin || med insulin
+On a stable dose of metformin for at least 3 months || med metformin
+Receiving an ACE inhibitor or angiotensin receptor blocker || med lisinopril,enalapril,ramipril,losartan,valsartan,candesartan
+Current anticoagulant therapy || med warfarin,apixaban,rivaroxaban,dabigatran
+Current treatment with systemic corticosteroids || med prednisone,prednisolone,dexamethasone,methylprednisolone
+Currently receiving methotrexate || med methotrexate
+Current bisphosphonate therapy || med alendronate,risedronate,zoledronic acid
+Current use of a GLP-1 receptor agonist || med liraglutide,semaglutide,dulaglutide
+Treatment with warfarin or apixaban || med warfarin,apixaban
+ECOG performance status 0-1 || ecog between 0 1
+ECOG performance status ≤ 2 || ecog <= 2
+ECOG 0 to 2 || ecog between 0 2
+ECOG performance status of 3 or higher || ecog >= 3
+Pregnant or breastfeeding women || preg true
+Pregnancy || preg true
+Women of childbearing potential must have a negative pregnancy test || preg false
+Lactating women || preg true
+Able to provide written informed consent || none
+Life expectancy of less than 12 weeks || none
+Planned kidney transplant within 6 months || none
